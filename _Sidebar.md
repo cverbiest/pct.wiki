@@ -6,8 +6,8 @@
  * *[FAQ]*
  * *[Developers Improving PCT]*
  * *TestNG reports*
-  * [http://riverside-software.fr/pct/emailable-report-v91e-linx.html 9.1E Linux]
-  * [http://riverside-software.fr/pct/emailable-report-v102b-win32.html 10.2B Windows 32 bits]
+  * [9.1E Linux](http://riverside-software.fr/pct/emailable-report-v91e-linx.html)
+  * [10.2B Windows 32 bits](http://riverside-software.fr/pct/emailable-report-v102b-win32.html)
   * [http://riverside-software.fr/pct/emailable-report-v102b-linux32.html 10.2B Linux]
   * [http://riverside-software.fr/pct/emailable-report-v102b-linux64.html 10.2B Linux 64 bits]
   * [http://riverside-software.fr/pct/emailable-report-v11.4-linux64.html 11.4 Linux 64 bits]
