@@ -1,3 +1,3 @@
 Welcome to the pct wiki!
 
-[[PCTCompile]]
+[[My link|PCTCompile]]
