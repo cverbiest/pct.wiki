@@ -7,7 +7,7 @@ This is the super (and abstract) class for creating tasks involving PCT.
 |:-------------|:---------------|:--------|
 |dlcHome       |OpenEdge installation directory|✔|
 
-If [DlcHome] task is used, the dlcHome attribute doesn't have to be specified in every task.
+If [[DlcHome]] task is used, the dlcHome attribute doesn't have to be specified in every task.
 
 ## Parameters as nested elements
 None
