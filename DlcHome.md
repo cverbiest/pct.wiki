@@ -1,9 +1,13 @@
-# DlcHome task • &lt;pct:dlc_home /&gt;
+# DlcHome task
 
 ## Description
 
 Defines the global location of OpenEdge. When the value is set, you don't have to define dlcHome attribute anymore in the rest of the build.
 This task also adds ```/.pct/``` to the default excluded files.
+
+## XML namespace
+
+```<pct:dlc_home />```
 
 ## Parameters
 | **Attribute**| **Description**| **Required**|
