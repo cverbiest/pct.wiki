@@ -8,7 +8,7 @@ This task also adds /.pct/ to the default excluded files.
 ## Parameters
 | **Attribute**| **Description**| **Required**|
 |:-------------|:---------------|:---------------|
-|value         |Progress installation directory|File     | ✔ |
+|value         |Progress installation directory| ✔ |
 
 ## Parameters as nested elements
 None
