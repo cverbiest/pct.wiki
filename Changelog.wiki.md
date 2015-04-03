@@ -1,7 +1,6 @@
 # Changelog
 
-## QA Build #193 (March 12th, 2015)
-  * **Download URL https://bitbucket.org/gquerret/pct/downloads/PCT-193.jar**
+## QA Build #194 (March 13th, 2015)
   * Added pct:dlc\_home type
   * Added analyzerClass attribute to PCTLoadSchema
   * Added ~~errorPercentage~~ errorTolerance attribute to PCTLoadData
