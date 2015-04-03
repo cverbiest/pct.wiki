@@ -1,11 +1,13 @@
 ## Description
 
-This is the super class for creating tasks involving Progress. It does basic work on guessing where bin/java/etc are located.
+This is the super (and abstract) class for creating tasks involving PCT.
 
 ## Parameters
 | **Attribute**| **Description**| **Requirement**|
 |:-------------|:---------------|:--------|
 |dlcHome       |OpenEdge installation directory|✔|
+
+If dlcHome task is used, the dlcHome attribute doesn't have to be specified in every task.
 
 ## Parameters as nested elements
 None
