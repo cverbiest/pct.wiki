@@ -1,4 +1,4 @@
-# PCTRun • _`<pct:run />`_
+# PCTRun • &lt;pct:run /&gt;
 
 ## Description
 
@@ -6,7 +6,7 @@ Executes a Progress procedure.
 
 This task generates a temporary Progress procedure on the fly which sets the propath and declares database aliases according to specified parameters, and then runs the specified procedure.
 
-This temporary procedure is launched by an Exec task, with `prowin32` or `_progres` executable, and with the specified arguments.
+This temporary procedure is launched by an Exec task, with `prowin`, `prowin32` or `_progres` executable, and with the specified arguments.
 
 You need to add `RETURN "IntegerValue"` at the end of your procedure. This return value is read by PCT, and any non-zero value tells Ant to throw an exception (thus stopping the build).
 Database connection problems always return a value of 14.
@@ -14,10 +14,10 @@ Errors during execution of your procedure return a value of 1.
 
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|procedure     |Procedure to execute|String   |Required        |No default value  |
-|graphicalMode |True if you want to execute procedure using `prowin32`, `_progres` otherwise|Boolean  |Optional        |False (`_progres`)|
+| **Attribute**| **Description**| **Required**|
+|:-------------|:---------------|:---------------|
+|procedure     |Procedure to execute|✔       |
+|graphicalMode |True if you want to execute procedure using `prowin32`, `_progres` otherwise. Default value is false| |
 |baseDir       |The directory in which the Progress runtime should be executed.|File     |Optional        |Current Ant's directory|
 |failOnError   |Stop the build process if the Progress procedure exits with a return value other than 0.|Boolean  |Optional        |True              |
 |debugPCT      |True to keep internal temporary files on disk|Boolean  |Optional        |False             |
