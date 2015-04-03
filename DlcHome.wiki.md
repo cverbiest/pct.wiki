@@ -3,12 +3,12 @@
 ## Description
 
 Defines the global location of OpenEdge. When the value is set, you don't have to define dlcHome attribute anymore in the rest of the build.
-This task also adds /.pct/ to the default excluded files.
+This task also adds ```/.pct/``` to the default excluded files.
 
 ## Parameters
 | **Attribute**| **Description**| **Required**|
 |:-------------|:---------------|:---------------|
-|value         |Progress installation directory| ✔ |
+|value         |OpenEdge installation directory| ✔ |
 
 ## Parameters as nested elements
 None
