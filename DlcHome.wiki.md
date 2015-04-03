@@ -2,13 +2,13 @@
 
 ## Description
 
-Defines the global location of Progress. When the value is set, you don't have to define dlcHome attribute anymore in the rest of the build.
+Defines the global location of OpenEdge. When the value is set, you don't have to define dlcHome attribute anymore in the rest of the build.
 This task also adds /.pct/ to the default excluded files.
 
 ## Parameters
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|value         |Progress installation directory|File     |Required        |No default value  |
+| **Attribute**| **Description**| **Required**|
+|:-------------|:---------------|:---------------|
+|value         |Progress installation directory|File     | ✔ |
 
 ## Parameters as nested elements
 None
