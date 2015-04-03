@@ -7,8 +7,9 @@ This task generates a temporary Progress procedure on the fly which sets the pro
 This temporary procedure is launched by an Exec task, with `prowin`, `prowin32` or `_progres` executable, and with the specified arguments.
 
 You need to add `RETURN "IntegerValue"` at the end of your procedure. This return value is read by PCT, and any non-zero value tells Ant to throw an exception (thus stopping the build).
-* Database connection problems always return a value of 14.
-* Errors during execution of your procedure return a value of 1.
+* Database connection problems ⇒ return value 14
+* Errors during execution of your procedure ⇒ return value 1
+* QUIT statements ⇒ return value 66
 
 ## XML namespace
 
@@ -20,33 +21,33 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 |:-------------|:---------------|:---------------|
 |procedure     |Procedure to execute|✔       |
 |graphicalMode |True if you want to execute procedure using `prowin32`, `_progres` otherwise. Default value is false| |
-|baseDir       |The directory in which the Progress runtime should be executed.|File     |Optional        |Current Ant's directory|
-|failOnError   |Stop the build process if the Progress procedure exits with a return value other than 0.|Boolean  |Optional        |True              |
-|debugPCT      |True to keep internal temporary files on disk|Boolean  |Optional        |False             |
-|centuryYearOffset|Century Year Offset (-yy parameter)|Integer  |Optional        |Progress default  |
-|cpInternal    |Internal code page (-cpinternal parameter)|String   |Optional        |No default value  |
-|cpStream      |Stream code page (-cpstream parameter)|String   |Optional        |No default value  |
-|cpColl        |Collation table (-cpcoll parameter)|String   |Optional        |No default value  |
-|cpCase        |Case table (-cpcase parameter)|String   |Optional        |No default value  |
-|dirSize       |The number of compiled procedure directory entries (-D parameter)|Integer  |Optional        |Progress default  |
-|inputChars    |The number of characters allowed in a single statement (-inp parameter)|Integer  |Optional        |Progress default  |
-|maximumMemory |The amount of memory allocated for r-code segments (-mmax parameter)|Integer  |Optional        |Progress default  |
-|parameter     |Parameter (-param parameter)|String   |Optional        |No default value  |
-|stackSize     |Stack size in 1KB units (-s parameter)|Integer  |Optional        |Progress default  |
-|token         |The number of tokens allowed in a 4GL statement (-tok parameter)|Integer  |Optional        |Progress default  |
-|compileUnderscore|COMPILE statement allows underscores (-zn parameter)|Boolean  |Optional        |False             |
-|paramFile     |Parameter file (-pf parameter). -pf is always the first argument on the command line.|File     |Optional        |No default value  |
-|iniFile       |Use a .ini file (adds -basekey INI -ininame ...). Attribute is skipped if file can't be found|File     |Optional        |No default value  |
-|TTBufferSize  |Buffer Size for Temporary Tables (-Bt attribute)|Integer  |Optional        |Progress default  |
-|MsgBufferSize |Message buffer size (-Mm attribute)|Integer  |Optional        |Progress default  |
-|NumSep        |Thousands separator. Can be either a numeric value or a character, e.g. numsep="44" or numsep=","|String   |Optional        |Progress default  |
-|NumDec        |Fractional separator. Can be either a numeric value or a character, e.g. numdec="46" or numdec="."|String   |Optional        |Progress default  |
-|DebugReady    |Port on which debugger should connect (disabled by default)|String   |Optional        |No default value  |
-|tempDir       |Temporary directory for Progress runtime (-T parameter)|File     |Optional        |Progress config file default|
-|resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failonerror=false.|String   |Optional        |No default value  |
-|assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|File     |Optional        |No default value  |
-|verbose       |Tells underlying procedure to be verbose (see footnote)|Boolean  |Optional        |False             |
-|noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|Boolean  |Optional        |False             |
+|baseDir       |The directory in which the OpenEdge runtime should be executed. Default value is build.xml basedir| |
+|failOnError   |True to throw a build exception if the OpenEdge procedure exits with a return value other than 0. Default value is true| |
+|debugPCT      |True to keep internal temporary files on disk.| |
+|centuryYearOffset|Century Year Offset (-yy parameter)| |
+|cpInternal    |Internal code page (-cpinternal parameter)| |
+|cpStream      |Stream code page (-cpstream parameter)| |
+|cpColl        |Collation table (-cpcoll parameter)|  |
+|cpCase        |Case table (-cpcase parameter)| |
+|dirSize       |The number of compiled procedure directory entries (-D parameter)| |
+|inputChars    |The number of characters allowed in a single statement (-inp parameter)| |
+|maximumMemory |The amount of memory allocated for r-code segments (-mmax parameter)| |
+|parameter     |Parameter (-param parameter)| |
+|stackSize     |Stack size in 1KB units (-s parameter)| |
+|token         |The number of tokens allowed in a 4GL statement (-tok parameter)| |
+|compileUnderscore|COMPILE statement allows underscores (-zn parameter)| |
+|paramFile     |Parameter file (-pf parameter). -pf is always the first argument on the command line.| |
+|iniFile       |INI file (adds -basekey INI -ininame ...). Attribute is skipped if file can't be found| |
+|TTBufferSize  |Buffer Size for Temporary Tables (-Bt attribute)| |
+|MsgBufferSize |Message buffer size (-Mm attribute)| |
+|NumSep        |Thousands separator. Can be either a numeric value or a character, e.g. numsep="44" or numsep=","| |
+|NumDec        |Fractional separator. Can be either a numeric value or a character, e.g. numdec="46" or numdec="."| |
+|DebugReady    |Port on which debugger should connect (disabled by default)| |
+|tempDir       |Temporary directory for Progress runtime (-T parameter)| |
+|resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failOnError is set to false.| |
+|assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found| |
+|verbose       |Tells underlying procedure to be verbose (see footnote)| |
+|noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed| |
 
 ## Parameters as nested elements
 
@@ -64,15 +65,15 @@ Creates a nested propath, and adds it to the implicit propath.
 
 ### [Option](Option.md) (or [PCTRunOption](Option.md))
 
-Adds an additional command line option to `prowin32` or `_progres` executable. These options are always appended at the end of the standard command line (before -p parameter).
+Adds an additional command line option to OpenEdge executable. These options are always appended at the end of the standard command line (before -p parameter).
 
-WARNING : an option containing a space will be surrounded by quotes. If a value is needed by a parameter, add it in the value attribute. This is needed if the value contains spaces for example.
+__WARNING : an option containing a space will be surrounded by quotes. If a value is needed by a parameter, add it in the value attribute. This is needed if the value contains spaces for example.
 
 ### [Parameter](Parameter.md)
 
 Creates a parameter which can be read in the called procedure using `DYNAMIC-FUNCTION('getParameter' IN SOURCE-PROCEDURE, INPUT 'ParameterName')`. Returned value type is CHARACTER. If parameter is not defined, the function returns ?.
 
-WARNING : these parameters are written in a temp-table without unique index. Defining a parameter with same name multiple times may lead to weird results (it will return ?).
+__WARNING : these parameters are written in a temp-table without unique index. Defining a parameter with same name multiple times may lead to weird results (it will return ?).
 
 ### [OutputParameter](OutputParameter.md)
 
@@ -92,7 +93,7 @@ It is possible to specify environment variables to pass to the system command vi
 
 | **Attribute**| **Description**| **Required**|
 |:-------------|:---------------|:------------|
-|key           |The name of the environment variable. Note: (Since Ant 1.7) For Windows, the name is case-insensitive.|Yes          |
+|key           |The name of the environment variable. Note: (Since Ant 1.7) For Windows, the name is case-insensitive.|✔|
 |value         |The literal value for the environment variable.|Only one of value/path/file|
 |path          |The value for a PATH like environment variable. You can use ; or : as path separators and Ant will convert it to the platform's local conventions.|
 |file          |The value for the environment variable. Will be replaced by the absolute filename of the file by Ant.|
