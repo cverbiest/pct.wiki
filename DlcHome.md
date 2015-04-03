@@ -1,5 +1,3 @@
-# DlcHome task
-
 ## Description
 
 Defines the global location of OpenEdge. When the value is set, you don't have to define dlcHome attribute anymore in the rest of the build.
