@@ -7,8 +7,8 @@ This task generates a temporary Progress procedure on the fly which sets the pro
 This temporary procedure is launched by an Exec task, with `prowin`, `prowin32` or `_progres` executable, and with the specified arguments.
 
 You need to add `RETURN "IntegerValue"` at the end of your procedure. This return value is read by PCT, and any non-zero value tells Ant to throw an exception (thus stopping the build).
-Database connection problems always return a value of 14.
-Errors during execution of your procedure return a value of 1.
+* Database connection problems always return a value of 14.
+* Errors during execution of your procedure return a value of 1.
 
 ## XML namespace
 
@@ -115,19 +115,19 @@ IF pctVerbose THEN MESSAGE "Entering foo.p".
 ## Examples
 
 ### Example 1
-```
+```xml
 <PCTRun procedure="test.p" dlcHome="${env.DLC}" />
 ```
 Commandline : `${env.DLC}/bin/_progres -b -p test.p`
 
 ### Example 2
-```
+```xml
 <PCTRun procedure="test/test.p" dlcHome="${env.DLC}" graphicalMode="true" parameter="foobar" />
 ```
 Commandline : `${env.DLC}/bin/prowin32 -b -param foobar -p test/test.p`
 
 ### Example 3
-```
+```xml
 <pct:run procedure="test/test.p" dlcHome="${env.DLC}" graphicalMode="true" parameter="foobar">
   <DBConnection dbName="foo" dbDir="base" singleUser="true">
     <PCTAlias name="foo2" />
@@ -173,6 +173,6 @@ Procedure test/test.p could be:
 ```
 
 After PCTRun task execution, Ant properties FirstParam and SecondParam can be accessed with `${FirstParam}` and `${SecondParam}`, e.g.
-```
+```xml
  <echo message="FirstParam is ${FirstParam} and SecondParam is ${SecondParam}" />
 ```
