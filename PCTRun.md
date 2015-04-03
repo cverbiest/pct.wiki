@@ -1,5 +1,3 @@
-# PCTRun • &lt;pct:run /&gt;
-
 ## Description
 
 Executes a Progress procedure.
@@ -11,6 +9,10 @@ This temporary procedure is launched by an Exec task, with `prowin`, `prowin32` 
 You need to add `RETURN "IntegerValue"` at the end of your procedure. This return value is read by PCT, and any non-zero value tells Ant to throw an exception (thus stopping the build).
 Database connection problems always return a value of 14.
 Errors during execution of your procedure return a value of 1.
+
+## XML namespace
+
+```<pct:run />```
 
 ## Parameters
 
