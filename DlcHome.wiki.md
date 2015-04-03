@@ -14,7 +14,7 @@ This task also adds /.pct/ to the default excluded files.
 None
 
 ## Examples
-```
+```xml
 <!-- Before <DlcHome /> is set, you have to specify a value for dlcHome attribute -->
 <PCTRun procedure="test.p" dlcHome="/path/to/dlc" />
 <!-- From then, you don't have to specify dlcHome attribute -->
