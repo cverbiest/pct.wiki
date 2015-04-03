@@ -5,7 +5,7 @@
  * [[InstallDocumentation.wiki]]
  * [[FAQ.wiki]]
  * **Tasks**
-  * [[PCT.wiki]]
+  * [[PCT]]
   * [[DlcHome.wiki]]
   * [[PCTRun.wiki]]
   * [[PCTCompile.wiki]]
