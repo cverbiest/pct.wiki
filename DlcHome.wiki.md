@@ -1,4 +1,4 @@
-# DlcHome task • <pct:dlc_home />
+# DlcHome task • &lt;pct:dlc_home /&gt;
 
 ## Description
 
