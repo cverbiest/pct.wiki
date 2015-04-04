@@ -102,7 +102,9 @@ And this build file :
 ```
 If you execute build1/foo/bar/test.r and then build2/foo/bar/test.r, you'll see :
 ```
-/some/absolute/path/to/src/foo/bar/test.p /some/absolute/path/to/inc/foo/test.i
+# Using relativePaths=false
+/absolute/path/to/src/foo/bar/test.p /absolute/path/to/inc/foo/test.i
+# Using relativePaths=true
 src/foo/bar/test.p inc/foo/test.i
 ```
 With relativePaths=false, if you compile the same code in two different directories, you end up with different rcode (CRC and MD5 won't match).
