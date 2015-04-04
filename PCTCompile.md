@@ -11,18 +11,18 @@ Compiles OpenEdge procedures and classes.
 | **Attribute**| **Description**| **Required**|
 |:-------------|:---------------|:-----------------|
 |destDir       |Directory where to put compiled code|✔|
-|minSize       |Boolean value of option `MIN-SIZE`. Default value is false| |
-|MD5           |Boolean value of option `GENERATE-MD5`. Default value is false| |
-|streamIO      |Boolean value of option `STREAM-IO`. Default value is false| |
-|v6Frame       |Boolean value of option `V6FRAME`. Default value is false| |
+|minSize       |Boolean value of `MIN-SIZE` option. Default value is false| |
+|MD5           |Boolean value of `GENERATE-MD5` option. Default value is false| |
+|streamIO      |Boolean value of `STREAM-IO` option. Default value is false| |
+|v6Frame       |Boolean value of `V6FRAME` option. Default value is false| |
 |runList       |True to generate a `.run` file for each compiled file, which summarizes RUN statements| |
-|listing       |Generates a listing file for each compiled file (LISTING attribute of COMPILE statement). Generated file name is identical to source file name.|Boolean  |Optional        |False             |
-|listingSource |Generates listing file from preprocessed source code (value 'preprocessor' or from standard source code (empty value or not defined).|String   |Optional        |No default value  |
-|preprocess    |Generates a preprocessed file for each compiled file (PREPROCESS attribute of COMPILE statement). Generated file name appends .preprocess to source file name.|Boolean  |Optional        |False             |
-|preprocessDir |Target directory where preprocessed files are written|File     |Optional        | `<destDir>/.pct` |
-|debugListing  |Generates a debug-listing file for each compiled file (DEBUG-LIST attribute of COMPILE statement). Generated file name appends .dbg to file name|Boolean  |Optional        |False             |
-|debugListingDir|Target directory where debug listing files are written|File     |Optional        | `<destDir>/.pct` |
-|stringXref    |Generates a string-xref for each compiled file (STRING-XREF attribute of COMPILE statement). Generated file name appends .strxref to source file name|Boolean  |Optional        |False             |
+|listing       |Boolean value of `LISTING` option. Generated file name is identical to source file name, and is stored in `xrefDir`. Default value is false| |
+|listingSource |Generates listing file from preprocessed source code (value `preprocessor`) or from standard source code (empty value or not defined).| |
+|preprocess    |Boolean value of `PREPROCESS`attribute. Generated file name appends .preprocess to source file name, and is stored in `preprocessDir`. Default value is false.| |
+|preprocessDir |Target directory where preprocessed files are written. Default value is `<destDir>/.pct` | |
+|debugListing  |Boolean value of `DEBUG-LIST` option. Generated file name appends .dbg to file name, and is stored in `debugListingDir`. Default value is false.| |
+|debugListingDir|Target directory where debug listing files are written. Default value is `destDir/.pct`.| |
+|stringXref    |Boolean value of `STRING-XREF`option. Generated file name appends .strxref to source file name. Default value is false.| |
 |appendStringXref|Appends string-xref to a single file|Boolean  |Optional        |False             |
 |keepXref      |Keeps the generated XREF file for each file. Generated file name replaces extension of source file name with .xref|Boolean  |Optional        |False             |
 | ~~noXRef~~   | ~~Don't use XREF when compiling or when reading files to compile~~ | ~~Boolean~~ | ~~Optional~~   | ~~False~~        |
