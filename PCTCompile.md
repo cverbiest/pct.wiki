@@ -1,21 +1,22 @@
-# PCTCompile task -- `<pct:compile />`
-
 ## Description
 
-Compiles Progress procedures and classes.
+Compiles OpenEdge procedures and classes.
+
+## XML namespace
+
+```<pct:compile />```
 
 ### Parameters
 
-
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|destDir       |Directory where to put compiled code|File     |Required        |No default value  |
-|minSize       |Compile using option MIN-SIZE=`<value>`|Boolean  |Optional        |False             |
-|MD5           |Compile using option GENERATE-MD5=`<value>`|Boolean  |Optional        |False             |
-|streamIO      |Compile using option STREAM-IO=`<value>`|Boolean  |Optional        |False             |
-|v6Frame       |Compile using option V6FRAME=`<value>`|Boolean  |Optional        |False             |
-|runList       |Generates a .run file for each compiled file, which summarizes RUN statements|Boolean  |Optional        |False             |
-|Listing       |Generates a listing file for each compiled file (LISTING attribute of COMPILE statement). Generated file name is identical to source file name.|Boolean  |Optional        |False             |
+| **Attribute**| **Description**| **Required**|
+|:-------------|:---------------|:-----------------|
+|destDir       |Directory where to put compiled code|✔|
+|minSize       |Boolean value of option `MIN-SIZE`. Default value is false| |
+|MD5           |Boolean value of option `GENERATE-MD5`. Default value is false| |
+|streamIO      |Boolean value of option `STREAM-IO`. Default value is false| |
+|v6Frame       |Boolean value of option `V6FRAME`. Default value is false| |
+|runList       |True to generate a `.run` file for each compiled file, which summarizes RUN statements| |
+|listing       |Generates a listing file for each compiled file (LISTING attribute of COMPILE statement). Generated file name is identical to source file name.|Boolean  |Optional        |False             |
 |listingSource |Generates listing file from preprocessed source code (value 'preprocessor' or from standard source code (empty value or not defined).|String   |Optional        |No default value  |
 |preprocess    |Generates a preprocessed file for each compiled file (PREPROCESS attribute of COMPILE statement). Generated file name appends .preprocess to source file name.|Boolean  |Optional        |False             |
 |preprocessDir |Target directory where preprocessed files are written|File     |Optional        | `<destDir>/.pct` |
