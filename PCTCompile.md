@@ -49,7 +49,7 @@ PCTCompile inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md).
 Adds a file set to the file list to compile
 
 ## Examples
-```
+```xml
 <PCTCompile destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src">
     <include name="**/*.p"/>
@@ -62,7 +62,7 @@ Adds a file set to the file list to compile
 ```
 Compiles every .p in src directory (and subdirs) except those from src/test, with PROPATH set to src/include, and put .r in build directory.
 
-```
+```xml
 <PCTCompile destDir="build" dlcHome="${DLC}" relativePaths="true">
   <fileset dir="custom" />
   <fileset dir="main">
@@ -87,7 +87,7 @@ With the following include inc/foo/test.i :
 '{&FILE-NAME}'
 ```
 And this build file :
-```
+```xml
 <path id="compilation.propath">
   <pathelement path="src;inc" />
 </path>
