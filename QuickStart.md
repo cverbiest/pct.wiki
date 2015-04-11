@@ -9,7 +9,7 @@ We'll now create one or more procedures in the src subdir. For example, in MyPro
 MESSAGE "This is a test file".
 ```
 And now, in MyProject/build.xml :
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <project name="MyProject" default="build" basedir=".">
 
@@ -75,11 +75,11 @@ ASSIGN MyTable.Fld1 = "ABC"
        MyTable.Fld2 = "DEF".
 ```
 Now, add the following line after line 8 of the previous build.xml :
-```
+```xml
 <PCTCreateBase dbName="db" destDir="db" schemaFile="db/db.df" dlcHome="${env.DLC}"/>
 ```
 and this one after line 10 :
-```
+```xml
 <PCTConnection dbName="db" dbDir="db" singleUser="true"/>
 ```
 Now run Ant build from the shell prompt. You should get the following :
@@ -133,7 +133,7 @@ Total time: 1 seconds
 ## Step 3 : dealing with propath
 
 Imagine you'd like to work with PDFInclude : it would be a good idea to separate your own source code from PDFInclude source code, so that upgrading to a newer version would just be a drop of the new source files. So in project tree, you add a pdfinc-src directory, and include {pdfinc.i} in your programs. How to add this dir to your propath ? Quite simple, just add a propath directive in you PCTCompile task (line 9) :
-```
+```xml
 <propath>
   <pathelement location="pdfinc-src"/>
 </propath>
@@ -149,7 +149,7 @@ Message from test3.p
 When working with ADM2, it's really a good idea to have your own copy in your project, so that you can upgrade your Progress version without upgrading your ADM2 version. Here is how I proceed : in my project tree, I create two subdirectories, called ade and ade-custom. The first one contains everything I import directly from Progress directory, and is only modified when I upgrade ADM2 version, the second one contains my own customizations.
 
 Here is the target to compile the standard ADM2 :
-```
+```xml
   <target name="build-ade" description="Standard ADM2">
     <mkdir dir="build-ade" />
     <PCTCreateBase dbName="db" destDir="db" schemaFile="ade/temp-db.df" dlcHome="${env.DLC}" />
@@ -174,7 +174,7 @@ Here is the target to compile the standard ADM2 :
   </target>
 ```
 And the target to compile your customized version of ADM2 :
-```
+```xml
   <target name="build-ade-custom" depends="build-ade" description="Customized ADM2">
     <mkdir dir="build-ade-custom" />
     <PCTCompile destDir="build-ade-custom" dlcHome="${env.DLC}">
@@ -212,7 +212,7 @@ In the provided example, we're using a Progress 10.0A XPXG file, but 9.1 PXG fil
 Warning : 10.1 XPXG files don't work for now ; 10.1 doesn't accept relative paths anymore, which is really annoying...
 
 Declaring a proxygen task is simple :
-```
+```xml
   <PCTProxygen workingDirectory="src" srcFile="src/MyApp.xpxg" dlcHome="${env.DLC}" />
 ```
 Which gives the following result :
