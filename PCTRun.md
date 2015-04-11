@@ -67,13 +67,13 @@ Creates a nested propath, and adds it to the implicit propath.
 
 Adds an additional command line option to OpenEdge executable. These options are always appended at the end of the standard command line (before -p parameter).
 
-_WARNING_ : an option containing a space will be surrounded by quotes. If a value is needed by a parameter, add it in the value attribute. This is needed if the value contains spaces for example.
+_WARNING : an option containing a space will be surrounded by quotes. If a value is needed by a parameter, add it in the value attribute. This is needed if the value contains spaces for example._
 
 ### [[Parameter]]
 
 Creates a parameter which can be read in the called procedure using `DYNAMIC-FUNCTION('getParameter' IN SOURCE-PROCEDURE, INPUT 'ParameterName')`. Returned value type is CHARACTER. If parameter is not defined, the function returns ?.
 
-_WARNING_ : these parameters are written in a temp-table without unique index. Defining a parameter with same name multiple times may lead to weird results (it will return ?).
+_WARNING : these parameters are written in a temp-table without unique index. Defining a parameter with same name multiple times may lead to weird results (it will return ?)._
 
 ### [[OutputParameter]]
 
@@ -93,7 +93,7 @@ It is possible to specify environment variables to pass to the system command vi
 
 | **Attribute**| **Description**| **Required**|
 |:-------------|:---------------|:------------|
-|key           |The name of the environment variable. Note: (Since Ant 1.7) For Windows, the name is case-insensitive.|✔|
+|key           |The name of the environment variable. _Note: (Since Ant 1.7) For Windows, the name is case-insensitive._|✔|
 |value         |The literal value for the environment variable.|Only one of value/path/file|
 |path          |The value for a PATH like environment variable. You can use ; or : as path separators and Ant will convert it to the platform's local conventions.|
 |file          |The value for the environment variable. Will be replaced by the absolute filename of the file by Ant.|
