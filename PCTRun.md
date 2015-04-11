@@ -55,35 +55,35 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 
 Adds a database connection on startup
 
-### [DBConnectionSet](DBConnectionSet.md)
+### [[DBConnectionSet]]
 
 Adds a group of database connection on startup
 
-### [propath](http://ant.apache.org/manual/using.html#path)
+### [ProPath](http://ant.apache.org/manual/using.html#path)
 
 Creates a nested propath, and adds it to the implicit propath.
 
-### [Option](Option.md) (or [PCTRunOption](Option.md))
+### [[Option]] (or [[PCTRunOption|Option]])
 
 Adds an additional command line option to OpenEdge executable. These options are always appended at the end of the standard command line (before -p parameter).
 
-__WARNING : an option containing a space will be surrounded by quotes. If a value is needed by a parameter, add it in the value attribute. This is needed if the value contains spaces for example.
+_WARNING_ : an option containing a space will be surrounded by quotes. If a value is needed by a parameter, add it in the value attribute. This is needed if the value contains spaces for example.
 
-### [Parameter](Parameter.md)
+### [[Parameter]]
 
 Creates a parameter which can be read in the called procedure using `DYNAMIC-FUNCTION('getParameter' IN SOURCE-PROCEDURE, INPUT 'ParameterName')`. Returned value type is CHARACTER. If parameter is not defined, the function returns ?.
 
-__WARNING : these parameters are written in a temp-table without unique index. Defining a parameter with same name multiple times may lead to weird results (it will return ?).
+_WARNING_ : these parameters are written in a temp-table without unique index. Defining a parameter with same name multiple times may lead to weird results (it will return ?).
 
-### [OutputParameter](OutputParameter.md)
+### [[OutputParameter]]
 
-Adds a character OUTPUT PARAMETER to the called procedure. This value is then written to the specified Ant property.
+Adds a character `OUTPUT PARAMETER` to the called procedure. This value is then written to the specified Ant property.
 
-### [Profiler](Profiler.md)
+### [[Profiler]]
 
 Defines profiler options.
 
-### [DBAlias](DBAlias.md)
+### [[DBAlias]]
 
 Adds aliases on DB connection
 
