@@ -51,7 +51,7 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 
 ## Parameters as nested elements
 
-### [[DBConnection]] (or [[PCTConnection|DBConnection]])
+### [[DBConnection|PCTConnection]] (or [[PCTConnection]])
 
 Adds a database connection on startup
 
