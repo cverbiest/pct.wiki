@@ -23,22 +23,21 @@ Compiles OpenEdge procedures and classes.
 |debugListing  |Boolean value of `DEBUG-LIST` option. Generated file name appends .dbg to file name, and is stored in `debugListingDir`. Default value is false.| |
 |debugListingDir|Target directory where debug listing files are written. Default value is `destDir/.pct`.| |
 |stringXref    |Boolean value of `STRING-XREF`option. Generated file name appends .strxref to source file name. Default value is false.| |
-|appendStringXref|Appends string-xref to a single file|Boolean  |Optional        |False             |
-|keepXref      |Keeps the generated XREF file for each file. Generated file name replaces extension of source file name with .xref|Boolean  |Optional        |False             |
-| ~~noXRef~~   | ~~Don't use XREF when compiling or when reading files to compile~~ | ~~Boolean~~ | ~~Optional~~   | ~~False~~        |
-|noParse       |Always recompile, and skip XREF generation as well as .crc and .inc files|Boolean  |Optional        |False             |
-|xrefDir       |Where PCT files (CRC, includes, preprocess, listing and debug-listing) should be created|File     |Optional        | `<destDir>/.pct` |
-|xmlXref       |Generates XREF in XML format|Boolean  |Optional        |False             |
-|forceCompile  |Always compile everything|Boolean  |Optional        |False             |
-|xcode         |Compiles using XCODE option|Boolean  |Optional        |False             |
-|xcodeKey      |Sets specific key for encrypted procedures|String   |Optional        |No default value  |
-|noCompile     |Just prints files to recompile with the reason why, without executing COMPILE statement|Boolean  |Optional        |False             |
-|languages     |Identifies which language segments to include in the compiled r-code. LANGUAGES option of the COMPILE statement|String   |Optional        |No default value  |
-|textGrowth    |TEXT-SEG-GROWTH option of the COMPILE statement|Integer  |Optional        |No default value  |
-|multiCompile  |Change COMPILER:MULTI-COMPILE attribute|Boolean  |Optional        |False             |
-|relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath.|Boolean  |Optional        |False             |
-|progPerc      |Show progression percentage|Integer  |Optional        |0                 |
-|stopOnError   |If set to true, stop compilation as soon as an error occurs|Boolean  |Optional        |True              |
+|appendStringXref|Appends `STRING-XREF` to a single file. Default value is false.| |
+|keepXref      |Keeps the generated XREF file for each file. Generated file name replaces extension of source file name with `.xref`. Default value is false.| |
+|noParse       |Always recompile, and skip XREF generation as well as .crc and .inc files. Default value is false.| |
+|xrefDir       |Target directory where PCT files (CRC, includes, preprocess, listing) will be created. Default value is `<destDir>/.pct`.| |
+|xmlXref       |Generates XREF in XML format. Default value is false.| |
+|forceCompile  |Always compile everything. Default value is false.| |
+|xcode         |Compiles using XCODE option. Default value is false.| |
+|xcodeKey      |Sets specific key for encrypted procedures.| |
+|noCompile     |Just prints files to recompile with the reason why, without executing COMPILE statement. Default value is false.| |
+|languages     |Identifies which language segments to include in the compiled r-code. `LANGUAGES` option of the COMPILE statement| |
+|textGrowth    |`TEXT-SEG-GROWTH` option of the COMPILE statement. No default value.| |
+|multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. Default value is false.| |
+|relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. Default value is false.| |
+|progPerc      |Show progression percentage every `x` percent. Default value is 0 (not displayed).| |
+|stopOnError   |If set to true, stop compilation as soon as an error occurs. Default value is true.| |
 
 PCTCompile inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md).
 
