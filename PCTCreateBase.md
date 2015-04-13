@@ -35,7 +35,7 @@ PCTCreateBase inherits attributes from [[PCT]].
 
 ### [Resource Collection](http://ant.apache.org/manual/Types/resources.html#collection)
 
-Adds a resource collection to be loaded in database
+Load additional DF files after having created the database.
 
 ### [propath](http://ant.apache.org/manual/using.html#path)
 
