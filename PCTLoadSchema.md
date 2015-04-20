@@ -12,7 +12,7 @@ Loads database schema.
 |unfreeze      |Unfreeze the tables in the database before loading the schema, then refreeze everything that was unfrozen after the load|Boolean  |Optional        |False             |
 |onlineChanges |Relaxes requirements to apply online changes (use SESSION:SCHEMA-CHANGE = 'NEW OBJECTS')|Boolean  |Optional        |False             |
 |commitWhenErrors|Commits transaction even if there are errors. If set to true and there are errors, it just displays a warning. If set to false and there are errors, build fails|Boolean  |Optional        |False             |
-|callback      |Callback class during schema load. Only for OpenEdge 11.3+|String   |Optional        |No default value  |
+|callbackClass      |Callback class during schema load. Only for OpenEdge 11.3+|String   |Optional        |No default value  |
 
 PCTLoadSchema inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md).
 
