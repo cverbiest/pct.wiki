@@ -1,17 +1,19 @@
-# PCTDumpSchema task -- `<pct:schema_dump />`
-
 ## Description
 
 Dumps database schema to file.
 
+## XML namespace
+
+```<pct:schema_dump />```
+
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|destFile      |Destination file to dump the schema|File     |Required        |No default value  |
-|tables        |Dumps only the selected tables. Comma-separated list|String   |Optional        |No default value  |
+| **Attribute**| **Description**|
+|:-------------|:---------------|
+|_destFile_      |Destination file to dump the schema|
+|tables        |Dumps only the selected tables. Comma-separated list||
 
-PCTDumpSchema inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md). However, PCTDumpSchema must have one and only one [PCTConnection](PCTConnection.md).
+PCTDumpSchema inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSchema must have one and only one [[PCTConnection]].
 
 ## Parameters as nested elements
 
@@ -20,8 +22,8 @@ PCTDumpSchema inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md). Ho
 Loads a specific table. Merges with the Tables attribute.
 
 ## Examples
-```
-<PCTDumpSchema destFile="schema.df" dlcHome="${env.DLC}">
+```xml
+<PCTDumpSchema destFile="schema.df" dlcHome="${DLC}">
   <PCTConnection dbName="test" singleUser="true"/>
 </PCTDumpSchema>
 ```
