@@ -32,9 +32,6 @@
   * [[XmlDocumentation]]
   * [[OEUnit]]
   * [[ABLUnit]]
-  * [[PCTASBroker]]
-  * [[PCTWSBroker]]
-  * [[PCTNSBroker]]
  * **Types**
   * [[PCTConnection]]
   * [[DBConnectionSet]]
