@@ -1,15 +1,19 @@
-# PCTCompileExt task -- `<pct:compile_ext />`
-
 ## Description
 
-This task is a rewrite of PCTCompile ; the only difference is this task is using a background Progress session, and the Java part controls the compilation. This allows more things : one example could be using custom mappers (see examples).
+This task is a rewrite of [[PCTCompile]] ; the only difference is this task is using a background Progress session, and the Java part controls the compilation. This allows more things : one example could be using custom mappers (see examples).
+
+**Warning : there are some discrepancies between the original PCTCompile task and this one ; if you encounter a bug, please first test using PCTCompile before opening an issue. Bugs in PCTCompile are always considered first.**
+
+## XML namespace
+
+```<pct:compile_ext />```
 
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|numThreads    |Starts n parallel compilation threads|Integer  |Optional        |1                 |
-|destDir       |Directory where to put compiled code|File     |Required        |No default value  |
+| **Attribute**| **Description**|
+|:-------------|:---------------|
+|numThreads    |Starts n parallel compilation threads. Default value is 1.|Integer  |Optional        |1                 |
+|**_destDir_** |Directory where to put compiled code|File     |Required        |No default value  |
 |minSize       |Compile using option MIN-SIZE=`<value>`|Boolean  |Optional        |False             |
 |MD5           |Compile using option GENERATE-MD5=`<value>`|Boolean  |Optional        |False             |
 |streamIO      |Compile using option STREAM-IO=`<value>`|Boolean  |Optional        |False             |
@@ -34,7 +38,7 @@ This task is a rewrite of PCTCompile ; the only difference is this task is using
 |multiCompile  |Set COMPILER:MULTI-COMPILE attribute|Boolean  |Optional        |False             |
 |relativePaths |Use relative paths instead of absolute paths for propath and filesets|Boolean  |Optional        |False             |
 
-PCTCompile inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md).
+PCTCompile inherits attributes from [[PCT]] and [[PCTRun]].
 
 ## Parameters as nested elements
 
@@ -47,7 +51,7 @@ Adds a file set to the file list to compile
 Adds a custom mapper
 
 ## Examples
-```
+```xml
 <PCTCompileExt destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src">
     <include name="**/*.p"/>
@@ -59,9 +63,9 @@ Adds a custom mapper
   <mapper type="flatten" />
 </PCTCompileExt>
 ```
-Compiles every .p in src directory (and subdirs) except those from src/test, with PROPATH set to src/include, and put .r in build directory (removing any subdirectory reference), i.e. foo/bar.p results in build/bar.r
+Compiles every .p in src directory (and subdirs) except those from src/test, with PROPATH set to src/include, and put .r in build directory (removing any subdirectory reference), i.e. ```src/foo/bar.p``` results in ```build/bar.r```
 
-```
+```xml
 <PCTCompileExt destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src">
     <include name="**/*.p"/>
@@ -74,7 +78,7 @@ Compiles every .p in src directory (and subdirs) except those from src/test, wit
 ```
 Compiles every .p in src directory (and subdirs), and apply a regexp for resulting file : any .p file results in a .r file appended with renamed, and any .t file results in .r file compiled in triggers directory.
 
-```
+```xml
 <PCTCompileExt numThreads="3" destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src">
     <include name="**/*.p"/>
