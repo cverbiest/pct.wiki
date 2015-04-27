@@ -20,7 +20,6 @@
   * [[PCTBinaryLoad]]
   * [[PCTDumpData]]
   * [[PCTLoadData]]
-  * [[PCTLoadDataCallback]]
   * [[PCTSchemaDoc]]
   * [[PCTLibrary]]
   * [[PCTProxygen]]
