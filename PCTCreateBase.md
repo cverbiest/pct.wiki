@@ -8,26 +8,26 @@ Creates Progress database.
 
 ## Parameters
 
-| **Attribute**| **Description**| **Required**|
-|:-------------|:---------------|:--------|
-|dbName        |Database name   |✔|
-|destDir       |Destination directory where to create the database. Default value is the current working directory.| |
-|schemaFile    |Initial dump file(s) to load into database. Separate dump filenames with commas. Files are resolved first as an absolute path, then relative to base directory. Wildcards are not expanded| |
-|structFile    |Structure description file.| |
-|blockSize     |Block size in kilobytes (1, 2, 4 or 8). Default value is 8.| |
-|noInit        |No initialization of database schema (`procopy emptyX dbName`). Default value is false.| |
-|codepage      |Copy empty database from a prolang subdirectory. Default value is empty.| |
-|wordRules     |Assign a specific word rules table to a database (ie runs a `proutil dbname -C word-rules XXX`). This command is run before loading schema (if available). | |
-|multiTenant   |Enable multitenancy for this database. Default value is false.| |
-|failOnError   |Only during schema load. Default value is true.| |
-|collation     |Load collation table (copy from `$DLC/prolang` or `$DLC/prolang/codepage`)| |
-|cpInternal    |Internal code page| |
-|newInstance   |Appends `-newInstance` in the procopy command line. Default value is false.| |
-|largeFiles    |Enable large files for this database. Default value is false.| |
-|relative      |Appends `-relative` in the procopy command line. Default value is false.| |
-|auditing      |Enable auditing for this database. Default value is false.| |
-|auditArea     |Audit tables area name| |
-|auditIndexArea|Audit indexes area name| |
+| **Attribute**| **Description**|
+|:-------------|:---------------|
+|_dbName_      |_Database name_ |
+|destDir       |Destination directory where to create the database. Default value is the current working directory.|
+|schemaFile    |Initial dump file(s) to load into database. Separate dump filenames with commas. Files are resolved first as an absolute path, then relative to base directory. Wildcards are not expanded|
+|structFile    |Structure description file.|
+|blockSize     |Block size in kilobytes (1, 2, 4 or 8). Default value is 8.|
+|noInit        |No initialization of database schema (`procopy emptyX dbName`). Default value is false.|
+|codepage      |Copy empty database from a prolang subdirectory. Default value is empty.|
+|wordRules     |Assign a specific word rules table to a database (ie runs a `proutil dbname -C word-rules XXX`). This command is run before loading schema (if available). |
+|multiTenant   |Enable multitenancy for this database. Default value is false.|
+|failOnError   |Only during schema load. Default value is true.|
+|collation     |Load collation table (copy from `$DLC/prolang` or `$DLC/prolang/codepage`)|
+|cpInternal    |Internal code page|
+|newInstance   |Appends `-newInstance` in the procopy command line. Default value is false.|
+|largeFiles    |Enable large files for this database. Default value is false.|
+|relative      |Appends `-relative` in the procopy command line. Default value is false.|
+|auditing      |Enable auditing for this database. Default value is false.|
+|auditArea     |Audit tables area name|
+|auditIndexArea|Audit indexes area name|
 
 PCTCreateBase inherits attributes from [[PCT]].
 
