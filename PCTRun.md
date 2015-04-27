@@ -19,7 +19,7 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 
 | **Attribute**| **Description**|
 |:-------------|:---------------|
-|**_procedure_**|Procedure to execute|
+|_procedure_ |Procedure to execute|
 |graphicalMode |True if you want to execute procedure using `prowin32`, `_progres` otherwise. Default value is false|
 |baseDir       |The directory in which the OpenEdge runtime should be executed. Default value is build.xml basedir|
 |failOnError   |True to throw a build exception if the OpenEdge procedure exits with a return value other than 0. Default value is true|
@@ -48,6 +48,7 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 |assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|
 |verbose       |Tells underlying procedure to be verbose (see footnote)|
 |noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|
+|mainCallback  |Callback class (implementation of `rssw.pct.IMainCallback`)|
 
 ## Parameters as nested elements
 
