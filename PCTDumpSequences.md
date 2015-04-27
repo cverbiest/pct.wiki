@@ -1,17 +1,19 @@
-# PCTDumpSequences task -- `<pct:sequences_dump />`
-
 ## Description
 
-Dumps sequences from a database to a directory
+Dumps sequences from a database to a directory.
+
+## XML namespace
+
+```<pct:sequences_dump />```
 
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|destDir       |Destination directory where to dump sequences (file name is always `_seqvals.d`)|File     |Required        ||No default value|
-|Encoding      |Set encoding to be used to dump data.|String   |Optional        |If undefined or empty, -cpstream will be used|
+| **Attribute**| **Description**|
+|:-------------|:---------------|
+|_destDir_       |Destination directory where to dump sequences (file name is always `_seqvals.d`)|
+|Encoding      |Set encoding to be used to dump data. If attribute is not set or empty, then -cpstream will be used|
 
-PCTDumpSequences inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md). However, PCTDumpSequences must have one and only one PCTConnection.
+PCTDumpSequences inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSequences must have one and only one [[PCTConnection]].
 
 ## Parameters as nested elements
 
@@ -19,7 +21,7 @@ None
 
 ## Examples
 
-```
+```xml
 <PCTDumpSequences destDir="datas" dlcHome="${env.DLC}">
   <PCTConnection dbName="test" singleUser="true" />
 </PCTDumpSequences>
