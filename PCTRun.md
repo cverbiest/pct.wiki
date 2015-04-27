@@ -17,37 +17,37 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 
 ## Parameters
 
-| **Attribute**| **Description**| **Required**|
-|:-------------|:---------------|:---------------|
-|procedure     |Procedure to execute|✔       |
-|graphicalMode |True if you want to execute procedure using `prowin32`, `_progres` otherwise. Default value is false| |
-|baseDir       |The directory in which the OpenEdge runtime should be executed. Default value is build.xml basedir| |
-|failOnError   |True to throw a build exception if the OpenEdge procedure exits with a return value other than 0. Default value is true| |
-|debugPCT      |True to keep internal temporary files on disk.| |
-|centuryYearOffset|Century Year Offset (-yy parameter)| |
-|cpInternal    |Internal code page (-cpinternal parameter)| |
-|cpStream      |Stream code page (-cpstream parameter)| |
-|cpColl        |Collation table (-cpcoll parameter)|  |
-|cpCase        |Case table (-cpcase parameter)| |
-|dirSize       |The number of compiled procedure directory entries (-D parameter)| |
-|inputChars    |The number of characters allowed in a single statement (-inp parameter)| |
-|maximumMemory |The amount of memory allocated for r-code segments (-mmax parameter)| |
-|parameter     |Parameter (-param parameter)| |
-|stackSize     |Stack size in 1KB units (-s parameter)| |
-|token         |The number of tokens allowed in a 4GL statement (-tok parameter)| |
-|compileUnderscore|COMPILE statement allows underscores (-zn parameter)| |
-|paramFile     |Parameter file (-pf parameter). -pf is always the first argument on the command line.| |
-|iniFile       |INI file (adds -basekey INI -ininame ...). Attribute is skipped if file can't be found| |
-|TTBufferSize  |Buffer Size for Temporary Tables (-Bt attribute)| |
-|MsgBufferSize |Message buffer size (-Mm attribute)| |
-|NumSep        |Thousands separator. Can be either a numeric value or a character, e.g. numsep="44" or numsep=","| |
-|NumDec        |Fractional separator. Can be either a numeric value or a character, e.g. numdec="46" or numdec="."| |
-|DebugReady    |Port on which debugger should connect (disabled by default)| |
-|tempDir       |Temporary directory for Progress runtime (-T parameter)| |
-|resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failOnError is set to false.| |
-|assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found| |
-|verbose       |Tells underlying procedure to be verbose (see footnote)| |
-|noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed| |
+| **Attribute**| **Description**|
+|:-------------|:---------------|
+|**_procedure_**|Procedure to execute|
+|graphicalMode |True if you want to execute procedure using `prowin32`, `_progres` otherwise. Default value is false|
+|baseDir       |The directory in which the OpenEdge runtime should be executed. Default value is build.xml basedir|
+|failOnError   |True to throw a build exception if the OpenEdge procedure exits with a return value other than 0. Default value is true|
+|debugPCT      |True to keep internal temporary files on disk.|
+|centuryYearOffset|Century Year Offset (-yy parameter)|
+|cpInternal    |Internal code page (-cpinternal parameter)|
+|cpStream      |Stream code page (-cpstream parameter)|
+|cpColl        |Collation table (-cpcoll parameter)|
+|cpCase        |Case table (-cpcase parameter)|
+|dirSize       |The number of compiled procedure directory entries (-D parameter)|
+|inputChars    |The number of characters allowed in a single statement (-inp parameter)|
+|maximumMemory |The amount of memory allocated for r-code segments (-mmax parameter)|
+|parameter     |Parameter (-param parameter)|
+|stackSize     |Stack size in 1KB units (-s parameter)|
+|token         |The number of tokens allowed in a 4GL statement (-tok parameter)|
+|compileUnderscore|COMPILE statement allows underscores (-zn parameter)|
+|paramFile     |Parameter file (-pf parameter). -pf is always the first argument on the command line.|
+|iniFile       |INI file (adds -basekey INI -ininame ...). Attribute is skipped if file can't be found|
+|TTBufferSize  |Buffer Size for Temporary Tables (-Bt attribute)|
+|MsgBufferSize |Message buffer size (-Mm attribute)|
+|NumSep        |Thousands separator. Can be either a numeric value or a character, e.g. numsep="44" or numsep=","|
+|NumDec        |Fractional separator. Can be either a numeric value or a character, e.g. numdec="46" or numdec="."|
+|DebugReady    |Port on which debugger should connect (disabled by default)|
+|tempDir       |Temporary directory for Progress runtime (-T parameter)|
+|resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failOnError is set to false.|
+|assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|
+|verbose       |Tells underlying procedure to be verbose (see footnote)|
+|noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|
 
 ## Parameters as nested elements
 
