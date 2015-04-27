@@ -8,9 +8,9 @@ This task also adds ```/.pct/``` to the default excluded files.
 ```<pct:dlc_home />```
 
 ## Parameters
-| **Attribute**| **Description**| **Required**|
-|:-------------|:---------------|:---------------|
-|value         |OpenEdge installation directory| ✔ |
+| **Attribute**| **Description**|
+|:-------------:|:---------------|
+| **_value_** |OpenEdge installation directory|
 
 ## Parameters as nested elements
 None
