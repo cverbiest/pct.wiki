@@ -1,4 +1,3 @@
- * [[Overview]]
  * [[QuickStart]]
  * [[Screenshots]]
  * [[Changelog]]
