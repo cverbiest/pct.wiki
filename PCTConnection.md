@@ -45,7 +45,7 @@ As of build #165, it is possible to define database connection references. When 
   <DBConnection dbName="db2" dbDir="." />
 </PCTRun>
 ```
-On the command line will be appended the following parameters : `-db foo -pf conf/param.pf -ld bar`
+On the command line will be appended the following parameters : `-db foo -pf conf/param.pf -ld bar -db db2`
 
 ```xml
 <project>
