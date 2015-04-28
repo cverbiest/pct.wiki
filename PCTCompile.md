@@ -11,6 +11,8 @@ Compiles OpenEdge procedures and classes.
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:---------------:|
 |destDir ‡ |Directory where to put compiled code|None|
+|stopOnError   |If set to true, stop compilation as soon as an error occurs.|True.|
+|multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. |False|
 |minSize       |Boolean value of `MIN-SIZE` option.|False|
 |MD5           |Boolean value of `GENERATE-MD5` option.|False|
 |streamIO      |Boolean value of `STREAM-IO` option.|False|
@@ -34,10 +36,8 @@ Compiles OpenEdge procedures and classes.
 |noCompile     |Just prints files to recompile with the reason why, without executing COMPILE statement.|False|
 |languages     |Identifies which language segments to include in the compiled r-code. `LANGUAGES` option of the COMPILE statement|None|
 |textGrowth    |`TEXT-SEG-GROWTH` option of the COMPILE statement.|None|
-|multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. |False|
 |relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. |False|
 |progPerc      |Show progression percentage every `x` percent.|0 (not displayed)|
-|stopOnError   |If set to true, stop compilation as soon as an error occurs.|True.|
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
