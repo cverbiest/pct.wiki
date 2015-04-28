@@ -37,6 +37,7 @@ This task is a rewrite of [[PCTCompile]] ; the only difference is this task is u
 |textGrowth    |TEXT-SEG-GROWTH option of the COMPILE statement|Integer  |Optional        |No default value  |
 |multiCompile  |Set COMPILER:MULTI-COMPILE attribute|Boolean  |Optional        |False             |
 |relativePaths |Use relative paths instead of absolute paths for propath and filesets|Boolean  |Optional        |False             |
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTCompile inherits attributes from [[PCT]] and [[PCTRun]].
 
