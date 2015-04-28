@@ -10,7 +10,7 @@ Loads database schema.
 
 | **Attribute**| **Description**|**Default value**|
 |:-------------|:---------------|:---------------:|
-| srcFile (‡)    |File containing the schema dump|None|
+| srcFile (‡)    |DF file to be loaded|None|
 |unfreeze      |Unfreeze the tables in the database before loading the schema, then refreeze everything that was unfrozen after the load.|False|
 |onlineChanges |Relaxes requirements to apply online changes (use `SESSION:SCHEMA-CHANGE = 'NEW OBJECTS'`). |False|
 |commitWhenErrors|Commits transaction even if there are errors. If set to true and there are errors, it just displays a warning. If set to false and there are errors, build fails.|False|
@@ -28,14 +28,14 @@ Adds a resource collection to be loaded in database
 ## Examples
 
 ```xml
-<PCTLoadSchema srcFile="schema.df" dlcHome="${env.DLC}">
+<PCTLoadSchema srcFile="schema.df" dlcHome="${DLC}">
   <PCTConnection dbName="test" singleUser="true" />
 </PCTLoadSchema>
 ```
 Connects in single-user mode to test.db and loads schema from schema.df
 
 ```xml
-<PCTLoadSchema dlcHome="${env.DLC}">
+<PCTLoadSchema dlcHome="${DLC}">
   <PCTConnection dbName="test" singleUser="true" />
   <fileset dir="schema" includes="*.df" />
 </PCTLoadSchema>
