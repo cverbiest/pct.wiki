@@ -28,6 +28,8 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 |noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|False|
 |mainCallback  |Callback class (implementation of `rssw.pct.IMainCallback`)|None|
 |debugPCT      |True to keep internal temporary files on disk.|False|
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
 ## OpenEdge parameters
 
@@ -56,6 +58,8 @@ Those parameters are mapped to OpenEdge parameters, so they don't **directly** r
 |debugReady    |Port on which debugger should connect (disabled by default)|None|
 |tempDir       |Temporary directory for Progress runtime (-T parameter)|None|
 |assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|None|
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
 ## Parameters as nested elements
 
