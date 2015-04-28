@@ -10,7 +10,7 @@ Creates Progress database.
 
 | **Attribute**| **Description**|
 |:-------------|:---------------|
-| dbName ‡      |_Database name_ |
+| dbName ‡      |Database name |
 |destDir       |Destination directory where to create the database. Default value is the current working directory.|
 |schemaFile    |Initial dump file(s) to load into database. Separate dump filenames with commas. Files are resolved first as an absolute path, then relative to base directory. Wildcards are not expanded|
 |structFile    |Structure description file.|
@@ -58,7 +58,7 @@ Creates a new ODBC schema holder inside a database. If a schema holder is define
 ```xml
 <PCTCreateBase dbName="MyDB" dlcHome="${env.DLC}" />
 ```
-Creates an empty database named MyDB in current directory. Command line used is procopy empty8 MyDB
+Creates an empty database named MyDB in current directory. Command line used is `procopy empty8 MyDB`
 
 ```xml
 <PCTCreateBase dbName="MyDB" destDir="MyDir" dlcHome="${env.DLC}" schemaFile="/home/test/MySchema.df" wordRules="1">
@@ -70,7 +70,7 @@ Creates an empty database named MyDB in current directory. Command line used is 
   </sort>
 </PCTCreateBase>
 ```
-Creates an empty database named !MyDB in MyDir subdir of the current directory, then load proword.1 word break table (`_proutil MyDB -C word-rules 1`), and then loads schema from /home/test/MySchema.df, followed by every .df file in directory `foo`, sorted by descending modification date.
+Creates an empty database named MyDB in MyDir subdir of the current directory, then load proword.1 word break table (`_proutil MyDB -C word-rules 1`), and then loads schema from /home/test/MySchema.df, followed by every .df file in directory `foo`, sorted by descending modification date.
 
 ```xml
 <echo file="test.st">
@@ -83,9 +83,3 @@ Creates an empty database named !MyDB in MyDir subdir of the current directory, 
 ```
 Creates a database structure from test.st file (`_proutil prostrct create test test.st`) and then `procopy $DLC/prolang/utf/empty8 test`.
 
-```xml
-<PCTCreateBase dbName="test" dlcHome="${env.DLC}">
-  <OracleHolder dbName="ora1" oracleVersion="8" codepage="iso8859-1" collation="BASIC" schemaFile="oradump.df" />
-</PCTCreateBase>
-```
-Creates a new empty database, containing a schema holder for an ora1 oracle database, using a specific codepage and collation table, and loads oradump.df into database. The .df file should be generated using `prodict/ora/_gendsql.p` program (prodict.pl package in $DLC), or using the not-developed-yet DFConvert task
