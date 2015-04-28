@@ -1,8 +1,10 @@
-# PCTVersion task -- `<pct:version />`
-
 ## Description
 
 Displays PCT version being used.
+
+## XML namespace
+
+`<pct:version />`
 
 ## Parameters
 
@@ -17,4 +19,4 @@ None
 ```
 <PCTVersion />
 ```
-Displays PCT Version 0.17 - Build 148
+Displays PCT Version 1.0 - Build 194
