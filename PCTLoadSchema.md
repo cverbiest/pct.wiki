@@ -9,7 +9,7 @@ Loads database schema.
 ## Parameters
 
 | **Attribute**| **Description**|**Default value**|
-|:-------------|:---------------|:---------------|
+|:-------------|:---------------|:---------------:|
 | srcFile (‡)    |File containing the schema dump|None|
 |unfreeze      |Unfreeze the tables in the database before loading the schema, then refreeze everything that was unfrozen after the load.|False|
 |onlineChanges |Relaxes requirements to apply online changes (use `SESSION:SCHEMA-CHANGE = 'NEW OBJECTS'`). |False|
