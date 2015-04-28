@@ -23,32 +23,39 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 |graphicalMode |True if you want to execute procedure using `prowin32`, `_progres` otherwise.|False|
 |baseDir       |The directory in which the OpenEdge runtime should be executed. |_Project's basedir_|
 |failOnError   |True to throw a build exception if the OpenEdge procedure exits with a return value other than 0.|True|
+|resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failOnError is set to false.|None|
+|verbose       |Tells underlying procedure to be verbose (see footnote)|False|
+|noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|False|
+|mainCallback  |Callback class (implementation of `rssw.pct.IMainCallback`)|None|
 |debugPCT      |True to keep internal temporary files on disk.|False|
-|centuryYearOffset|Century Year Offset (-yy parameter)|None|
+
+## OpenEdge parameters
+
+Those parameters are mapped to OpenEdge parameters, so they don't **directly** relate to PCT.
+
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:---------------:|
+|iniFile       |INI file (adds -basekey INI -ininame ...). Attribute is skipped if file can't be found|None|
 |cpInternal    |Internal code page (-cpinternal parameter)|None|
 |cpStream      |Stream code page (-cpstream parameter)|None|
 |cpColl        |Collation table (-cpcoll parameter)|None|
 |cpCase        |Case table (-cpcase parameter)|None|
+|NumSep        |Thousands separator. Can be either a numeric value or a character, e.g. numsep="44" or numsep=","|None|
+|NumDec        |Fractional separator. Can be either a numeric value or a character, e.g. numdec="46" or numdec="."|None|
+|centuryYearOffset|Century Year Offset (-yy parameter)|None|
+|parameter     |Parameter (-param parameter)|None|
 |dirSize       |The number of compiled procedure directory entries (-D parameter)|None|
 |inputChars    |The number of characters allowed in a single statement (-inp parameter)|None|
 |maximumMemory |The amount of memory allocated for r-code segments (-mmax parameter)|None|
-|parameter     |Parameter (-param parameter)|None|
 |stackSize     |Stack size in 1KB units (-s parameter)|None|
 |token         |The number of tokens allowed in a 4GL statement (-tok parameter)|None|
-|compileUnderscore|COMPILE statement allows underscores (-zn parameter)|False|
-|paramFile     |Parameter file (-pf parameter). -pf is always the first argument on the command line.|None|
-|iniFile       |INI file (adds -basekey INI -ininame ...). Attribute is skipped if file can't be found|None|
 |TTBufferSize  |Buffer Size for Temporary Tables (-Bt attribute)|None|
 |MsgBufferSize |Message buffer size (-Mm attribute)|None|
-|NumSep        |Thousands separator. Can be either a numeric value or a character, e.g. numsep="44" or numsep=","|None|
-|NumDec        |Fractional separator. Can be either a numeric value or a character, e.g. numdec="46" or numdec="."|None|
+|compileUnderscore|COMPILE statement allows underscores (-zn parameter)|False|
+|paramFile     |Parameter file (-pf parameter). -pf is always the first argument on the command line.|None|
 |DebugReady    |Port on which debugger should connect (disabled by default)|None|
 |tempDir       |Temporary directory for Progress runtime (-T parameter)|None|
-|resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failOnError is set to false.|None|
 |assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|None|
-|verbose       |Tells underlying procedure to be verbose (see footnote)|False|
-|noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|False|
-|mainCallback  |Callback class (implementation of `rssw.pct.IMainCallback`)|None|
 
 ## Parameters as nested elements
 
