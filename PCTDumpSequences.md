@@ -10,8 +10,9 @@ Dumps sequences from a database to a directory.
 
 | **Attribute**| **Description**|
 |:-------------|:---------------|
-|_destDir_       |Destination directory where to dump sequences (file name is always `_seqvals.d`)|
-|Encoding      |Set encoding to be used to dump data. If attribute is not set or empty, then -cpstream will be used|
+|destDir ‡       |Destination directory where to dump sequences (file name is always `_seqvals.d`)|
+|encoding      |Set encoding to be used to dump data. If attribute is not set or empty, then -cpstream will be used|
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTDumpSequences inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSequences must have one and only one [[PCTConnection]].
 
