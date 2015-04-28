@@ -11,7 +11,7 @@ Creates Progress database.
 | **Attribute**| **Description**|Default value|
 |:-------------|:---------------|:---------------:|
 | dbName ‡      |Database name |None|
-|destDir       |Destination directory where to create the database.|_Project's basedir|
+|destDir       |Destination directory where to create the database.|_Project's basedir_|
 |schemaFile    |Initial dump file(s) to load into database. Separate dump filenames with commas. Files are resolved first as an absolute path, then relative to base directory. Wildcards are not expanded|None|
 |structFile    |Structure description file.|None|
 |blockSize     |Block size in kilobytes (1, 2, 4 or 8).|8|
