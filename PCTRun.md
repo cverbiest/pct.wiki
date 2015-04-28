@@ -49,11 +49,11 @@ Those parameters are mapped to OpenEdge parameters, so they don't **directly** r
 |maximumMemory |The amount of memory allocated for r-code segments (-mmax parameter)|None|
 |stackSize     |Stack size in 1KB units (-s parameter)|None|
 |token         |The number of tokens allowed in a 4GL statement (-tok parameter)|None|
-|TTBufferSize  |Buffer Size for Temporary Tables (-Bt attribute)|None|
-|MsgBufferSize |Message buffer size (-Mm attribute)|None|
+|ttBufferSize  |Buffer Size for Temporary Tables (-Bt attribute)|None|
+|msgBufferSize |Message buffer size (-Mm attribute)|None|
 |compileUnderscore|COMPILE statement allows underscores (-zn parameter)|False|
 |paramFile     |Parameter file (-pf parameter). -pf is always the first argument on the command line.|None|
-|DebugReady    |Port on which debugger should connect (disabled by default)|None|
+|debugReady    |Port on which debugger should connect (disabled by default)|None|
 |tempDir       |Temporary directory for Progress runtime (-T parameter)|None|
 |assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|None|
 
