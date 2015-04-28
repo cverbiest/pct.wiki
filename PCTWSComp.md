@@ -8,14 +8,15 @@ Converts Webspeed HTML files to .w
 
 ## Parameters
 
-| **Attribute**| **Description**|
-|:-------------|:---------------|
-|**_destDir_** |Directory where to put .w files|
-|failOnError   |If task should end after a failed file transformation. Default value is false.|
-|forceCompile  |Always rebuild every HTML file. Default value is false|
-|Debug         |Adds debug to e4gl-gen.p options. Default value is false|
-|KeepMetaContentType|Adds keep-meta-content-type to e4gl-gen.p options. Default value is false|
-|WebObject     |Adds web-object to e4gl-gen.p options. If false, adds include option. Default value is true.|
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:---------------:|
+|destDir ‡ |Directory where to put .w files|None|
+|failOnError   |If task should end after a failed file transformation.|False|
+|forceCompile  |Always rebuild every HTML file. |False|
+|Debug         |Adds `debug` to `e4gl-gen.p` options. |False|
+|KeepMetaContentType|Adds `keep-meta-content-type` to `e4gl-gen.p` options. |False|
+|WebObject     |Adds `web-object` to `e4gl-gen.p` options. If false, adds include option. |True|
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTWSComp inherits attributes from [[PCT]] and [[PCTRun]].
 
