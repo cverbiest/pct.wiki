@@ -16,10 +16,23 @@ This task also adds ```/.pct/``` to the default excluded files.
 None
 
 ## Examples
+
+### Example 1
 ```xml
-<!-- Before <DlcHome /> is set, you have to specify a value for dlcHome attribute -->
-<PCTRun procedure="test.p" dlcHome="/path/to/dlc" />
-<!-- From then, you don't have to specify dlcHome attribute -->
 <DlcHome value="/path/to/dlc" />
-<PCTRun procedure="test.p" />
 ```
+Will use `/path/to/dlc` in any subsequent PCT task.
+### Example 2
+```xml
+<DlcHome value="${DLC}" />
+```
+Will use the content of the DLC variable in any subsequent PCT task. This DLC variable is usually passed from the command line :
+```
+ant -DDLC=/path/to/dlc targetName
+```
+### Example 3
+```xml
+<property environment="env"/>
+<DlcHome value=${env.DLC}" />
+```
+Will use the content of the DLC environment variable in any subsequent PCT task.
