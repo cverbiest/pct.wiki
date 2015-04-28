@@ -1,8 +1,10 @@
-# PCTDumpIncremental task -- `<pct:incr_dump />`
-
 ## Description
 
 Creates a schema diff file between two databases. This is a wrapper around prodict/dump\_inc.p.
+
+## XML namespace
+
+```<pct:incr_dump />```
 
 ## Parameters
 
