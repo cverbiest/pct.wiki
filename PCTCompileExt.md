@@ -13,7 +13,7 @@ This task is a rewrite of [[PCTCompile]] ; the only difference is this task is u
 | **Attribute**| **Description**|
 |:-------------|:---------------|
 |numThreads    |Starts n parallel compilation threads. Default value is 1.|Integer  |Optional        |1                 |
-|**_destDir_** |Directory where to put compiled code|File     |Required        |No default value  |
+|destDir ‡ |Directory where to put compiled code|File     |Required        |No default value  |
 |minSize       |Compile using option MIN-SIZE=`<value>`|Boolean  |Optional        |False             |
 |MD5           |Compile using option GENERATE-MD5=`<value>`|Boolean  |Optional        |False             |
 |streamIO      |Compile using option STREAM-IO=`<value>`|Boolean  |Optional        |False             |
