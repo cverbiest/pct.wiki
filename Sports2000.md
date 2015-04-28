@@ -8,8 +8,9 @@ Creates a sports2000 database
 
 | **Attribute**| **Description**|
 |:-------------|:---------------|
-|_dbName_        |Database name   |
+|dbName ‡        |Database name   |
 |destDir       |Destination directory where to create the database. Default value is current work directory.|
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTCreateBase inherits attributes from [[PCT]].
 
