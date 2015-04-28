@@ -8,36 +8,38 @@ Compiles OpenEdge procedures and classes.
 
 ### Parameters
 
-| **Attribute**| **Description**|
-|:-------------|:---------------|
-|**_destDir_** |Directory where to put compiled code|
-|minSize       |Boolean value of `MIN-SIZE` option. Default value is false|
-|MD5           |Boolean value of `GENERATE-MD5` option. Default value is false|
-|streamIO      |Boolean value of `STREAM-IO` option. Default value is false|
-|v6Frame       |Boolean value of `V6FRAME` option. Default value is false|
-|runList       |True to generate a `.run` file for each compiled file, which summarizes RUN statements|
-|listing       |Boolean value of `LISTING` option. Generated file name is identical to source file name, and is stored in `xrefDir`. Default value is false|
-|listingSource |Generates listing file from preprocessed source code (value `preprocessor`) or from standard source code (empty value or not defined).|
-|preprocess    |Boolean value of `PREPROCESS`attribute. Generated file name appends .preprocess to source file name, and is stored in `preprocessDir`. Default value is false.|
-|preprocessDir |Target directory where preprocessed files are written. Default value is `<destDir>/.pct` |
-|debugListing  |Boolean value of `DEBUG-LIST` option. Generated file name appends .dbg to file name, and is stored in `debugListingDir`. Default value is false.|
-|debugListingDir|Target directory where debug listing files are written. Default value is `destDir/.pct`.|
-|stringXref    |Boolean value of `STRING-XREF`option. Generated file name appends .strxref to source file name. Default value is false.|
-|appendStringXref|Appends `STRING-XREF` to a single file. Default value is false.|
-|keepXref      |Keeps the generated XREF file for each file. Generated file name replaces extension of source file name with `.xref`. Default value is false.|
-|noParse       |Always recompile, and skip XREF generation as well as .crc and .inc files. Default value is false.|
-|xrefDir       |Target directory where PCT files (CRC, includes, preprocess, listing) will be created. Default value is `<destDir>/.pct`.|
-|xmlXref       |Generates XREF in XML format. Default value is false.|
-|forceCompile  |Always compile everything. Default value is false.|
-|xcode         |Compiles using XCODE option. Default value is false.|
-|xcodeKey      |Sets specific key for encrypted procedures.|
-|noCompile     |Just prints files to recompile with the reason why, without executing COMPILE statement. Default value is false.|
-|languages     |Identifies which language segments to include in the compiled r-code. `LANGUAGES` option of the COMPILE statement|
-|textGrowth    |`TEXT-SEG-GROWTH` option of the COMPILE statement. No default value.|
-|multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. Default value is false.|
-|relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. Default value is false.|
-|progPerc      |Show progression percentage every `x` percent. Default value is 0 (not displayed).|
-|stopOnError   |If set to true, stop compilation as soon as an error occurs. Default value is true.|
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:---------------:|
+|destDir ‡ |Directory where to put compiled code|None|
+|minSize       |Boolean value of `MIN-SIZE` option.|False|
+|MD5           |Boolean value of `GENERATE-MD5` option.|False|
+|streamIO      |Boolean value of `STREAM-IO` option.|False|
+|v6Frame       |Boolean value of `V6FRAME` option. |False|
+|runList       |True to generate a `.run` file for each compiled file, which summarizes RUN statements|False|
+|listing       |Boolean value of `LISTING` option. Generated file name is identical to source file name, and is stored in `xrefDir`|False|
+|listingSource |Generates listing file from preprocessed source code (value `preprocessor`) or from standard source code (empty value or not defined).|False|
+|preprocess    |Boolean value of `PREPROCESS`attribute. Generated file name appends .preprocess to source file name, and is stored in `preprocessDir`.|False|
+|preprocessDir |Target directory where preprocessed files are written.|`<destDir>/.pct` |
+|debugListing  |Boolean value of `DEBUG-LIST` option. Generated file name appends .dbg to file name, and is stored in `debugListingDir`.|False|
+|debugListingDir|Target directory where debug listing files are written. |`destDir/.pct`.|
+|stringXref    |Boolean value of `STRING-XREF`option. Generated file name appends .strxref to source file name. |False|
+|appendStringXref|Appends `STRING-XREF` to a single file. |False|
+|keepXref      |Keeps the generated XREF file for each file. Generated file name replaces extension of source file name with `.xref`. |False|
+|noParse       |Always recompile, and skip XREF generation as well as .crc and .inc files. |False|
+|xrefDir       |Target directory where PCT files (CRC, includes, preprocess, listing) will be created. |`<destDir>/.pct`.|
+|xmlXref       |Generates XREF in XML format.|False.|
+|forceCompile  |Always compile everything.|False.|
+|xcode         |Compiles using XCODE option.|False.|
+|xcodeKey      |Sets specific key for encrypted procedures.|None|
+|noCompile     |Just prints files to recompile with the reason why, without executing COMPILE statement.|False|
+|languages     |Identifies which language segments to include in the compiled r-code. `LANGUAGES` option of the COMPILE statement|None|
+|textGrowth    |`TEXT-SEG-GROWTH` option of the COMPILE statement.|None|
+|multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. |False|
+|relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. |False|
+|progPerc      |Show progression percentage every `x` percent.|0 (not displayed)|
+|stopOnError   |If set to true, stop compilation as soon as an error occurs.|True.|
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
 PCTCompile inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md).
 
