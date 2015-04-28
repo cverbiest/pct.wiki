@@ -13,9 +13,9 @@ Converts Webspeed HTML files to .w
 |destDir ‡ |Directory where to put .w files|None|
 |failOnError   |If task should end after a failed file transformation.|False|
 |forceCompile  |Always rebuild every HTML file. |False|
-|Debug         |Adds `debug` to `e4gl-gen.p` options. |False|
-|KeepMetaContentType|Adds `keep-meta-content-type` to `e4gl-gen.p` options. |False|
-|WebObject     |Adds `web-object` to `e4gl-gen.p` options. If false, adds include option. |True|
+|debug         |Adds `debug` to `e4gl-gen.p` options. |False|
+|keepMetaContentType|Adds `keep-meta-content-type` to `e4gl-gen.p` options. |False|
+|webObject     |Adds `web-object` to `e4gl-gen.p` options. If false, adds include option. |True|
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTWSComp inherits attributes from [[PCT]] and [[PCTRun]].
@@ -28,7 +28,7 @@ Adds a file set to the file list to compile
 
 ## Examples
 ```xml
-<PCTWSComp destDir="build" dlcHome="${env.DLC}">
+<PCTWSComp destDir="build">
   <fileset dir="." includes="test.html" />
 </PCTWSComp>
 ```
