@@ -33,7 +33,7 @@ Database to migrate to
 
 ## Examples
 
-```
+```xml
 <PCTDumpIncremental destFile="incr.df">
   <SourceDb dbName="db1" singleUser="true" />
   <TargetDb dbName="db2" singleUser="true" />
