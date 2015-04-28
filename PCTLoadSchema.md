@@ -10,12 +10,12 @@ Loads database schema.
 
 | **Attribute**| **Description**|**Default value**|
 |:-------------|:---------------|:---------------:|
-| srcFile (‡)    |DF file to be loaded|None|
+| srcFile ‡    |DF file to be loaded|None|
 |unfreeze      |Unfreeze the tables in the database before loading the schema, then refreeze everything that was unfrozen after the load.|False|
 |onlineChanges |Relaxes requirements to apply online changes (use `SESSION:SCHEMA-CHANGE = 'NEW OBJECTS'`). |False|
 |commitWhenErrors|Commits transaction even if there are errors. If set to true and there are errors, it just displays a warning. If set to false and there are errors, build fails.|False|
 |callbackClass      |Callback class during schema load. Only for OpenEdge 11.3+|None|
-‡ Mandatory attribute
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTLoadSchema inherits attributes from [[PCT]] and [[PCTRun]].
 
