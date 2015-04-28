@@ -10,7 +10,7 @@ Creates Progress database.
 
 | **Attribute**| **Description**|
 |:-------------|:---------------|
-|_dbName_      |_Database name_ |
+| dbName ‡      |_Database name_ |
 |destDir       |Destination directory where to create the database. Default value is the current working directory.|
 |schemaFile    |Initial dump file(s) to load into database. Separate dump filenames with commas. Files are resolved first as an absolute path, then relative to base directory. Wildcards are not expanded|
 |structFile    |Structure description file.|
@@ -28,6 +28,7 @@ Creates Progress database.
 |auditing      |Enable auditing for this database. Default value is false.|
 |auditArea     |Audit tables area name|
 |auditIndexArea|Audit indexes area name|
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTCreateBase inherits attributes from [[PCT]].
 
