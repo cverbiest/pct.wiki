@@ -1,5 +1,11 @@
 # Changelog
 
+## QA Build # (not yet released)
+  * Added [[GenericCoverage]] task
+  * Added flattenDbg attribut in [[PCTCompile]]
+  * Fixed issue #76
+  * Error handling in [[PCTProxygen]]
+
 ## QA Build #194 (March 13th, 2015)
   * Added pct:dlc\_home type
   * Added analyzerClass attribute to PCTLoadSchema
