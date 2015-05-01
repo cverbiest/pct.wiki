@@ -12,14 +12,14 @@ The PCT plug-in comes as a single .jar file (as of build #167).
 
 Before you can use the PCT tasks in your build scripts, you have to add them to your system. The simplest way to install PCT is to copy the JAR file into the `$ANT_HOME/lib` directory. In this case, you just have to declare the tasks in your build script as follows :
 
-```
+```xml
 <taskdef resource="PCT.properties" />
 <typedef resource="types.properties" />
 <!-- Next line only for tasks using OpenEdge parser, see ClassDocumentation task -->
 <typedef resource="extras.properties" />
 ```
 It's also possible to keep PCT.jar in a separate directory. In this case, declare the tasks as follows :
-```
+```xml
 <taskdef resource="PCT.properties" classpath="/path/to/PCT.jar" />
 <typedef resource="types.properties" classpath="/path/to/PCT.jar" />
 <!-- Next line only for tasks using OpenEdge parser, see ClassDocumentation task -->
@@ -33,7 +33,7 @@ ant -DPCT-SRC=true your_target_name
 When working with source code, you'll need a working OpenEdge development license with development tools and include files.
 
 PCT tasks can be used with XML namespaces. Check Antlib namespaces before using that. One way to use PCT this way is to declare the pct namespace in your project :
-```
+```xml
 <project xmlns:pct="antlib:eu/rssw/pct" xmlns:extras="antlib:eu/rssw/pct/oedoc">
   <!-- Next two lines only if PCT.jar doesn't live in $ANT_HOME/lib -->
   <taskdef uri="antlib:eu/rssw/pct" resource="eu/rssw/pct/antlib.xml" classpath="/path/to/PCT.jar" />
@@ -42,7 +42,7 @@ PCT tasks can be used with XML namespaces. Check Antlib namespaces before using 
 </project>
 ```
 After having declared PCT, you'll be able to use PCT tasks in this manner :
-```
+```xml
   <pct:run procedure="..." />
   <pct:compile ... /> 
 ```
