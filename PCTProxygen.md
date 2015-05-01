@@ -10,9 +10,11 @@ Generate proxies based on PXG/XPXG files
 
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:--------:|
-|srcFile       |PXG or XPXG file to use|No default value  |
+|srcFile ‡     |PXG or XPXG file to use|No default value  |
 |keepFiles     |Leave proxy files|False               |
-|workingDirectory|Working directory|Project's basedir|
+|workingDirectory ‡|Working directory|Project's basedir|
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
 ## Parameters as nested elements
 
