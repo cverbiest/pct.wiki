@@ -2,7 +2,7 @@
 
 This page summarize frequently asked questions (and answers) around build automation with Ant, PCT and OpenEdge. 
 
-## How to report bugs
+### How to report bugs
 
 Please use the Issues page on GitHub. Always include your version of PCT and OpenEdge ; you can easily get this information by including the following statements in your build.xml :
 ```xml
