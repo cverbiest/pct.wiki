@@ -25,6 +25,7 @@ Create OpenEdge library (.pl)
 |excludesFile  |The name of a file. Each line of this file is taken to be an exclude pattern.|None|
 |defaultExcludes|Indicates whether default excludes should be used or not ("yes"/"no"). Default excludes are used when omitted.|True|
 † Only one of those attributes is mandatory ‡ Mandatory attribute
+
 PCTLibrary inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
