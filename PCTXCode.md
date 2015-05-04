@@ -1,17 +1,20 @@
-# PCTXCode task -- `<pct:xcode />`
-
 ## Description
 
 This task encrypts procedures and include files using the Progress xcode utility.
 
+## XML Namespace
+
+`<pct:xcode />`
+
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|destDir       |Where encrypted files should be dropped|File     |Required        |No default value  |
-|key           |Encryption key (-k argument)|String   |Optional        |Default Progress key|
-|lowercase     |If files should be converted to lowercase before encryption (-l argument)|Boolean  |Optional        |False             |
-|overwrite     |Always overwrite files|Boolean  |Optional        |False             |
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:--------:|
+|destDir ‡     |Where encrypted files should be dropped|None|
+|key           |Encryption key (-k argument)|Default key|
+|lowercase     |If files should be converted to lowercase before encryption (-l argument)|False             |
+|overwrite     |Always overwrite files|False             |
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 ## Parameters as nested elements
 
@@ -21,11 +24,9 @@ Adds a file set to the file list to encrypt
 
 ## Examples
 
-```
-<PCTXCode destDir="xbuild" key="mykey" dlcHome="${env.DLC}">
-  <fileset dir=".">
-    <include name="*.p" />
-  </fileset>
+```xml
+<PCTXCode destDir="xbuild" key="mykey">
+  <fileset dir="." includes="*.p" />
 </PCTXCode>
 ```
-Encrypt every .p file in current directory using mykey key, and drop files in xbuild directory.
+Encrypt every .p file in current directory using mykey `key`, and drop files in xbuild directory.
