@@ -1,20 +1,23 @@
-# PCTBinaryDump task -- `<pct:binary_dump />`
-
 ## Description
 
-Dump binary datas from database. Tables starting with `_` and SYS are always ignored.
+Dump binary datas from database. Tables starting with `_` and `SYS` are always ignored.
+
+## XML namespace
+
+`<pct:binary_dump />`
 
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|dest          |Destination directory|File     |Required        |No default value  |
-
-PCTBinaryDump inherits attributes from [PCT](PCT.md).
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:--------:|
+|dest   ‡      |Destination directory|None|
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
+PCTBinaryDump inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
-### [PCTConnection](PCTConnection.md)
+### [[PCTConnection]]
 
 One and only one connection should be used with this task.
 
@@ -24,15 +27,15 @@ Comma-separated list of patterns of tables that must be included/excluded ; all 
 
 ## Examples
 
-```
-<PCTBinaryDump dest="outputDir" dlcHome="${env.DLC}" >
+```xml
+<PCTBinaryDump dest="outputDir">
   <PCTConnection dbName="foo" dbDir="base" singleUser="true" />
 </PCTBinaryDump>
 ```
 Dump every table in foo database.
 
-```
-<PCTBinaryDump dest="outputDir" dlcHome="${env.DLC}" >
+```xml
+<PCTBinaryDump dest="outputDir">
   <PCTConnection dbName="foo" dbDir="base" singleUser="true" />
   <exclude name="b*" />
   <include name="ba*" />
