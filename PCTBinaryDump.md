@@ -1,6 +1,6 @@
 ## Description
 
-Dump binary datas from database. Tables starting with `_` and `SYS` are always ignored.
+Create binary dump (.bd) files using `proutil -C dump`. Tables starting with `_` and `SYS` are always ignored.
 
 ## XML namespace
 
