@@ -16,7 +16,10 @@ None
 
 ## Examples
 
-```
+```xml
 <PCTVersion />
 ```
-Displays PCT Version 1.0 - Build 194
+Will display :
+```
+[PCTVersion] PCT Version : jenkins-Dev1-PCT-376
+```
