@@ -1,29 +1,32 @@
-# ProgressVersion task -- `<pct:progress_version />`
-
 ## Description
 
 Stores the Progress version in properties.
 
+## XML namespace
+
+`<pct:progress_version />`
+
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|dlcHome       |Progress installation directory|File     |Required        |No default value  |
-|majorVersion  |Major version (extracts "10" from 10.0B02)|String   |Optional        |
-|minorVersion  |Minor version (extracts "0" from 10.0B02)|String   |Optional        |
-|revision      |Revision (extracts "B" from 10.0B02)|String   |Optional        |
-|patchLevel    |Patch level (extracts "02" from 10.0B02)|String   |Optional        |
-|fullVersion   |Extracts the full string from $DLC/version|String   |Optional        |
-|reducedVersion|Extracts only the version from $DLC/version|String   |Optional        |
-|arch          |Property is set to "32 bits" or "64 bits"|String   |Optional        |
-|rcodeVersion  |R-Code version  |String   |Optional        |
-
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:--------:|
+|dlcHome ‡     |Progress installation directory|None|
+|majorVersion  |Major version (extracts "10" from 10.0B02)| |
+|minorVersion  |Minor version (extracts "0" from 10.0B02)| |
+|revision      |Revision (extracts "B" from 10.0B02)| |
+|patchLevel    |Patch level (extracts "02" from 10.0B02)| |
+|fullVersion   |Extracts the full string from $DLC/version| |
+|reducedVersion|Extracts only the version from $DLC/version| |
+|arch          |Property is set to "32 bits" or "64 bits"| |
+|rcodeVersion  |R-Code version  | |
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
 ## Parameters as nested elements
 None
 
 ## Examples
-```
+```xml
 <ProgressVersion dlcHome="/path/to/dlc" majorVersion="major" minorVersion="minor" patchLevel="patch" fullVersion="full" />
 <echo message="${major} -- ${minor} -- ${patch}" />
 <echo message="${full}" />
