@@ -2,10 +2,11 @@
 
 ## QA Build # (not yet released)
   * Added [[GenericCoverage]] task
-  * Added flattenDbg attribut in [[PCTCompile]]
+  * Added flattenDbg attribute in [[PCTCompile]]
   * Fixed issue #76
   * Error handling in [[PCTProxygen]]
   * Changed version numbers in PCTVersion
+  * Added ResourceCollection support to PCTProxygen (issue #97)
 
 ## QA Build #194 (March 13th, 2015)
   * Added pct:dlc\_home type
