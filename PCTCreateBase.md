@@ -12,11 +12,12 @@ Creates Progress database.
 |:-------------|:---------------|:---------------:|
 | dbName ‡      |Database name |None|
 |destDir       |Destination directory where to create the database.|_Project's basedir_|
+|sourceDb      |Copy specified DB to target DB.|If attribute is not provided, the empty DB will be used|
 |schemaFile    |Initial dump file(s) to load into database. Separate dump filenames with commas. Files are resolved first as an absolute path, then relative to base directory. Wildcards are not expanded|None|
 |structFile    |Structure description file.|None|
-|blockSize     |Block size in kilobytes (1, 2, 4 or 8).|8|
-|noInit        |No initialization of database schema (`procopy emptyX dbName`).|False|
-|codepage      |Copy empty database from a prolang subdirectory.|None|
+|blockSize     |Block size in kilobytes (1, 2, 4 or 8). Can't be used with sourceDb attribute|8|
+|noInit        |No initialization of database schema (`procopy emptyX dbName`). Can't be used with sourceDb attribute.|False|
+|codepage      |Copy empty database from a prolang subdirectory. Can't be used with sourceDb attribute.|None|
 |wordRules     |Assign a specific word rules table to a database (ie runs a `proutil dbname -C word-rules XXX`). This command is run before loading schema (if available). |None|
 |multiTenant   |Enable multitenancy for this database. |False|
 |failOnError   |Only during schema load. |True|
@@ -83,3 +84,7 @@ Creates an empty database named MyDB in MyDir subdir of the current directory, t
 ```
 Creates a database structure from test.st file (`_proutil prostrct create test test.st`) and then `procopy $DLC/prolang/utf/empty8 test`.
 
+```xml
+<PCTCreateBase dbName="test" dlcHome="${DLC}" sourceDb="/riverside/db/mydb" schemaFile="add.df" />
+```
+Copy `/riverside/db/mydb` to `test.db` in current directory, then load `add.df` in this new database
