@@ -35,7 +35,7 @@ Adds an alias to a connection
 
 ## References
 
-As of build #165, it is possible to define database connection references. When accessing references, you can only add aliases ; for example, you can't override dbName of the referenced object.
+As of build #165, it is possible to define database connection references. When using references, you may override some parameters (singleUser and readOnly). Other parameters are appended. Attributes dbName and dbDir can never be overridden.
 
 ## Examples
 ```xml
@@ -66,8 +66,8 @@ On the command line will be appended the following parameters : `-db foo -pf con
       <DBConnection refid="db1">
         <Alias name="db4" />
       </DBConnection>
-      <!-- Second connection, alias db3 remains defined -->
-      <DBConnection refid="db2" />
+      <!-- Second connection, alias db3 remains defined and -1 parameter is removed -->
+      <DBConnection refid="db2" singleUser="false" />
     </PCTCompile>
   </target>
 </project>
