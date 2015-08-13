@@ -22,6 +22,10 @@ Generate proxies based on PXG/XPXG files
 
 Use nested `<jvmarg>` elements to specify arguments for the forked VM.
 
+### [Resource Collection](http://ant.apache.org/manual/Types/resources.html)
+
+List of PXG files to be processed
+
 ## Examples
 ```xml
 <!-- xpxg files may contain absolute paths. xmltask is really useful in this case -->
