@@ -15,8 +15,6 @@ This task is only available in OpenEdge 11.x. As with ClassDocumentation, task i
   <taskdef resource="extras.properties" />
 ```
 
-You'll also need a specific version of [PCT](http://code.google.com/p/pct/downloads/detail?name=PCT-183.jar&can=2&q=) to run this task.
-
 ### Parameters
 
 | **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
