@@ -9,6 +9,7 @@
   * Added ResourceCollection support to PCTProxygen (issue #97)
   * Fixed issue #31 (sourceDb attribute in PCTCreateBase)
   * Fixed issue #100 (override attributes in PCTConnection with refid)
+  * Issue #101 : errorTolerance and srcDir in PCTLoadData
 
 ## QA Build #194 (March 13th, 2015)
   * Added pct:dlc\_home type
