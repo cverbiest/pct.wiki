@@ -1,6 +1,6 @@
 # Changelog
 
-## QA Build # (not yet released)
+## QA Build #198 (August 15th, 2015)
   * Added [[GenericCoverage]] task
   * Added flattenDbg attribute in [[PCTCompile]]
   * Fixed issue #76
