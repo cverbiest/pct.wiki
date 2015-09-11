@@ -16,6 +16,7 @@ And now, in MyProject/build.xml :
 <property environment="env" />
 
 <taskdef resource="PCT.properties" classpath="${env.PCT_HOME}/lib/PCT.jar" />
+<typedef resource="types.properties" classpath="${env.PCT_HOME}/lib/PCT.jar" />
 
 <target name="build" description="Builds source files">
   <mkdir dir="build"/>
