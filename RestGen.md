@@ -25,9 +25,6 @@ None
     <RestGen dlcHome="${DLC}" projectDir="." destFile="dist/REST.zip" type="paar" services="RestProjectService" />
 ```
 Will generate PAAR file for RestProjectService in current directory
-```
-ant -DDLC=/path/to/dlc targetName
-```
 ### Example 2
 ```xml
     <RestGen dlcHome="${DLC}" projectDir="." destFile="dist/REST.zip" type="paar" services="RestProjectService" pdsHome="/path/to/oeide" />
