@@ -23,6 +23,8 @@ When using XML namespaces, only the 11.5 method is supported
 
 ### Up to 11.3
 
+**This method is available for legacy purpose, and is not maintained anymore**
+
 This task requires JAR file oe\_common\_services.jar in your classpath. This JAR file is located **inside** `%DLC%\oeide\Architect_repo\plugins\com.openedge.pdt.core_XXX.jar` (for 11.1, it may be a different path for previous versions). Remember that JAR files are in fact ZIP files, so use an appropriate tool to extract the content. You'll need an OpenEdge Architect licence to have those files installed.
 Please note the following requirement :
   * PCT 178 requires oe\_common\_services from 11.1
