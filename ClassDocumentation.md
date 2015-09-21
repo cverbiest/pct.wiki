@@ -71,19 +71,13 @@ This task is work in progress, so report bugs on the [PCT bugtracker](http://cod
 ## Examples
 
 ```xml
-<PCTCompile destDir="build" preprocessDir="preprocess" dlcHome="${env.DLC}">
-  <fileset dir="src">
-    <include name="**/*.cls"/>
-  </fileset>
-  <propath>
-    <pathelement path="src"/>
-  </propath>
+<PCTCompile destDir="build" preprocessDir="preprocess" dlcHome="${DLC}">
+  <fileset dir="src" includes="**/*.cls" />
+  <propath path="src" />
 </PCTCompile>
-<ClassDocumentation destDir="doc" dlcHome="${env.DLC}">
+<ClassDocumentation destDir="doc" dlcHome="${DLC}">
   <fileset dir="preprocess" includes="**/*.cls" />
-  <propath>
-    <pathelement path="preprocess" />
-  </propath>
+  <propath path="preprocess" />
 </ClassDocumentation>
 ```
 
