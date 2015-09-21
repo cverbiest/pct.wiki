@@ -19,11 +19,12 @@ Task isn't declared in the same .properties file as the other tasks. You'll need
   <taskdef resource="extras115.properties" />
 ```
 PCT build #200 (or above) is required for extras115.properties
+
 When using XML namespaces, only the 11.5 method is supported
 
 ### Up to 11.3
 
-**This method is available for legacy purpose, and is not maintained anymore**
+_This method is available for legacy purpose, and is not maintained anymore_
 
 This task requires JAR file oe\_common\_services.jar in your classpath. This JAR file is located **inside** `%DLC%\oeide\Architect_repo\plugins\com.openedge.pdt.core_XXX.jar` (for 11.1, it may be a different path for previous versions). Remember that JAR files are in fact ZIP files, so use an appropriate tool to extract the content. You'll need an OpenEdge Architect licence to have those files installed.
 Please note the following requirement :
@@ -38,7 +39,8 @@ Task isn't declared in the same .properties file as the other tasks. You'll need
 ```
   <taskdef resource="extras.properties" />
 ```
-** Important note : as of build #200, [parser.jar](https://github.com/jakejustus/pct/raw/PCT/lib/parser.jar) also has to be present in classpath (same way as oe\_common\_services.jar)
+_Important note : as of build #200, [parser.jar](https://github.com/jakejustus/pct/raw/PCT/lib/parser.jar) also has to be present in classpath (same way as oe\_common\_services.jar)_
+
 ### Using 11.4
 
 There are no plans to support this version, please upgrade...
