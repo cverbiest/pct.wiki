@@ -10,9 +10,10 @@ Exports OpenEdge Mobile or REST applications
 | **Attribute**| **Description**| **Default value** |
 |:-------------:|:---------------|:---------------:|
 | projectDir ‡ |Project directory name (with .services directory)|None|
-| services ‡ |Service names|None|
+| services ‡ |Colon separated list of Service names|None|
 | type ‡ |One of ```paar```, ```mobpaar```, ```restwar```, ```mobwar```, ```mobappwar```, ```onlymobapp```| |
 | destFile ‡ | Destination file name | |
+| includeJars | Include JARs from $DLC/rest/lib | False |
 ‡ Mandatory attribute
 
 ## Parameters as nested elements
