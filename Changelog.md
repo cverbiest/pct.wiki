@@ -1,5 +1,8 @@
 # Changelog
 
+## QA Build #199 (September 21st, 2015)
+  * [[RestGen]] task can be executed on UNIX (with a copy of $DLC/oeide directory)
+
 ## QA Build #198 (August 15th, 2015)
   * Added [[GenericCoverage]] task
   * Added flattenDbg attribute in [[PCTCompile]]
