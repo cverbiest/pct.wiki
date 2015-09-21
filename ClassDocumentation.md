@@ -35,6 +35,7 @@ Task isn't declared in the same .properties file as the other tasks. You'll need
   <taskdef resource="extras115.properties" />
 ```
 PCT build #200 (or above) is required for extras115.properties
+When using XML namespaces, only the 11.5 method is supported
 
 ### Using 11.4
 
