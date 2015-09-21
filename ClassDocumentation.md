@@ -38,7 +38,7 @@ Task isn't declared in the same .properties file as the other tasks. You'll need
 ```
   <taskdef resource="extras.properties" />
 ```
-
+** Important note : as of build #200, [parser.jar](https://github.com/jakejustus/pct/raw/PCT/lib/parser.jar) also has to be present in classpath (same way as oe\_common\_services.jar)
 ### Using 11.4
 
 There are no plans to support this version, please upgrade...
