@@ -8,6 +8,19 @@ Comments have to be written using a specific syntax to be parsed correctly; docu
 
 ## Requirements
 
+### From 11.5 and above
+
+This task requires JAR files ast.jar and ast-dependencies.jar in your classpath. Those JAR files are located in `%DLC%\oeide\eclipse\plugins\com.progress.openedge.pdt.abldoc.core_11.5.1.00\lib` (for 11.5.1, it may be a different path for previous versions). You'll need an OpenEdge Architect licence to have those files installed.
+
+Drop the JAR files in `${ANT_HOME}/lib` or call Ant with `-lib /path/to/ast.jar -lib /path/to/ast-dependencies.jar`.
+
+Task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
+```
+  <taskdef resource="extras115.properties" />
+```
+PCT build #200 (or above) is required for extras115.properties
+When using XML namespaces, only the 11.5 method is supported
+
 ### Up to 11.3
 
 This task requires JAR file oe\_common\_services.jar in your classpath. This JAR file is located **inside** `%DLC%\oeide\Architect_repo\plugins\com.openedge.pdt.core_XXX.jar` (for 11.1, it may be a different path for previous versions). Remember that JAR files are in fact ZIP files, so use an appropriate tool to extract the content. You'll need an OpenEdge Architect licence to have those files installed.
@@ -23,19 +36,6 @@ Task isn't declared in the same .properties file as the other tasks. You'll need
 ```
   <taskdef resource="extras.properties" />
 ```
-
-### From 11.5 and above
-
-This task requires JAR files ast.jar and ast-dependencies.jar in your classpath. Those JAR files are located in `%DLC%\oeide\eclipse\plugins\com.progress.openedge.pdt.abldoc.core_11.5.1.00\lib` (for 11.5.1, it may be a different path for previous versions). You'll need an OpenEdge Architect licence to have those files installed.
-
-Drop the JAR files in `${ANT_HOME}/lib` or call Ant with `-lib /path/to/ast.jar -lib /path/to/ast-dependencies.jar`.
-
-Task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
-```
-  <taskdef resource="extras115.properties" />
-```
-PCT build #200 (or above) is required for extras115.properties
-When using XML namespaces, only the 11.5 method is supported
 
 ### Using 11.4
 
