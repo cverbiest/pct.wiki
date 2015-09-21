@@ -70,7 +70,7 @@ This task is work in progress, so report bugs on the [PCT bugtracker](http://cod
 
 ## Examples
 
-```
+```xml
 <PCTCompile destDir="build" preprocessDir="preprocess" dlcHome="${env.DLC}">
   <fileset dir="src">
     <include name="**/*.cls"/>
