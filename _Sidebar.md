@@ -31,6 +31,7 @@
   * [[XmlDocumentation]]
   * [[OEUnit]]
   * [[ABLUnit]]
+  * [[RestGen]]
  * **Types**
   * [[PCTConnection]]
   * [[DBConnectionSet]]
