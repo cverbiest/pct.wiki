@@ -10,7 +10,7 @@ Comments have to be written using a specific syntax to be parsed correctly; docu
 
 ### From 11.5 and above
 
-This task requires JAR files ast.jar and ast-dependencies.jar in your classpath. Those JAR files are located in `%DLC%\oeide\eclipse\plugins\com.progress.openedge.pdt.abldoc.core_11.5.1.00\lib` (for 11.5.1, it may be a different path for previous versions). You'll need an OpenEdge Architect licence to have those files installed.
+This task requires JAR files ast.jar and ast-dependencies.jar in your classpath. Those JAR files are located in `%DLC%\oeide\eclipse\plugins\com.progress.openedge.pdt.abldoc.core_11.5.1.00\lib` (for 11.5.1). You'll need a Progress Developer Studio licence to have those files installed.
 
 Drop the JAR files in `${ANT_HOME}/lib` or call Ant with `-lib /path/to/ast.jar -lib /path/to/ast-dependencies.jar`.
 
