@@ -64,10 +64,6 @@ ClassDocumentation inherits attributes from [PCT](PCT.md).
 
 Adds a file set
 
-## Bugs
-
-This task is work in progress, so report bugs on the [PCT bugtracker](http://code.google.com/p/pct/issues/list).
-
 ## Examples
 
 ```xml
