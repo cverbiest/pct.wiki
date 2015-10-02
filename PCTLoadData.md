@@ -15,7 +15,7 @@ Load tables data from plain .d files
 |callbackClass |Callback class for the data load procedure. Only under OE 11.3+|String   |Optional        |No default value  |
 |errorTolerance|Acceptable error percentage (must be between 0 and 100)|Integer  |Optional        |0                 |
 
-PCTLoadData inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md).
+PCTLoadData inherits attributes from [[PCT]] and [[PCTRun]].
 
 ## Parameters as nested elements
 
