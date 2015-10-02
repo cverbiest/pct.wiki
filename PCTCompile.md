@@ -41,7 +41,7 @@ Compiles OpenEdge procedures and classes.
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
-PCTCompile inherits attributes from [PCT](PCT.md) and [PCTRun](PCTRun.md).
+PCTCompile inherits attributes from [[PCT]] and [[PCTRun]].
 
 ## Parameters as nested elements
 
