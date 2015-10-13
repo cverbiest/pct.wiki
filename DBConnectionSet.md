@@ -21,7 +21,7 @@ Creates a set of database connections, which can be referenced later by PCT task
 Adds a database connection to this set
 
 ## Examples
-```
+```xml
 <!-- Don't forget to declare types -->
 <typedef resource="types.properties" />
 
