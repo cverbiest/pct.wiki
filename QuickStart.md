@@ -15,8 +15,8 @@ And now, in MyProject/build.xml :
 
 <property environment="env" />
 
-<taskdef resource="PCT.properties" classpath="${env.PCT_HOME}/lib/PCT.jar" />
-<typedef resource="types.properties" classpath="${env.PCT_HOME}/lib/PCT.jar" />
+<taskdef resource="PCT.properties" />
+<typedef resource="types.properties" />
 
 <target name="build" description="Builds source files">
   <mkdir dir="build"/>
@@ -28,7 +28,7 @@ And now, in MyProject/build.xml :
 </target>
 </project>
 ```
-Open a shell, define two environment variables, DLC and PCT\_HOME, pointing to Progress base directory and PCT base directory. Ant also assumes that ANT\_HOME, JAVA\_HOME are defined, but that's part of Ant installation. Then cd to the MyProject directory, and then type ant build. You should get the following :
+Open ProEnv (in order to have the DLC variable correctly set). Ant also assumes that ANT\_HOME, JAVA\_HOME are defined, but that's part of Ant installation. Then cd to the MyProject directory, and then type ant build. You should get the following :
 ```
 Buildfile: build.xml
 
@@ -44,7 +44,7 @@ And you should have a subdir called build, containing a test.r file.
 
 A few words on this :
 
-Line 4 tells Ant to load environment variables so that they could be accessed with ${env.VARIABLE\_NAME} : useful for DLC and PCT\_HOME...
+Line 4 tells Ant to load environment variables so that they could be accessed with ${env.VARIABLE\_NAME} : useful for DLC...
 Line 6 tells Ant to load the mapping between tasks name (e.g. PCTCompile) and Java class files (e.g. com.phenix.pct.PCTCompile) : this is mandatory to have a working PCT.
 Lines 10 to 14 tells PCT to compile every .p file in the src directory, and then put them in the destDir directory.
 Download the sample
