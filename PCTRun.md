@@ -4,7 +4,7 @@ Executes a Progress procedure.
 
 This task generates a temporary Progress procedure on the fly which sets the propath and declares database aliases according to specified parameters, and then runs the specified procedure.
 
-This temporary procedure is launched by an Exec task, with `prowin`, `prowin32` or `_progres` executable, and with the specified arguments.
+This temporary procedure is launched by an Exec task (using either `prowin`, `prowin32` or `_progres` executable), and with the specified arguments.
 
 You need to add `RETURN "IntegerValue"` at the end of your procedure. This return value is read by PCT, and any non-zero value tells Ant to throw an exception (thus stopping the build).
 * Database connection problems ⇒ return value 14
