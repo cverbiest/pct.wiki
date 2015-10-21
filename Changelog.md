@@ -1,5 +1,8 @@
 # Changelog
 
+## Still in development
+  * `.warnings` file created in `.pct` subdirectory during compilation. Doesn't work with XREF-XML (bug reported to PSTS).
+
 ## QA Build #200 (September 21st, 2015)
   * [[RestGen]] task can be executed on UNIX (with a copy of $DLC/oeide directory)
   * [[ClassDocumentation]] update for 11.5 and above. **Build.xml and dependencies update required !**
