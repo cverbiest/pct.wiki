@@ -2,6 +2,7 @@
 
 ## Still in development
   * `.warnings` file created in `.pct` subdirectory during compilation. Doesn't work with XREF-XML (bug reported to PSTS).
+  * Issue #120 : fixed .inc generation problem with XML XREF
 
 ## QA Build #200 (September 21st, 2015)
   * [[RestGen]] task can be executed on UNIX (with a copy of $DLC/oeide directory)
