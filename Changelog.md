@@ -1,10 +1,11 @@
 # Changelog
 
-## Still in development
+## QA Build #202 (December 3rd, 2015)
   * `.warnings` file created in `.pct` subdirectory during compilation. Doesn't work with XREF-XML (bug reported to PSTS).
   * Issue #120 : fixed .inc generation problem with XML XREF
   * prolib.jar updated to extract files from command line
   * PLReader updated to read memory mapped PL files
+  * Issue #122 : PCTCompileExt hangs when startup parameters are invalid
 
 ## QA Build #200 (September 21st, 2015)
   * [[RestGen]] task can be executed on UNIX (with a copy of $DLC/oeide directory)
