@@ -1,5 +1,8 @@
 # Changelog
 
+## Still in development
+  * Removed verbose attribute from PCTRun; attribute is set automatically when -v (or -d) is provided on Ant command line
+
 ## QA Build #202 (December 3rd, 2015)
   * `.warnings` file created in `.pct` subdirectory during compilation. Doesn't work with XREF-XML (bug reported to PSTS).
   * Issue #120 : fixed .inc generation problem with XML XREF
