@@ -2,7 +2,7 @@
 
 This page summarize frequently asked questions (and answers) around build automation with Ant, PCT and OpenEdge. 
 
-### How to report bugs
+### How to report bugs ?
 
 * Please use the Issues page on GitHub.
 * Always include the version number of PCT and OpenEdge ; you can easily get this information by including the following statements in your build.xml :
@@ -22,3 +22,12 @@ Which will give you :
 * If you have a problem with [[PCTCompileExt]], first verify that [[PCTCompile]] works correctly.
 * If you want a problem to be fixed in a short amount of time, include a test case to reproduce the problem. The easier it will be for me to reproduce the problem, the faster the fix will come
 * If you know how to fix a problem, please create a pull request
+
+### How to build PCT ?
+
+* Fork and clone project on GitHub
+* Modify pct.build.properties to match your OE installation dir
+* Make sure you don’t have PCT.jar in $ANT_HOME/lib
+* Execute `ant jar` to build everything (PCT.jar is created in dist/ directory)
+* Execute `ant prepare-test` to (re)generate the testbox dir, where tests are executed
+* Execute `ant -file tests.xml` to execute unit tests
