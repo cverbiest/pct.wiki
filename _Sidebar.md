@@ -52,3 +52,4 @@
   * [11.5 Windows 64 bits](http://riverside-software.fr/pct/emailable-report-OE-11.5-EC2-EU1B.html)
   * [11.5 Linux 64 bits](http://riverside-software.fr/pct/emailable-report-OE-11.5-master.html)
   * [11.6 Windows 64 bits](http://riverside-software.fr/pct/emailable-report-OE-11.6-EC2-EU1B.html)
+  * [11.6 Linux 64 bits](http://riverside-software.fr/pct/emailable-report-OE-11.6-master.html)
