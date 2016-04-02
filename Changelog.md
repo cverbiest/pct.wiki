@@ -3,6 +3,10 @@
 ## Still in development
   * Removed verbose attribute from PCTRun; attribute is set automatically when -v (or -d) is provided on Ant command line
   * Issue #131 : missing error details when compiling xcoded files
+  * Issue #127 : PCTCompile silently fails if preprocessDir directory does not exist
+  * Issue #125 : new ignoreIncludes parameter in PCTCompile to ignore specific include files
+  * Issue #72 : PCTCompile and PCTCompile now use the same codebase
+  * PLReader can row read the table of content of memory-mapped PL
 
 ## QA Build #202 (December 3rd, 2015)
   * `.warnings` file created in `.pct` subdirectory during compilation. Doesn't work with XREF-XML (bug reported to PSTS).
