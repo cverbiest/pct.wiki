@@ -12,6 +12,7 @@ Compiles OpenEdge procedures and classes.
 |:-------------|:---------------|:---------------:|
 |destDir ‡ |Directory where to put compiled code|None|
 |stopOnError   |If set to true, stop compilation as soon as an error occurs.|True.|
+|numThreads    |Starts n parallel compilation threads.|1|
 |multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. |False|
 |minSize       |Boolean value of `MIN-SIZE` option.|False|
 |MD5           |Boolean value of `GENERATE-MD5` option.|False|
