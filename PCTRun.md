@@ -70,7 +70,7 @@ Adds a database connection on startup
 
 Adds a group of database connection on startup
 
-### [ProPath](http://ant.apache.org/manual/using.html#path)
+### [Propath](http://ant.apache.org/manual/using.html#path)
 
 Creates a nested propath, and adds it to the implicit propath.
 
