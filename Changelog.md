@@ -1,6 +1,6 @@
 # Changelog
 
-## Still in development
+## QA Build #206 (May 16th, 2016)
   * Removed verbose attribute from PCTRun; attribute is set automatically when -v (or -d) is provided on Ant command line
   * Issue #131 : missing error details when compiling xcoded files
   * Issue #127 : PCTCompile silently fails if preprocessDir directory does not exist
