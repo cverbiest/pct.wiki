@@ -1,15 +1,21 @@
-# ABLUnit task • `<pct:ABLUnit />`
-
 ## Description
 
 Run an ABLUnit tests sequence. For further information, refer to the progress documentation.
 
+## XML namespace
+
+```<pct:ABLUnit />```
+
 ## Parameters
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|destDir       |Directory where to put result file. Don't use destDir under Linux, as a bug prevents results.xml from being generated|File     |Optional        |Base directory    |
-|writeLog      |Creates `ablunit.log` in temp directory in case of error|Boolean  |Optional        |False             |
-|haltOnFailure |Stop the build process if a test fails (errors are considered failures as well)|Boolean  |Optional        |False             |
+
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:---------------:|
+|destDir | Directory where to put result file. Don't use destDir under Linux, as a bug prevents results.xml from being generated | Base directory |
+|writeLog | Creates `ablunit.log` in temp directory in case of error | False |
+|haltOnFailure | Stop the build process if a test fails (errors are considered failures as well) | False |
+
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
 ## Parameters as nested elements
 
