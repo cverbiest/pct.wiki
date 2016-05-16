@@ -56,6 +56,9 @@ Files to be compiled
 Adds a custom mapper
 
 ## Examples
+
+#### Example 1
+
 ```xml
 <PCTCompile destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src">
@@ -68,6 +71,8 @@ Adds a custom mapper
 </PCTCompile>
 ```
 Compiles every .p in src directory (and subdirs) except those from src/test, with PROPATH set to src/include, and put .r in build directory.
+
+#### Example 2
 
 ```xml
 <PCTCompile destDir="build" dlcHome="${DLC}" relativePaths="true">
@@ -84,7 +89,8 @@ Compiles every .p in src directory (and subdirs) except those from src/test, wit
 Compiles every file in custom and main directory, but skipping files in main where a file with same name is present in custom. Documentation on `<present>` selector can be found [here](http://ant.apache.org/manual/Types/selectors.html#presentselect).
 
 
-## Relative paths example
+#### Relative paths example
+
 Consider the following file in src/foo/bar/test.p :
 ```
 MESSAGE '{&FILE-NAME}' { foo/test.i }.
@@ -118,6 +124,8 @@ With relativePaths=false, if you compile the same code in two different director
 This can also be a problem when using TranMan : it's database contains either absolute or relative paths to file names, and if you have a different name,
 TranMan won't find the translation.
 
+#### Example 4
+
 ```xml
 <PCTCompile destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src">
@@ -132,6 +140,8 @@ TranMan won't find the translation.
 ```
 Compiles every .p in src directory (and subdirs) except those from src/test, with PROPATH set to src/include, and put .r in build directory (removing any subdirectory reference), i.e. ```src/foo/bar.p``` results in ```build/bar.r```
 
+#### Example 5
+
 ```xml
 <PCTCompile destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src" includes="**/*.p" />
@@ -142,6 +152,8 @@ Compiles every .p in src directory (and subdirs) except those from src/test, wit
 </PCTCompile>
 ```
 Compiles every .p in src directory (and subdirs), and apply a regexp for resulting file : any .p file results in a .r file appended with renamed, and any .t file results in .r file compiled in triggers directory.
+
+#### Example 6
 
 ```xml
 <PCTCompile numThreads="3" destDir="build" dlcHome="${env.DLC}">
