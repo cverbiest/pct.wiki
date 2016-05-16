@@ -7,6 +7,11 @@
   * Issue #125 : new ignoreIncludes parameter in PCTCompile to ignore specific include files
   * Issue #72 : PCTCompile and PCTCompile now use the same codebase
   * PLReader can row read the table of content of memory-mapped PL
+  * requireFullKeywords, requireFieldQualifiers, requireFullNames support in PCTCompile
+  * GenericProfiler doesn't require guava and antlr4 in classpath anymore
+  * Dropped Prolint task
+  * Dropped PCTASBroker and PCTWSBroker tasks
+  * Added displayFiles option in PCTCompile
 
 ## QA Build #202 (December 3rd, 2015)
   * `.warnings` file created in `.pct` subdirectory during compilation. Doesn't work with XREF-XML (bug reported to PSTS).
