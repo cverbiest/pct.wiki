@@ -39,6 +39,7 @@ Compiles OpenEdge procedures and classes.
 |textGrowth    |`TEXT-SEG-GROWTH` option of the COMPILE statement.|None|
 |relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. |False|
 |progPerc      |Show progression percentage every `x` percent.|0 (not displayed)|
+|displayFiles | 1 will display files to be recompiled (and reason). 2 will display all files. 0 doesn't display anything |0 (no display)|
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
@@ -46,9 +47,13 @@ PCTCompile inherits attributes from [[PCT]] and [[PCTRun]].
 
 ## Parameters as nested elements
 
-### fileset
+### [Resource Collection](http://ant.apache.org/manual/Types/resources.html#collection)
 
-Adds a file set to the file list to compile
+Files to be compiled
+
+### [Mapper](http://ant.apache.org/manual/Types/mapper.html)
+
+Adds a custom mapper
 
 ## Examples
 ```xml
@@ -112,3 +117,35 @@ src/foo/bar/test.p inc/foo/test.i
 With relativePaths=false, if you compile the same code in two different directories, you end up with different rcode (CRC and MD5 won't match).
 This can also be a problem when using TranMan : it's database contains either absolute or relative paths to file names, and if you have a different name,
 TranMan won't find the translation.
+
+```xml
+<PCTCompile destDir="build" dlcHome="${env.DLC}">
+  <fileset dir="src">
+    <include name="**/*.p"/>
+    <exclude name="test/**"/>
+  </fileset>
+  <propath>
+    <pathelement path="src/include"/>
+  </propath>
+  <mapper type="flatten" />
+</PCTCompile>
+```
+Compiles every .p in src directory (and subdirs) except those from src/test, with PROPATH set to src/include, and put .r in build directory (removing any subdirectory reference), i.e. ```src/foo/bar.p``` results in ```build/bar.r```
+
+```xml
+<PCTCompile destDir="build" dlcHome="${env.DLC}">
+  <fileset dir="src" includes="**/*.p" />
+  <compositemapper>
+    <regexpmapper from="^(.*)\.p$$" to="\1renamed.r" />
+    <regexpmapper from="^(.*)\.t$$" to="triggers/\1.r" />
+  </compositemapper>
+</PCTCompile>
+```
+Compiles every .p in src directory (and subdirs), and apply a regexp for resulting file : any .p file results in a .r file appended with renamed, and any .t file results in .r file compiled in triggers directory.
+
+```xml
+<PCTCompile numThreads="3" destDir="build" dlcHome="${env.DLC}">
+  <fileset dir="src" includes="**/*.p,**/*.w" />
+</PCTCompile>
+```
+Compiles every .p and .w in src directory (and subdirs), with 3 compilation threads.
