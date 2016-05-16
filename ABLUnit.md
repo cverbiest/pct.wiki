@@ -19,7 +19,7 @@ Support the standard Ant Fileset to get a set of test files.
 
 ### Examples 1
 
-```
+```xml
 <ABLUnit>
   <fileset dir="src" includes="**/*.p" />
   <fileset dir="src2" includes="**/*.cls" />
