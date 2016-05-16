@@ -8,7 +8,6 @@
   * [[DlcHome]]
   * [[PCTRun]]
   * [[PCTCompile]]
-  * [[PCTCompileExt]]
   * [[PCTWSComp]]
   * [[PCTCreateBase]]
   * [[Sports2000]]
