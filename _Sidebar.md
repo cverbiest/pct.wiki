@@ -42,9 +42,9 @@
   * [[Holder]]
   * [[PLFileSet]]
  * **TestNG reports**
-  * [9.1E Linux](http://riverside-software.fr/pct/emailable-report-OE-9.1E-master.html)
-  * [10.2B Windows 32 bits](http://riverside-software.fr/pct/emailable-report-OE-10.2B-EC2-EU1B.html)
-  * [10.2B Linux](http://riverside-software.fr/pct/emailable-report-OE-10.2B-master.html)
-  * [10.2B Linux 64 bits](http://riverside-software.fr/pct/emailable-report-OE-10.2B-64b-master.html)
+  * [9.1E04 Linux](http://riverside-software.fr/pct/emailable-report-OE-9.1E-master.html)
+  * [10.2B08 Windows 32 bits](http://riverside-software.fr/pct/emailable-report-OE-10.2B-EC2-EU1B.html)
+  * [10.2B08 Linux](http://riverside-software.fr/pct/emailable-report-OE-10.2B-master.html)
+  * [10.2B08 Linux 64 bits](http://riverside-software.fr/pct/emailable-report-OE-10.2B-64b-master.html)
   * [11.6 Windows 64 bits](http://riverside-software.fr/pct/emailable-report-OE-11.6-EC2-EU1B.html)
   * [11.6 Linux 64 bits](http://riverside-software.fr/pct/emailable-report-OE-11.6-master.html)
