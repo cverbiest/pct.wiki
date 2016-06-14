@@ -16,7 +16,7 @@ Creates a set of database connections, which can be referenced later by PCT task
 
 ## Parameters as nested elements
 
-### [DBConnection](PCTConnection.md) (or [PCTConnection](PCTConnection.md))
+### [DBConnection](PCTConnection) (or [PCTConnection](PCTConnection))
 
 Adds a database connection to this set
 
