@@ -1,6 +1,6 @@
 ## Description
 
-Load binary datas into database.
+Load binary data into database.
 
 ## XML namespace
 
