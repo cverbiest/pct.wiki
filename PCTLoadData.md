@@ -37,7 +37,7 @@ The interface is :
   method public void afterLoad(f as char, logger as rssw.pct.LoadDataLogger).
 ```
 
-An example class doing a full backup of the table before loading data and restoring data in case of failure is available [here](https://github.com/Riverside-Software/pct/blob/PCT/src/progress/rssw/pct/BackupDataCallback.cls)
+An example class doing a full backup of the table before loading data and restoring data in case of failure is available [here](https://github.com/Riverside-Software/pct/blob/master/src/progress/rssw/pct/BackupDataCallback.cls)
 
 ## Examples
 
