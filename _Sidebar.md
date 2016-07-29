@@ -41,6 +41,7 @@
   * [[OutputParameter]]
   * [[Holder]]
   * [[PLFileSet]]
+  * [[Profiler]]
  * **TestNG reports**
   * [9.1E02 Linux](http://riverside-software.fr/pct/emailable-report-OE-9.1E-master.html)
   * [10.2B08 Windows 32 bits](http://riverside-software.fr/pct/emailable-report-OE-10.2B-EC2-EU1B.html)
