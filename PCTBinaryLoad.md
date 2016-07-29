@@ -1,21 +1,23 @@
-# PCTBinaryLoad task -- `<pct:binary_load />`
-
 ## Description
 
 Load binary datas into database.
 
+## XML namespace
+
+```<pct:binary_load />```
+
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|rebuildIndexes|Yes if indexes should be rebuild (build indexes option)|Boolean  |Optional        |Yes               |
-|IndexRebuildTimeout|Timeout before rebuilding indexes (-G option)|Integer  |Optional        |0                 |
-
-PCTBinaryLoad inherits attributes from [PCT](PCT.md).
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:---------------:|
+|rebuildIndexes|Yes if indexes should be rebuild (build indexes option)|Yes               |
+|IndexRebuildTimeout|Timeout before rebuilding indexes (-G option)|0                 |
+† Only one of those attributes is mandatory ‡ Mandatory attribute
+PCTBinaryLoad inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
-### [PCTConnection](PCTConnection.md)
+### [[DBConnection]]
 
 One and only one connection should be used with this task.
 
