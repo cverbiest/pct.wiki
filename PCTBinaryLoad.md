@@ -13,6 +13,7 @@ Load binary datas into database.
 |rebuildIndexes|Yes if indexes should be rebuild (build indexes option)|Yes               |
 |IndexRebuildTimeout|Timeout before rebuilding indexes (-G option)|0                 |
 † Only one of those attributes is mandatory ‡ Mandatory attribute
+
 PCTBinaryLoad inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
