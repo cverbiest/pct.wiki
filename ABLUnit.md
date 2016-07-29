@@ -17,7 +17,7 @@ Run an ABLUnit tests sequence. For further information, refer to the progress do
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
-ABLUnit inherits attributes from PCT and PCTRun.
+ABLUnit inherits attributes from [[PCT]] and [[PCTRun]].
 
 ## Parameters as nested elements
 
