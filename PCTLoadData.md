@@ -30,7 +30,7 @@ Loads a specific table. If no Table nodes are used, then PCTLoadData tries to lo
 
 ## Callback class
 
-Callback class has to implement rssw.pct.ILoadDataCallback or extend rssw.pct.AbstractLoadDataCallback, and have a no-arguments constructor.
+Callback class has to implement `rssw.pct.ILoadDataCallback` or extend `rssw.pct.AbstractLoadDataCallback`, and have a no-arguments constructor.
 The interface is :
 ```
   method public void beforeLoad(f as char).
