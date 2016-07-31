@@ -1,10 +1,12 @@
-# ClassDocumentation task -- `<pct:classdocumentation />`
-
 ## Description
 
 Generates XML documentation from OpenEdge classes. An example of generated documentation is available [here](http://riverside-software.fr/pct/OpenEdge.DataAdmin.Binding.DataAdminContext.xml) (full documentation for OpenEdge.DataAdmin package is available [here](http://riverside-software.fr/pct/class_documentation.zip)).
 
 Comments have to be written using a specific syntax to be parsed correctly; documentation is [here](StandardCommentBlock).
+
+## XML namespace
+
+```<pct:classdocumentation />```
 
 ## Requirements
 
@@ -51,12 +53,15 @@ It's recommended to generate documentation from preprocessed source. Use preproc
 
 ### Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|destDir       |Directory where to put XML files|File     |Required        |No default value  |
-|encoding      |Use specified encoding when reading source files. Not yet implemented|String   |Optional        |No default value  |
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:---------------:|
+|destDir ‡     |Directory where to put XML files|No default value  |
+|encoding      |Use specified encoding when reading source files. Not yet implemented|No default value  |
 
-ClassDocumentation inherits attributes from [PCT](PCT.md).
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
+
+ClassDocumentation inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
