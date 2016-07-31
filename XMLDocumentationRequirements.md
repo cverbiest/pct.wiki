@@ -16,3 +16,6 @@
 * <documentation>.xml can be generated from the same class documentation output as the HTML documentation
 * Makes first time opening of the Class Browser a bit slower
 * Limitation: XML file does not support providing separate documentation entries for overloaded methods (polymorphic methods)
+
+[[images/PDS-ClassDoc.png]]
+
