@@ -1,4 +1,4 @@
-Extract of @mikefechner presentation
+*Extract of [Mike Fechner](https://github.com/mikefechner) presentation*
 
 ### Class Browser documentation
 * View in Progress Developer Studio for OpenEdge
