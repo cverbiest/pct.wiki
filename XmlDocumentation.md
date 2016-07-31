@@ -12,31 +12,28 @@ Read requirements [here](https://github.com/Riverside-Software/pct/files/392036/
 
 This task is only available in OpenEdge 11.x. As with ClassDocumentation, task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
 ```
-  <taskdef resource="extras.properties" />
+<taskdef resource="extras.properties" />
 ```
 
-You'll also need a specific version of [PCT](http://code.google.com/p/pct/downloads/detail?name=PCT-183.jar&can=2&q=) to run this task.
 
 ### Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|sourceDir     |Directory where XML files are located|File     |Required        |No default value  |
-|destFile      |Directory where XML output file is written|File     |Required        |No default value  |
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:---------------:|
+|sourceDir ‡   |Directory where XML files are located|No default value  |
+|destFile ‡    |Directory where XML output file is written|No default value  |
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
-XmlDocumentation inherits attributes from [PCT](PCT.md).
+XmlDocumentation inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
 None
 
-## Bugs
-
-This task is work in progress, so report bugs on the [PCT bugtracker](http://code.google.com/p/pct/issues/list).
-
 ## Examples
 
-```
+```xml
 <PCTCompile destDir="build" preprocessDir="preprocess" dlcHome="${env.DLC}">
   <fileset dir="src">
     <include name="**/*.cls"/>
