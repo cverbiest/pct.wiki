@@ -1,8 +1,8 @@
-## Description
+### Description
 
 A special [Fileset](http://ant.apache.org/manual/Types/fileset.html) meant to extract files from a procedure library.
 
-## Parameters
+### Parameters
 
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:--------:|
@@ -10,11 +10,11 @@ A special [Fileset](http://ant.apache.org/manual/Types/fileset.html) meant to ex
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
-## Parameters as nested elements
+### Parameters as nested elements
 
 None
 
-## Examples
+### Examples
 
 ```xml
 <!-- Don't forget to declare types -->
