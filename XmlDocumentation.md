@@ -34,18 +34,16 @@ None
 ## Examples
 
 ```xml
-<PCTCompile destDir="build" preprocessDir="preprocess" dlcHome="${env.DLC}">
-  <fileset dir="src">
-    <include name="**/*.cls"/>
-  </fileset>
+<PCTCompile destDir="build" preprocessDir="preprocess" dlcHome="${DLC}">
+  <fileset dir="src" includes="**/*.cls" />
   <propath>
     <pathelement path="src"/>
   </propath>
 </PCTCompile>
-<ClassDocumentation destDir="doc" dlcHome="${env.DLC}">
+<ClassDocumentation destDir="doc" dlcHome="${DLC}">
   <fileset dir="preprocess" includes="**/*.cls" />
 </ClassDocumentation>
-<XmlDocumentation sourceDir="doc" destFile="project.xml" dlcHome="${env.DLC}" />
+<XmlDocumentation sourceDir="doc" destFile="project.xml" dlcHome="${DLC}" />
 ```
 
 Compiles every .cls in src directory (and subdirs) in build directory, generates preprocessed classes in preprocess directory, then generates XML documentation from the preprocessed classes, and then generates XML documentation for Class Browser.
