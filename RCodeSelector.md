@@ -5,11 +5,14 @@ RCodeSelector is a selector in which files can be selected based on CRC or MD5 c
 
 ### Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|dir           |The base directory to look for the files to compare against. The precise location depends on a combination of this attribute and the `<mapper>` element, if any.|File     |One of dir or lib is required|No default value  |
-|lib           |The procedure library to look for the files to compare against.|File     |One of dir or lib is required|No default value  |
-|mode          |Use MD5 or CRC to compare r-code|String   |Optional        |CRC               |
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:---------------:|
+|dir †         |The base directory to look for the files to compare against. The precise location depends on a combination of this attribute and the `<mapper>` element, if any.|No default value  |
+|lib †         |The procedure library to look for the files to compare against.|No default value  |
+|mode          |Use MD5 or CRC to compare r-code|CRC               |
+
+† Only one of those attributes is mandatory
+‡ Mandatory attribute
 
 ## Parameters as nested elements
 
@@ -17,7 +20,7 @@ None
 
 ## Examples
 
-```
+```xml
 <!-- Don't forget to include types definition -->
 <typedef resource="types.properties" />
 
