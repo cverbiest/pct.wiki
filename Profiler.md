@@ -1,28 +1,28 @@
-# Profiler type
-
 ## Description
 
 Defines profiler options
 
 ## Parameters
 
-| **Attribute**| **Description**| **Type**| **Requirement**| **Default value**|
-|:-------------|:---------------|:--------|:---------------|:-----------------|
-|enabled       |Enables or disables profiler|Boolean  |Required        |False             |
-|description   |Description of profiler session|String   |Optional        |Default description|
-|outputDir     |Generates a profiler output in this directory, with a unique name|File     |Either outputDir or outputFile must be defined|No default value  |
-|outputFile    |Profiler output file name|File     |Either outputDir or outpuFile must be defined|No default value  |
-|coverage      |Enables code coverage|Boolean  |Optional        |False             |
-|statistics    |Enables statistics|Boolean  |Optional        |False             |
-|listings      |Generates debug listing files in this directory|File     |Optional        |No default value  |
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:-----------------|
+|enabled ‡ |Enables or disables profiler|False             |
+|description   |Description of profiler session|Default description|
+|outputDir †   |Generates a profiler output in this directory, with a unique name|No default value  |
+|outputFile †  |Profiler output file name|No default value  |
+|coverage      |Enables code coverage|False             |
+|statistics    |Enables statistics|False             |
+|listings      |Generates debug listing files in this directory|No default value  |
+
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 ## Parameters as nested elements
 
 None
 
 ## Examples
-```
-<PCTRun ...>
+```xml
+<PCTRun procedure="tests.p">
   <Profiler enabled="true" outputDir="profiler" coverage="true" />
 </PCTRun>
 ```
