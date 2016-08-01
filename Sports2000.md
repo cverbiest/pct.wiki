@@ -6,10 +6,11 @@ Creates a sports2000 database
 
 ## Parameters
 
-| **Attribute**| **Description**|
-|:-------------|:---------------|
-|dbName ‡        |Database name   |
-|destDir       |Destination directory where to create the database. Default value is current work directory.|
+| **Attribute**| **Description**| **Default value**|
+|:-------------|:---------------|:---------------|
+|dbName ‡        |Database name   | |
+|destDir       |Destination directory where to create the database| Current work directory.|
+
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTCreateBase inherits attributes from [[PCT]].
