@@ -2,7 +2,7 @@
 
 ## System requirements
 
-The PCT plug-in requires Ant 1.8 or higher. However, it has only been tested with 1.9 version of Ant. Please feel free to notify of other success stories. To obtain more information about this wonderful build tool, visit the [official Ant home page](http://ant.apache.org).
+The PCT plug-in requires Ant 1.9 or higher, and has only been tested with 1.9.6 version of Ant. To obtain more information about this wonderful build tool, visit the [official Ant home page](http://ant.apache.org).
 
 PCT binaries can be used with either version 9, version 10 or version 11 of OpenEdge ; using version 8 requires manual compilation.
 
@@ -11,19 +11,20 @@ PCT binaries can be used with either version 9, version 10 or version 11 of Open
 The PCT plug-in comes as a single .jar file (as of build #167).
 
 Before you can use the PCT tasks in your build scripts, you have to add them to your system. The simplest way to install PCT is to copy the JAR file into the `$ANT_HOME/lib` directory. In this case, you just have to declare the tasks in your build script as follows :
-
 ```xml
 <taskdef resource="PCT.properties" />
 <typedef resource="types.properties" />
 <!-- Next line only for tasks using OpenEdge parser, see ClassDocumentation task -->
 <typedef resource="extras.properties" />
 ```
+You can also use the `-lib` attribute in the command line if you don't want to copy PCT.jar in `$ANT_HOME/lib`.
+
 It's also possible to keep PCT.jar in a separate directory. In this case, declare the tasks as follows :
 ```xml
-<taskdef resource="PCT.properties" classpath="/path/to/PCT.jar" />
-<typedef resource="types.properties" classpath="/path/to/PCT.jar" />
+<taskdef resource="PCT.properties" classpath="/path/to/PCT.jar" loaderRef="pct" />
+<typedef resource="types.properties" classpath="/path/to/PCT.jar" loaderRef="pct" />
 <!-- Next line only for tasks using OpenEdge parser, see ClassDocumentation task -->
-<typedef resource="extras.properties" classpath="/path/to/PCT.jar" />
+<typedef resource="extras.properties" classpath="/path/to/PCT.jar" loaderRef="pct" />
 ```
 
 As of February 2011, you can call ANT with `-DPCT-SRC=true` to force PCT to work with its source code instead of the compiled version.
