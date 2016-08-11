@@ -25,7 +25,7 @@ This task is only available in OpenEdge 11.x. As with ClassDocumentation, task i
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
-XmlDocumentation inherits attributes from [[PCT]].
+XMLDocumentation inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
@@ -43,7 +43,7 @@ None
 <ClassDocumentation destDir="doc" dlcHome="${DLC}">
   <fileset dir="preprocess" includes="**/*.cls" />
 </ClassDocumentation>
-<XmlDocumentation sourceDir="doc" destFile="project.xml" dlcHome="${DLC}" />
+<XMLDocumentation sourceDir="doc" destFile="project.xml" dlcHome="${DLC}" />
 ```
 
 Compiles every .cls in src directory (and subdirs) in build directory, generates preprocessed classes in preprocess directory, then generates XML documentation from the preprocessed classes, and then generates XML documentation for Class Browser.
