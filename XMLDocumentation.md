@@ -6,7 +6,9 @@ Read requirements [here (slides 41 to 45)](https://github.com/Riverside-Software
 
 ## XML namespace
 
-```<pct:xmldocumentation />```
+```xml
+<pct:xmldocumentation />
+```
 
 ## Requirements
 
