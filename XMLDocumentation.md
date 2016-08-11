@@ -6,14 +6,12 @@ Read requirements [here (slides 41 to 45)](https://github.com/Riverside-Software
 
 ## XML namespace
 
-```xml
-<pct:xmldocumentation />
-```
+```<pct:xmldocumentation />```
 
 ## Requirements
 
 This task is only available in OpenEdge 11.x. As with ClassDocumentation, task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
-```
+```xml
 <taskdef resource="extras.properties" />
 ```
 
