@@ -1,5 +1,12 @@
 # Changelog
 
+## QA Build #207 (not yet released)
+  * Force multi-threaded compilation when tag PCTCompileExt is used
+  * Fixed issue #149 : NullPointerException in PCTCompile with multi-threading and multiple subfolders in destDir
+  * Better code analysis on http://sonar.riverside-software.fr
+  * Build system now using Jenkins 2 pipelines
+  * Issue #177 : `pct:compile` style tag is broken since build 202
+
 ## QA Build #206 (May 16th, 2016)
   * Removed verbose attribute from PCTRun; attribute is set automatically when -v (or -d) is provided on Ant command line
   * Issue #131 : missing error details when compiling xcoded files
