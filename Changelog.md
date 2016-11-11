@@ -6,6 +6,8 @@
   * Better code analysis on http://sonar.riverside-software.fr
   * Build system now using Jenkins 2 pipelines
   * Issue #177 : `pct:compile` style tag is broken since build 202
+  * Issue #185 : NPE in case of invalid INI file
+  * Translation Manager fixes
 
 ## QA Build #206 (May 16th, 2016)
   * Removed verbose attribute from PCTRun; attribute is set automatically when -v (or -d) is provided on Ant command line
