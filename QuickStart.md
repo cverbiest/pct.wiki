@@ -2,45 +2,43 @@
 
 ## Step 1 : first build.xml file (aka Hello, world!)
 
-Let's assume ANT and PCT are correctly installed (see manual). We'll create a new Progress project in a directory called, say, MyProject. As a good practice, we'll separate sources from build files : let's say we'll have a subdirectory called src for sources, and a subdirectory called build for build files.
+Let's assume Ant and PCT are correctly installed (see [[InstallDocumentation]]). We'll create a new Progress project in a directory called MyProject. As a good practice, we'll separate sources from build files : sources will be stored in `src/oe` directory, and build output in `target/oe` directory.
 
-We'll now create one or more procedures in the src subdir. For example, in MyProject/src/test.p :
+We'll now create one or more procedures in the src subdir. For example, in MyProject/src/oe/test.p :
 ```
 MESSAGE "This is a test file".
 ```
+
 And now, in MyProject/build.xml :
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<project name="MyProject" default="build" basedir=".">
+<project name="MyProject">
+ <property environment="env" />
+ <taskdef resource="PCT.properties" />
+ <typedef resource="types.properties" />
 
-<property environment="env" />
-
-<taskdef resource="PCT.properties" />
-<typedef resource="types.properties" />
-
-<target name="build" description="Builds source files">
-  <mkdir dir="build"/>
-  <PCTCompile destDir="build" dlcHome="${env.DLC}">
-    <fileset dir="src">
-      <include name="*.p" />
-    </fileset>
+ <target name="build" description="Builds source files">
+  <mkdir dir="target/oe" />
+  <PCTCompile destDir="target/oe" dlcHome="${env.DLC}">
+   <fileset dir="src/oe" includes="*.p" />
   </PCTCompile>
-</target>
+ </target>
 </project>
 ```
-Open ProEnv (in order to have the DLC variable correctly set). Ant also assumes that ANT\_HOME, JAVA\_HOME are defined, but that's part of Ant installation. Then cd to the MyProject directory, and then type ant build. You should get the following :
+
+Open ProEnv (in order to have the DLC variable correctly set). Ant also assumes that ANT\_HOME, JAVA\_HOME are defined, but that's part of Ant installation. Then cd to the MyProject directory, and then type `ant build`. You should get the following :
 ```
 Buildfile: build.xml
 
 build:
-    [mkdir] Created dir: /home/justus/MyProject/build
+    [mkdir] Created dir: /home/justus/MyProject/target/oe
 [PCTCompile] PCTCompile - Progress Code Compiler
 [PCTCompile] 1 file(s) compiled
 
 BUILD SUCCESSFUL
 Total time: 1 seconds
 ```
-And you should have a subdir called build, containing a test.r file.
+And you should have a subdir called target/oe, containing a test.r file.
 
 A few words on this :
 
@@ -77,7 +75,7 @@ ASSIGN MyTable.Fld1 = "ABC"
 ```
 Now, add the following line after line 8 of the previous build.xml :
 ```xml
-<PCTCreateBase dbName="db" destDir="db" schemaFile="db/db.df" dlcHome="${env.DLC}"/>
+<PCTCreateBase dbName="db" destDir="db" schemaFile="db/db.df" dlcHome="${env.DLC}" />
 ```
 and this one after line 10 :
 ```xml
