@@ -41,11 +41,9 @@ Total time: 1 seconds
 And you should have a subdir called target/oe, containing a test.r file.
 
 A few words on this :
-
-Line 4 tells Ant to load environment variables so that they could be accessed with ${env.VARIABLE\_NAME} : useful for DLC...
-Line 6 tells Ant to load the mapping between tasks name (e.g. PCTCompile) and Java class files (e.g. com.phenix.pct.PCTCompile) : this is mandatory to have a working PCT.
-Lines 10 to 14 tells PCT to compile every .p file in the src directory, and then put them in the destDir directory.
-Download the sample
+* Line 4 tells Ant to load environment variables so that they could be accessed with ${env.VARIABLE\_NAME} : useful for DLC...
+* Line 6 tells Ant to load the mapping between tasks name (e.g. PCTCompile) and Java class files: this is mandatory to have a working PCT.
+* Lines 10 to 14 tells PCT to compile every .p file in the src/oe directory, and then put them in the destDir directory.
 
 ## Step 2 : adding a database
 
