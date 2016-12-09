@@ -1,6 +1,7 @@
 # Changelog
 
 ## QA Build #207 (not yet released)
+  * **Dropped support for v8 and v9**
   * Force multi-threaded compilation when tag PCTCompileExt is used
   * Fixed issue #149 : NullPointerException in PCTCompile with multi-threading and multiple subfolders in destDir
   * Better code analysis on http://sonar.riverside-software.fr
@@ -8,7 +9,7 @@
   * Issue #177 : `pct:compile` style tag is broken since build 202
   * Issue #185 : NPE in case of invalid INI file
   * Translation Manager fixes
-  * Dropped support for v8 and v9
+  * Issue #191 : fix for long XREF lines
 
 ## QA Build #206 (May 16th, 2016)
   * Removed verbose attribute from PCTRun; attribute is set automatically when -v (or -d) is provided on Ant command line
