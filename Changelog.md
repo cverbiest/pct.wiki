@@ -1,6 +1,9 @@
 # Changelog
 
-## QA Build #207 (not yet released)
+## QA Build #208 (not yet released)
+  * Fixed issue #124: empty DF file shouldn't throw error in PCTLoadSchema
+
+## QA Build #207 (Dec 21st, 2016)
   * **Dropped support for v8 and v9**
   * Force multi-threaded compilation when tag PCTCompileExt is used
   * Fixed issue #149 : NullPointerException in PCTCompile with multi-threading and multiple subfolders in destDir
