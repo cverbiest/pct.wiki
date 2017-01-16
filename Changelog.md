@@ -2,6 +2,7 @@
 
 ## QA Build #208 (not yet released)
   * Fixed issue #124: empty DF file shouldn't throw error in PCTLoadSchema
+  * Upgrade to Ant 1.9.8
 
 ## QA Build #207 (Dec 21st, 2016)
   * **Dropped support for v8 and v9**
