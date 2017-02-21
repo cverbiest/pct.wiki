@@ -5,6 +5,7 @@
   * Upgrade to Ant 1.9.8
   * Improve test cases duration (20% improvement on jenkins.rssw.eu)
   * Issue #183: warnings from -checkdbe reported in .warnings file
+  * Issue #204: added quickRequest attribute in PCTRun / PCTBgRun
 
 ## QA Build #207 (Dec 21st, 2016)
   * **Dropped support for v8 and v9**
