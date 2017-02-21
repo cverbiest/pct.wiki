@@ -57,6 +57,8 @@ Those parameters are mapped to OpenEdge parameters, so they don't **directly** r
 |debugReady    |Port on which debugger should connect (disabled by default)|None|
 |tempDir       |Temporary directory for Progress runtime (-T parameter)|None|
 |assemblies    |.Net assemblies directory (-assemblies parameter). Attribute is skipped if file can't be found|None|
+|quickRequest  |Quick request (-q parameter)|True|
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
