@@ -2,10 +2,15 @@
 
 ## QA Build #208 (not yet released)
   * Fixed issue #124: empty DF file shouldn't throw error in PCTLoadSchema
-  * Upgrade to Ant 1.9.8
+  * Support for 11.7
   * Improve test cases duration (20% improvement on jenkins.rssw.eu)
   * Issue #183: warnings from -checkdbe reported in .warnings file
   * Issue #204: added quickRequest attribute in PCTRun / PCTBgRun
+  * Issue #200: multi-threaded compilation could throw unexpected error
+  * Issue #207: .xref file not deleted when compilation failed and `keepXref=false`
+  * Issue #207: .warnings files not removed on rebuild
+  * Upgrade to Ant 1.9.8
+  * Upgrade to JDK 7
 
 ## QA Build #207 (Dec 21st, 2016)
   * **Dropped support for v8 and v9**
