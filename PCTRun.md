@@ -27,6 +27,7 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 |noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|False|
 |mainCallback  |Callback class (implementation of `rssw.pct.IMainCallback`)|None|
 |debugPCT      |True to keep internal temporary files on disk.|False|
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
