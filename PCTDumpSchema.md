@@ -12,6 +12,7 @@ Dumps database schema to file.
 |:-------------|:---------------|
 |destFile ‡     |Destination file to dump the schema|
 |tables        |Dumps only the selected tables. Comma-separated list||
+
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTDumpSchema inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpSchema must have one and only one [[PCTConnection]].
