@@ -40,6 +40,10 @@ Compiles OpenEdge procedures and classes.
 |relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. |False|
 |progPerc      |Show progression percentage every `x` percent.|0 (not displayed)|
 |displayFiles | 1 will display files to be recompiled (and reason). 2 will display all files. 0 doesn't display anything |0 (no display)|
+|requireFullKeywords | Strict-mode compiler option (11.7+)|False|
+|requireFullNames | Strict-mode compiler option (11.7+)|False|
+|requireFieldQualifiers | Strict-mode compiler option (11.7+)|False|
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
