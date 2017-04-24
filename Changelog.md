@@ -1,8 +1,12 @@
 # Changelog
 
 ## QA Build #208 (not yet released)
+  * Improved error messages in case of compilation failure
+  * Fixed issue #224: relative paths not handled in compilation error
   * Fixed issue #124: empty DF file shouldn't throw error in PCTLoadSchema
   * Support for 11.7
+  * 11.7 strict mode compiler generates .warnings file
+  * PCTASBroker and PCTWSBroker are back
   * Improve test cases duration (20% improvement on jenkins.rssw.eu)
   * Issue #183: warnings from -checkdbe reported in .warnings file
   * Issue #204: added quickRequest attribute in PCTRun / PCTBgRun
