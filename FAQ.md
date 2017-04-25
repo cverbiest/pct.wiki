@@ -18,7 +18,7 @@ Which will give you :
 ```
 * Upgrade to the latest version of PCT if possible
 * Include a verbose log of your problem, by using `ant -v`
-* Include if possible a PCT verbose log of your problem, by adding verbose="true" in your PCTRun or PCTCompile statement
+* For old versions of PCT, include a verbose log by adding verbose="true" in your PCTRun or PCTCompile statement
 * If you have a problem with [[PCTCompileExt]], first verify that [[PCTCompile]] works correctly.
 * If you want a problem to be fixed in a short amount of time, include a test case to reproduce the problem. The easier it will be for me to reproduce the problem, the faster the fix will come
 * If you know how to fix a problem, please create a pull request
@@ -27,7 +27,7 @@ Which will give you :
 
 * Fork and clone project on GitHub
 * Modify pct.build.properties to match your OE installation dir
-* Make sure you don’t have PCT.jar in $ANT_HOME/lib
+* Make sure you don’t have PCT.jar in `$ANT_HOME/lib`
 * Execute `ant jar` to build everything (PCT.jar is created in dist/ directory)
 * Execute `ant prepare-test` to (re)generate the testbox dir, where tests are executed
 * Execute `ant -file tests.xml` to execute unit tests
