@@ -13,6 +13,7 @@
   * Issue #200: multi-threaded compilation could throw unexpected error
   * Issue #207: .xref file not deleted when compilation failed and `keepXref=false`
   * Issue #207: .warnings files not removed on rebuild
+  * ENUM support and various fixes in ClassDocumentation
   * Upgrade to Ant 1.9.8
   * Upgrade to JDK 7
 
