@@ -1,6 +1,6 @@
 # Changelog
 
-## QA Build #208 (not yet released)
+## QA Build #208 (April 27th, 2017)
   * Improved error messages in case of compilation failure
   * Fixed issue #224: relative paths not handled in compilation error
   * Fixed issue #124: empty DF file shouldn't throw error in PCTLoadSchema
