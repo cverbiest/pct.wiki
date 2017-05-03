@@ -34,7 +34,6 @@ Compiles OpenEdge procedures and classes.
 |forceCompile  |Always compile everything.|False.|
 |xcode         |Compiles using XCODE option.|False.|
 |xcodeKey      |Sets specific key for encrypted procedures.|None|
-|noCompile     |Just prints files to recompile with the reason why, without executing COMPILE statement.|False|
 |languages     |Identifies which language segments to include in the compiled r-code. `LANGUAGES` option of the COMPILE statement|None|
 |textGrowth    |`TEXT-SEG-GROWTH` option of the COMPILE statement.|None|
 |relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. |False|
