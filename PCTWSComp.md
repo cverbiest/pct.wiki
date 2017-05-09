@@ -16,6 +16,7 @@ Converts Webspeed HTML files to .w
 |debug         |Adds `debug` to `e4gl-gen.p` options. |False|
 |keepMetaContentType|Adds `keep-meta-content-type` to `e4gl-gen.p` options. |False|
 |webObject     |Adds `web-object` to `e4gl-gen.p` options. If false, adds include option. |True|
+
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTWSComp inherits attributes from [[PCT]] and [[PCTRun]].
