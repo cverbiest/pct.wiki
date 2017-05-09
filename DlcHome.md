@@ -11,6 +11,7 @@ This task also adds ```/.pct/``` to the default excluded files.
 | **Attribute**| **Description**| **Default value** |
 |:-------------:|:---------------|:---------------:|
 | value ‡ |OpenEdge installation directory|None|
+
 ‡ Mandatory attribute
 
 ## Parameters as nested elements
