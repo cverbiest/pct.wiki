@@ -14,6 +14,7 @@ This task encrypts procedures and include files using the Progress xcode utility
 |key           |Encryption key (-k argument)|Default key|
 |lowercase     |If files should be converted to lowercase before encryption (-l argument)|False             |
 |overwrite     |Always overwrite files|False             |
+
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 ## Parameters as nested elements
