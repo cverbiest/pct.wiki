@@ -29,6 +29,7 @@ Creates Progress database.
 |auditing      |Enable auditing for this database. |False|
 |auditArea     |Audit tables area name|None|
 |auditIndexArea|Audit indexes area name|None|
+
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTCreateBase inherits attributes from [[PCT]].
