@@ -21,7 +21,7 @@ PCTDumpSchema inherits attributes from [[PCT]] and [[PCTRun]]. However, PCTDumpS
 
 ### Table
 
-Loads a specific table. Merges with the Tables attribute.
+Dumps a specific table. Merged with the `tables` attribute.
 
 ## Examples
 ```xml
