@@ -26,7 +26,7 @@ Dumps a specific table. Merged with the `tables` attribute.
 ## Examples
 ```xml
 <PCTDumpSchema destFile="schema.df" dlcHome="${DLC}">
-  <PCTConnection dbName="test" singleUser="true"/>
+  <PCTConnection dbName="test" singleUser="true" />
 </PCTDumpSchema>
 ```
 Connects in single-user mode to test.db and dumps schema to schema.df
