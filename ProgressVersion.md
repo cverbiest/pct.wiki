@@ -19,6 +19,7 @@ Stores the Progress version in properties.
 |reducedVersion|Extracts only the version from $DLC/version| |
 |arch          |Property is set to "32 bits" or "64 bits"| |
 |rcodeVersion  |R-Code version  | |
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
