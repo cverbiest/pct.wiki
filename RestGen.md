@@ -15,7 +15,7 @@ Exports OpenEdge Mobile or REST applications
 | destFile ‡ | Destination file name | |
 | includeJars | Include JARs from `$DLC/rest/lib` | False |
 
-‡ Mandatory attribute
+† Only one of those attributes is mandatory ‡ Mandatory attribute
 
 ## Parameters as nested elements
 None
