@@ -15,6 +15,7 @@ Creates a schema diff file between two databases. This is a wrapper around `prod
 |debugLevel    |Debug level (0, 1 or 2 (verbose))|0                 |
 |activeIndexes |0 if all indexes should be created active (0), 1 if only unique indexes should be created inactive, or 2 to create all indexes inactive|0                 |
 |removeEmptyDFFile|True to remove the generated DF file if there are no schema differences |False             |
+
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTDumpIncremental inherits attributes from [[PCT]] and [[PCTRun]].
