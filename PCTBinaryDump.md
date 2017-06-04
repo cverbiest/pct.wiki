@@ -11,8 +11,10 @@ Create binary dump (.bd) files using `proutil -C dump`. Tables starting with `_`
 | **Attribute**| **Description**|**Default value**|
 |:-------------|:---------------|:--------:|
 |dest   ‡      |Destination directory|None|
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
+
 PCTBinaryDump inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
