@@ -24,6 +24,7 @@ Adds a database connection. Both PCTConnection and DBConnection can be used.
 |password      |Password (-P parameter)|None|
 |readOnly      |Open the database in read-only mode (-RO parameter)|False|
 |singleUser    |Open the database in single-user mode (-1 parameter)|False|
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
