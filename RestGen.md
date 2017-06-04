@@ -13,7 +13,7 @@ Exports OpenEdge Mobile or REST applications
 | services ‡ |Colon separated list of Service names|None|
 | type ‡ |One of ```paar```, ```mobpaar```, ```restwar```, ```mobwar```, ```mobappwar```, ```onlymobapp```| |
 | destFile ‡ | Destination file name | |
-| includeJars | Include JARs from $DLC/rest/lib | False |
+| includeJars | Include JARs from `$DLC/rest/lib` | False |
 
 ‡ Mandatory attribute
 
