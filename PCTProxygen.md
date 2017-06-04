@@ -13,6 +13,7 @@ Generate proxies based on PXG/XPXG files
 |srcFile ‡     |PXG or XPXG file to use|No default value  |
 |keepFiles     |Leave proxy files|False               |
 |workingDirectory ‡|Working directory|Project's basedir|
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
