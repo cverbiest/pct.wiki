@@ -10,10 +10,13 @@ Generates documentation from OpenEdge classes (currently, plans to support proce
 * Tag support: {@link}, @author, @internal, @deprecated, @param and @return
 * View class menu by package or inheritance
 * Automatic linking of known datatypes
+* Print support
 
 ## Requirements
 
 Please see the [ClassDocumentation](https://github.com/Riverside-Software/pct/wiki/ClassDocumentation) task documentation for requirements as these are identical.
+
+If you would like to use the print button, please make sure to serve the index.php file and not the index.html file.
 
 ## Preprocessing
 
