@@ -26,6 +26,8 @@ It's recommended to generate documentation from preprocessed source. Use preproc
 
 Comments have to be written using a specific syntax to be parsed correctly, if you are already familiar with the JavaDoc style you will recognize it immediately. 
 
+You can test how your comment will render using [this](https://spazzymoto.github.io/ablduck/). __note:__ this is not an exact representation although it is quite close.
+
     /**
      * Comment line 1
      * Comment line 2
