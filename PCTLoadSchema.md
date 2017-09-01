@@ -15,6 +15,7 @@ Loads database schema.
 |onlineChanges |Relaxes requirements to apply online changes (use `SESSION:SCHEMA-CHANGE = 'NEW OBJECTS'`). |False|
 |commitWhenErrors|Commits transaction even if there are errors. If set to true and there are errors, it just displays a warning. If set to false and there are errors, build fails.|False|
 |callbackClass      |Callback class during schema load. Only for OpenEdge 11.3+|None|
+
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
 PCTLoadSchema inherits attributes from [[PCT]] and [[PCTRun]].
