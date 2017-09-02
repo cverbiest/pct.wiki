@@ -73,3 +73,10 @@ def xxx = ant.project.properties.xxx.toInteger();
 def yyy = ant.project.properties.yyy.toInteger();
 println "-> Output parameters : ${xxx} and ${yyy}"
 ```
+
+### No development license
+
+Make sure all procedures are xcode'd (hint: use [PCTXCode]). Then use xCodeInit attribute in PCTRun to xcode init procedure on the fly.
+```
+ant.PCTRun (procedure: 'readinfo-xcode.p', dlcHome: options.dlc, xCodeInit: true)
+```
