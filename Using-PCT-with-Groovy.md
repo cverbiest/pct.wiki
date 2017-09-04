@@ -74,7 +74,7 @@ println "-> Output parameters : '${ant.project.properties.xxx}' and '${ant.proje
 ```
 
 With this OpenEdge procedure:
-```
+```openedge
 define output parameter op1 as character no-undo.
 define output parameter op2 as character no-undo.
 assign op1 = 'Your logic here'.
@@ -85,6 +85,6 @@ return '0'.
 ### No development license
 
 Make sure all procedures are xcode'd (hint: use [[PCTXCode]]). Then use xCodeInit attribute in PCTRun to xcode init procedure on the fly.
-```
+```groovy
 ant.PCTRun (procedure: 'readinfo-xcode.p', dlcHome: options.dlc, xCodeInit: true)
 ```
