@@ -32,15 +32,16 @@ new File('databases').traverse(type: FileType.FILES, nameFilter: ~/[a-z]+\.db/) 
 
 ## I don't want new dependencies!
 
-If you're working with PCT, it's because your product is written in OpenEdge. OpenEdge includes a Java Virtual Machine since ages. Groovy is pure Java. PCT is pure Java. Both are just a JAR files. This means that if you want to use Groovy / PCT to deploy on customer site, you can rely on the JVM bundled with OpenEdge, which is available at `$DLC/jre` (or `%DLC%\jre`). So once the `DLC` variable is correctly set, you can execute your update script:
+If you're working with PCT, it's because your product is written in OpenEdge. OpenEdge includes a Java Virtual Machine since ages. Groovy is pure Java. PCT is pure Java. Both are just a JAR files. This means that if you want to use Groovy / PCT to deploy on customer site, you can rely on the JVM bundled with OpenEdge, which is available at `$DLC/jre`. So once the `DLC` variable is correctly set, you can execute your update script:
 ```
 $DLC/jre/bin/java -jar groovy-pct.jar update-script.groovy
 ```
 
 ## What can I use it for?
 
-* Database update mechanism
 * Rolling out new release
+* Database update mechanism
+* ...
 
 ## Examples
 
@@ -61,17 +62,24 @@ def options = cli.parse(args)
 
 ```groovy
 propath = [ 'dir1', 'dir2', 'dir3']
-ant.PCTRun (procedure: 'readinfo.p', dlcHome: options.dlc) {
-  DBConnection (dbname: 'dbname', dbdir: options.dbDir)
+ant.PCTRun (procedure: 'readinfo.p', dlcHome: System.env['DLC']) {
+  DBConnection (dbname: 'dbname', dbdir: '/db/db1')
   Propath {
     propath.each { pathelement (location: it) }
   }
   OutputParameter (name: 'xxx')
   OutputParameter (name: 'yyy')
 }
-def xxx = ant.project.properties.xxx.toInteger();
-def yyy = ant.project.properties.yyy.toInteger();
-println "-> Output parameters : ${xxx} and ${yyy}"
+println "-> Output parameters : '${ant.project.properties.xxx}' and '${ant.project.properties.yyy}'"
+```
+
+With this OpenEdge procedure:
+```
+define output parameter op1 as character no-undo.
+define output parameter op2 as character no-undo.
+assign op1 = 'Your logic here'.
+assign op2 = 'Your logic here'.
+return '0'.
 ```
 
 ### No development license
