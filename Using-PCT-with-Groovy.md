@@ -82,7 +82,7 @@ assign op2 = 'Your logic here'.
 return '0'.
 ```
 
-### No development license
+### Execute updates without a compilation license
 
 Make sure all procedures are xcode'd (hint: use [[PCTXCode]]). Then use xCodeInit attribute in PCTRun to xcode init procedure on the fly.
 ```groovy
