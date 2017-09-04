@@ -88,3 +88,12 @@ Make sure all procedures are xcode'd (hint: use [[PCTXCode]]). Then use xCodeIni
 ```groovy
 ant.PCTRun (procedure: 'readinfo-xcode.p', dlcHome: options.dlc, xCodeInit: true)
 ```
+
+### XMLNS style
+
+```groovy
+def ant = new AntBuilder()
+ant.taskdef(uri:'antlib:eu.rssw.pct', resource:'eu/rssw/pct/antlib.xml')
+def pct = groovy.xml.NamespaceBuilder.newInstance(ant, 'antlib:eu.rssw.pct')
+pct.run(procedure: 'rssw.p', dlcHome: System.env['DLC'])
+```
