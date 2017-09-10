@@ -1,5 +1,9 @@
 # Changelog
 
+## QA Build #209 (not yet released)
+  * New [[ABLDuck]] task
+  * Compilation bug fix when using `xcode` option
+
 ## QA Build #208 (April 27th, 2017)
   * Improved error messages in case of compilation failure
   * Fixed issue #224: relative paths not handled in compilation error
