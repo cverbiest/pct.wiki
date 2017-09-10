@@ -84,7 +84,7 @@ return '0'.
 
 ### Execute updates without a compilation license
 
-Make sure all procedures are xcode'd (hint: use [[PCTXCode]]). Then use xCodeInit attribute in PCTRun to xcode init procedure on the fly.
+Make sure all procedures are xcode'd (hint: use [[PCTXCode]]). Then use xCodeInit attribute in PCTRun to xcode init procedure on the fly. You have to make sure the `xcode` executable is available in the PATH. 
 ```groovy
 ant.PCTRun (procedure: 'readinfo-xcode.p', dlcHome: options.dlc, xCodeInit: true)
 ```
