@@ -159,8 +159,9 @@ Compiles every .p in src directory (and subdirs), and apply a regexp for resulti
 #### Example 6
 
 ```xml
-<PCTCompile numThreads="3" destDir="build" dlcHome="${env.DLC}">
+<PCTCompile numThreads="4" destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src" includes="**/*.p,**/*.w" />
+  <DBConnection dbName="sports" dbDir="target/db" readOnly="true" />
 </PCTCompile>
 ```
-Compiles every .p and .w in src directory (and subdirs), with 3 compilation threads.
+Compiles every .p and .w in src directory (and subdirs), with 4 compilation threads, connected to sports database in read-only mode (no need for a database broker).
