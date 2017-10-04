@@ -1,3 +1,5 @@
+⚠️ This page is not relevant anymore. Please use [[PCTCompile]] documentation.
+
 ## Description
 
 This task is a rewrite of [[PCTCompile]] ; the only difference is this task is using a background Progress session, and the Java part controls the compilation. This allows more things : one example could be using custom mappers (see examples).
