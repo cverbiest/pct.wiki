@@ -17,7 +17,6 @@ Stores the Progress version in properties.
 |patchLevel    |Patch level (extracts "02" from 10.0B02)| |
 |fullVersion   |Extracts the full string from $DLC/version| |
 |reducedVersion|Extracts only the version from $DLC/version| |
-|arch          |Property is set to "32 bits" or "64 bits"| |
 |rcodeVersion  |R-Code version  | |
 
 † Only one of those attributes is mandatory
