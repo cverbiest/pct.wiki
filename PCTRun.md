@@ -111,6 +111,7 @@ It is possible to specify environment variables to pass to the system command vi
 |value †        |The literal value for the environment variable.|None|
 |path          |The value for a PATH like environment variable. You can use ; or : as path separators and Ant will convert it to the platform's local conventions.|None|
 |file          |The value for the environment variable. Will be replaced by the absolute filename of the file by Ant.|None|
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
