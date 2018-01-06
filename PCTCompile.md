@@ -18,6 +18,8 @@ Compiles OpenEdge procedures and classes.
 |MD5           |Boolean value of `GENERATE-MD5` option.|False|
 |streamIO      |Boolean value of `STREAM-IO` option.|False|
 |v6Frame       |Boolean value of `V6FRAME` option. |False|
+|useUnderline  | `USE-UNDERLINE` option of `V6FRAME` |False|
+|useRevVideo   | `USE-REVVIDEO` option of `V6FRAME` |False|
 |runList       |True to generate a `.run` file for each compiled file, which summarizes RUN statements|False|
 |listing       |Boolean value of `LISTING` option. Generated file name is identical to source file name, and is stored in `xrefDir`|False|
 |listingSource |Generates listing file from preprocessed source code (value `preprocessor`) or from standard source code (empty value or not defined).|False|
