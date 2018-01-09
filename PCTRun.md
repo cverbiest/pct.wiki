@@ -26,6 +26,7 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 |resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failOnError is set to false.|None|
 |noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|False|
 |mainCallback  |Callback class (implementation of `rssw.pct.IMainCallback`)|None|
+|xCodeSessionKey | `SECURITY-POLICY:XCODE-SESSION-KEY` attribute|None|
 |debugPCT      |True to keep internal temporary files on disk.|False|
 
 † Only one of those attributes is mandatory
