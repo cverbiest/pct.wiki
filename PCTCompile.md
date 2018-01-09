@@ -34,8 +34,8 @@ Compiles OpenEdge procedures and classes.
 |xrefDir       |Target directory where PCT files (CRC, includes, preprocess, listing) will be created. |`<destDir>/.pct`.|
 |xmlXref       |Generates XREF in XML format.|False.|
 |forceCompile  |Always compile everything.|False.|
-|xcode         |Compiles using XCODE option.|False.|
-|xcodeKey      |Sets specific key for encrypted procedures.|None|
+|xcode         |Compiles using XCODE option. Disables XREF and LISTING options.|False.|
+|xcodeKey      |Sets specific key for encrypted procedures. _Deprecated: use XCodeSessionKey attribute in PCTRun_ |None|
 |languages     |Identifies which language segments to include in the compiled r-code. `LANGUAGES` option of the COMPILE statement|None|
 |textGrowth    |`TEXT-SEG-GROWTH` option of the COMPILE statement.|None|
 |relativePaths |Use relative paths instead of absolute paths for propath and filesets. Every fileset dir has to be in propath. |False|
