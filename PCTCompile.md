@@ -10,7 +10,7 @@ Compiles OpenEdge procedures and classes.
 
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:---------------:|
-|destDir ‡ |Directory where to put compiled code|None|
+|destDir  |Directory where to put compiled code|None|
 |stopOnError   |If set to true, stop compilation as soon as an error occurs.|True.|
 |numThreads    |Starts n parallel compilation threads. Don't use multiple threads when compiling classes.|1|
 |multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. |False|
