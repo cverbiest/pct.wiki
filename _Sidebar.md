@@ -7,6 +7,7 @@
    * [[PCT]]
    * [[DlcHome]]
    * [[PCTRun]]
+   * [[PCTDynamicRun]]
    * [[PCTCompile]]
    * [[PCTWSComp]]
    * [[PCTCreateBase]]
