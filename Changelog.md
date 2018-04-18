@@ -2,7 +2,15 @@
 
 ## QA Build #209 (not yet released)
   * New [[ABLDuck]] task
+  * Various improvements in ClassDocumentation task
   * Compilation bug fix when using `xcode` option
+  * Removed GenericCoverage task, in favor of the code coverage functionality in [SonarQube](https://github.com/Riverside-Software/sonar-openedge/wiki)
+  * Added useRevvideo and useUnderline options in PCTCompile (issue #273)
+  * destDir now optional in PCTCompile, defaults to source directory (issue #277)
+  * Added XCodeSession attribute in PCTRun
+  * PCT analyzed on http://sonar.riverside-software.fr with branch support :-)
+  * XCode task speedup
+  * PCTDynamicRun task
 
 ## QA Build #208 (April 27th, 2017)
   * Improved error messages in case of compilation failure
