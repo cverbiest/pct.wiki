@@ -1,7 +1,8 @@
 # Changelog
 
 ## QA Build #209 (April 18th, 2018)
-  * New [[ABLDuck]] task
+  * New [[ABLDuck]] task (Robert Edwards, MIP)
+  * New [[PCTDynamicRun]] task
   * Various improvements in ClassDocumentation task
   * Compilation bug fix when using `xcode` option
   * Removed GenericCoverage task, in favor of the code coverage functionality in [SonarQube](https://github.com/Riverside-Software/sonar-openedge/wiki)
@@ -10,7 +11,6 @@
   * Added XCodeSession attribute in PCTRun
   * PCT analyzed on http://sonar.riverside-software.fr with branch support :-)
   * XCode task speedup
-  * [[PCTDynamicRun]] task
 
 ## QA Build #208 (April 27th, 2017)
   * Improved error messages in case of compilation failure
