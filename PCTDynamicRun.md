@@ -4,7 +4,7 @@ Same as [[PCTRun]], but without the need for a compilation license.
 
 ## XML namespace
 
-```<pct:run />```
+```<pct:dynrun />```
 
 ## Parameters
 
