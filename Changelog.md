@@ -10,7 +10,7 @@
   * Added XCodeSession attribute in PCTRun
   * PCT analyzed on http://sonar.riverside-software.fr with branch support :-)
   * XCode task speedup
-  * PCTDynamicRun task
+  * [[PCTDynamicRun]] task
 
 ## QA Build #208 (April 27th, 2017)
   * Improved error messages in case of compilation failure
