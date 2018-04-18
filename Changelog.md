@@ -1,6 +1,6 @@
 # Changelog
 
-## QA Build #209 (not yet released)
+## QA Build #209 (April 18th, 2018)
   * New [[ABLDuck]] task
   * Various improvements in ClassDocumentation task
   * Compilation bug fix when using `xcode` option
