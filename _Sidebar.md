@@ -29,6 +29,7 @@
    * [[ClassDocumentation]]
    * [[HtmlDocumentation]]
    * [[XmlDocumentation]]
+   * [[ABLDuck]]
    * [[OEUnit]]
    * [[ABLUnit]]
    * [[RestGen]]
