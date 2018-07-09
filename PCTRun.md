@@ -21,7 +21,7 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 |:-------------|:---------------|:---------------:|
 | procedure ‡ |Procedure to execute|None|
 |graphicalMode |True if you want to execute procedure using `prowin32` (or `prowin` on 64 bits platforms), `_progres` otherwise.|False|
-|baseDir       |The directory in which the OpenEdge runtime should be executed. |_Project's basedir_|
+|baseDir       |The directory in which the OpenEdge runtime should be executed. File attributes (such as paramFile or iniFile) are still resolved against the project base directory. |_Project's basedir_|
 |failOnError   |True to throw a build exception if the OpenEdge procedure exits with a return value other than 0.|True|
 |resultProperty|The name of a property in which the return code of the Progress procedure should be stored. Only of interest if failOnError is set to false.|None|
 |noErrorOnQuit |Set to true to prevent PCT from returning an error (code 66) when a QUIT statement is executed|False|
