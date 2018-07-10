@@ -1,5 +1,13 @@
 # Changelog
 
+## Version #210 (not yet released)
+  * PCT.jar now available on [Maven Central](https://mvnrepository.com/artifact/eu.rssw.pct/pct)
+  * Fixed duplicate parameters problem in PCTRun (issue #308)
+  * Fixed synchronization issue in multi-threaded compilation (issue #293)
+  * Warning 4516 throwing STOP condition (issue #295)
+  * XCode attribute regression in PCTCompile (issue #304)
+  * RCodeSelector fix (issue #311)
+
 ## Version #209 (April 18th, 2018)
   * New [[ABLDuck]] task (Robert Edwards, MIP)
   * New [[PCTDynamicRun]] task
