@@ -19,7 +19,7 @@ PCTBinaryLoad inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
-### [[DBConnection]]
+### [[PCTConnection]]
 
 One and only one connection should be used with this task.
 
