@@ -22,7 +22,11 @@ Creates Progress database.
 |multiTenant   |Enable multitenancy for this database. |False|
 |failOnError   |Only during schema load. |True|
 |collation     |Load collation table (copy from `$DLC/prolang` or `$DLC/prolang/codepage`)|None|
-|cpInternal    |Internal code page|None|
+|tempDir       |-T parameter when loading schema|None|
+|cpInternal    |-cpinternal parameter when loading schema|None|
+|cpStream      |-cpstream parameter when loading schema|None|
+|cpCase        |-cpcase parameter when loading schema|None|
+|cpColl        |-cpcoll parameter when loading schema|None|
 |newInstance   |Appends `-newInstance` in the procopy command line. |False|
 |largeFiles    |Enable large files for this database. |False|
 |relative      |Appends `-relative` in the procopy command line. |False|
