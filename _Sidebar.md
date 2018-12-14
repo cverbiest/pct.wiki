@@ -10,7 +10,7 @@
    * [[PCTDynamicRun]]
    * [[PCTCompile]]
    * [[PCTWSComp]]
-   * [[PCTCreateBase]]
+   * [[PCTCreateDatabase]]
    * [[Sports2000]]
    * [[PCTDumpSchema]]
    * [[PCTDumpSequences]]
