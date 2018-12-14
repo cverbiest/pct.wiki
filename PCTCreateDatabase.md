@@ -36,7 +36,7 @@ Creates Progress database.
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
-PCTCreateBase inherits attributes from [[PCT]].
+PCTCreateDatabase inherits attributes from [[PCT]].
 
 ## Parameters as nested elements
 
