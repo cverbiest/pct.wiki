@@ -11,7 +11,7 @@ Creates Progress database.
 | **Attribute**| **Description**|Default value|
 |:-------------|:---------------|:---------------:|
 | dbName ‡      |Database name |None|
-|destDir       |Destination directory where to create the database.|_Project's basedir_|
+|destDir       |Destination directory where to create the database.|Project basedir|
 |sourceDb      |Copy specified DB to target DB.|If attribute is not provided, the empty DB will be used|
 |schemaFile    |Initial dump file(s) to load into database. Separate dump filenames with commas. Files are resolved first as an absolute path, then relative to base directory. Wildcards are not expanded|None|
 |structFile    |Structure description file.|None|
