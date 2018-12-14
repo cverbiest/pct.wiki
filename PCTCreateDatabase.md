@@ -67,14 +67,14 @@ Creates a new ODBC schema holder inside a database. If a schema holder is define
 Creates an empty database named MyDB in current directory. Command line used is `procopy empty8 MyDB`
 
 ```xml
-<PCTCreateBase dbName="MyDB" destDir="MyDir" dlcHome="${env.DLC}" schemaFile="/home/test/MySchema.df" wordRules="1">
+<PCTCreateDatabase dbName="MyDB" destDir="MyDir" dlcHome="${env.DLC}" schemaFile="/home/test/MySchema.df" wordRules="1">
   <sort>
     <fileset dir="foo" includes="*.df" />
     <reverse xmlns="antlib:org.apache.tools.ant.types.resources.comparators">
       <date />
     </reverse>
   </sort>
-</PCTCreateBase>
+</PCTCreateDatabase >
 ```
 Creates an empty database named MyDB in MyDir subdir of the current directory, then load proword.1 word break table (`_proutil MyDB -C word-rules 1`), and then loads schema from /home/test/MySchema.df, followed by every .df file in directory `foo`, sorted by descending modification date.
 
@@ -85,11 +85,11 @@ Creates an empty database named MyDB in MyDir subdir of the current directory, t
   d "Schema Area":6,64 test.d1 f 1024
   d "Schema Area":6,64 test.d2 v 2048
 </echo>
-<PCTCreateBase dbName="test" dlcHome="${env.DLC}" structFile="test.st" codepage="utf" />
+<PCTCreateDatabase dbName="test" dlcHome="${env.DLC}" structFile="test.st" codepage="utf" />
 ```
 Creates a database structure from test.st file (`_proutil prostrct create test test.st`) and then `procopy $DLC/prolang/utf/empty8 test`.
 
 ```xml
-<PCTCreateBase dbName="test" dlcHome="${DLC}" sourceDb="/riverside/db/mydb" schemaFile="add.df" />
+<PCTCreateDatabase dbName="test" dlcHome="${DLC}" sourceDb="/riverside/db/mydb" schemaFile="add.df" />
 ```
 Copy `/riverside/db/mydb` to `test.db` in current directory, then load `add.df` in this new database
