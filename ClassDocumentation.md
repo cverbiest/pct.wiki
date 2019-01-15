@@ -10,10 +10,10 @@ Comments have to be written using a specific syntax to be parsed correctly; docu
 
 ## Requirements
 
-### 11.5 to 11.7
+### 11.5 to 11.7, 12.0
 
 This task requires JAR files ast.jar and ast-dependencies.jar in your classpath. You can find them:
-* In `%DLC%\java\ant-libs` (OpenEdge 11.7)
+* In `%DLC%\java\ant-libs` (OpenEdge 11.7 and 12.0)
 * In `%DLC%\oeide\eclipse\plugins\com.progress.openedge.pdt.abldoc.core_11.5.1.00\lib` (OpenEdge 11.5 and 11.6). You'll need a Progress Developer Studio licence to have those files installed.
 
 Drop the JAR files in `${ANT_HOME}/lib` or call Ant with `-lib /path/to/ast.jar -lib /path/to/ast-dependencies.jar`.
