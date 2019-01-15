@@ -62,7 +62,7 @@ Creates a new ODBC schema holder inside a database. If a schema holder is define
 
 ## Examples
 ```xml
-<PCTCreateBase dbName="MyDB" dlcHome="${env.DLC}" />
+<PCTCreateDatabase dbName="MyDB" dlcHome="${env.DLC}" />
 ```
 Creates an empty database named MyDB in current directory. Command line used is `procopy empty8 MyDB`
 
