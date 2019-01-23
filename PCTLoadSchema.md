@@ -28,7 +28,7 @@ Adds a resource collection to be loaded in database
 
 ## Callback class
 
-Callback class has to implement rssw.pct.ILoadCallback or extend rssw.pct.AbstractLoadCallback, and have a no-arguments constructor.
+Callback class has to implement `rssw.pct.ILoadCallback` or extend `rssw.pct.AbstractLoadCallback`, and have a no-arguments constructor.
 The interface is :
 ```
   method public void beforeFile(file as char).
