@@ -26,12 +26,13 @@ Compiles OpenEdge procedures and classes.
 |preprocess    |Boolean value of `PREPROCESS`attribute. Generated file name appends .preprocess to source file name, and is stored in `preprocessDir`.|False|
 |preprocessDir |Target directory where preprocessed files are written.|`<destDir>/.pct` |
 |debugListing  |Boolean value of `DEBUG-LIST` option. Generated file name appends .dbg to file name, and is stored in `debugListingDir`.|False|
-|debugListingDir|Target directory where debug listing files are written. |`destDir/.pct`.|
+|debugListingDir|Target directory where debug listing files are written. |`destDir/.pct`|
+|flattenDebugListing|Flattens directory structure for debug listing files|True|
 |stringXref    |Boolean value of `STRING-XREF`option. Generated file name appends .strxref to source file name. |False|
 |appendStringXref|Appends `STRING-XREF` to a single file. |False|
 |keepXref      |Keeps the generated XREF file for each file. Generated file name replaces extension of source file name with `.xref`. |False|
 |noParse       |Always recompile, and skip XREF generation as well as .crc and .inc files. |False|
-|xrefDir       |Target directory where PCT files (CRC, includes, preprocess, listing) will be created. |`<destDir>/.pct`.|
+|xrefDir       |Target directory where PCT files (CRC, includes, preprocess, listing) will be created. |`<destDir>/.pct`|
 |xmlXref       |Generates XREF in XML format.|False.|
 |forceCompile  |Always compile everything.|False.|
 |xcode         |Compiles using XCODE option. Disables XREF and LISTING options.|False.|
