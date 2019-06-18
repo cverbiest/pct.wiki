@@ -133,6 +133,7 @@ TranMan won't find the translation.
 #### Example 4
 
 ```xml
+<typedef resource="types.properties" />
 <PCTCompile destDir="build" dlcHome="${env.DLC}">
   <fileset dir="src">
     <include name="**/*.p"/>
@@ -143,7 +144,7 @@ TranMan won't find the translation.
   </propath>
   <chainedmapper>
     <flattenmapper />
-    <regexpmapper from="^(.*)\.(.*)$$" to="\1.r"/>
+    <rcodemapper /> <!-- Don't forget typedef declaration -->
   </chainedmapper>
 </PCTCompile>
 ```
