@@ -141,7 +141,10 @@ TranMan won't find the translation.
   <propath>
     <pathelement path="src/include"/>
   </propath>
-  <mapper type="flatten" />
+  <chainedmapper>
+    <flattenmapper />
+    <regexpmapper from="^(.*)\.(.*)$$" to="\1.r"/>
+  </chainedmapper>
 </PCTCompile>
 ```
 Compiles every .p in src directory (and subdirs) except those from src/test, with PROPATH set to src/include, and put .r in build directory (removing any subdirectory reference), i.e. ```src/foo/bar.p``` results in ```build/bar.r```
