@@ -15,6 +15,7 @@ Stores the Progress version in properties.
 |minorVersion  |Minor version (extracts "0" from 10.0B02)| |
 |revision      |Revision (extracts "B" from 10.0B02)| |
 |patchLevel    |Patch level (extracts "02" from 10.0B02)| |
+|bitness       |R-Code bitness (32 or 64)| |
 |fullVersion   |Extracts the full string from $DLC/version| |
 |reducedVersion|Extracts only the version from $DLC/version| |
 |rcodeVersion  |R-Code version  | |
@@ -27,12 +28,11 @@ None
 
 ## Examples
 ```xml
-<ProgressVersion dlcHome="/path/to/dlc" majorVersion="major" minorVersion="minor" patchLevel="patch" fullVersion="full" />
-<echo message="${major} -- ${minor} -- ${patch}" />
-<echo message="${full}" />
+<ProgressVersion dlcHome="/path/to/dlc" majorVersion="major" minorVersion="minor" fullVersion="full" bitness="bitness" />
+<echo message="${major}.${minor} ${bitness} bits" />
 ```
 could display the following string :
 ```
-[echo] 11 -- 1 -- 0
-[echo] OpenEdge Release 11.1 as of Fri Jun 15 19:01:20 EDT 2012
+[echo] 12.0 32 bits
 ```
+Note that rcode bitness is always 32 bits starting from version 11, bitness attribute only makes sense in version 10
