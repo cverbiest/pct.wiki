@@ -1,6 +1,21 @@
 # Changelog
 
-## Version #210 (not yet released)
+## Version #212 (June 24th, 2019)
+  * Support of early 11.x versions for compilation callback (#358) 
+  * ABLUnit task: warning message if test directories not in propath
+  * Fix NullPointerException in ABLDuck (#367)
+  * IndexRebuild task
+  * New RCodeMapper type, see [example](https://github.com/Riverside-Software/pct/wiki/PCTCompile#example-4)
+  * OpenEdge 12 unit tests with OpenJDK 8 ant Ant 1.10
+
+## Version #211 (March 20th, 2019)
+  * **Fix issue in PCT 210 + OE12 where temp files were not deleted**
+  * Callback support in PCTCompile (patch by @lievencardoen)
+  * Listing page size and page width in PCTCompile (patch by @rubinhos)
+  * Minor improvements in ABLDuck (patch by @spazzymoto)
+  * paramFile attribute in PCTBinaryLoad (patch by @lievencardoen)
+
+## Version #210 (March 1st, 2019)
   * PCT.jar now available on [Maven Central](https://mvnrepository.com/artifact/eu.rssw.pct/pct)
   * Fixed duplicate parameters problem in PCTRun (issue #308)
   * Fixed synchronization issue in multi-threaded compilation (issue #293)
