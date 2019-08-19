@@ -32,3 +32,13 @@ None
 </pre>
 ```
 Will copy all .r files from sourceDir1 to destDir, excluding any r-code whose MD5 is identical in sourceDir1 and sourceDir2
+
+## Notes
+
+If you have IOException (usually with additional message `Resetting to invalid mark`), then you can increase the buffer size for RCodeInfo class by defining the Java property `rcodeinfo.buffer_size`. On the command line, this is done with:
+
+```
+set JAVA_OPTS=-Drcodeinfo.buffer_size=132000
+ant target_name_here
+```
+Default size is 65536.
