@@ -1,5 +1,14 @@
 # Changelog
 
+## Version #213 (September 19th, 2019)
+  * Support for OpenEdge 12.1
+  * Dropped support for OpenEdge 10
+  * Fix for NPE in PCTBgCompile (issue #363)
+  * Handle white spaces in Profiler:outputFile property (issue #374)
+  * Buffer size when reading rcode can be set with Java property `rcodeinfo.buffer_size`
+  * Add Option node to PCTBinaryDump and PCTBinaryLoad
+  * Show message when xmlXref and stringXref are used at the same (this leads to a session crash)
+
 ## Version #212 (June 24th, 2019)
   * Support of early 11.x versions for compilation callback (#358) 
   * ABLUnit task: warning message if test directories not in propath
