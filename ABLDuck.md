@@ -83,6 +83,7 @@ For more information on what is available with the markdown support please visit
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:---------------:|
 |destDir ‡     |Directory where to put files|No default value  |
+|encoding      |Character encoding|Platform default value|
 |title         |Title to use for the documentation|ABLDuck documentation  |
 
 † Only one of those attributes is mandatory
