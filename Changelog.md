@@ -1,5 +1,14 @@
 # Changelog
 
+## Version #215 (February 7th, 2019)
+  * New AssemblyCatalog task
+  * New `encoding` attribute in ABLDuck (by @clement-brodu)
+  * Multiple improvements in ABLDuck (by @clement-brodu)
+  * New `requireReturnValues` attribute in PCTCompile
+
+## Version #214 (November 28th, 2019)
+  * OutputType attribute in PCTCompile
+
 ## Version #213 (September 19th, 2019)
   * Support for OpenEdge 12.1
   * Dropped support for OpenEdge 10
