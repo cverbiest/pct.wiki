@@ -45,6 +45,7 @@ Compiles OpenEdge procedures and classes.
 |requireFullKeywords | Strict-mode compiler option (11.7+). Output redirected to `.warnings` files in `.pct` directory|False|
 |requireFullNames | Strict-mode compiler option (11.7+). Output redirected to `.warnings` files in `.pct` directory|False|
 |requireFieldQualifiers | Strict-mode compiler option (11.7+). Output redirected to `.warnings` files in `.pct` directory|False|
+|requireReturnValues | Strict-mode compiler option (12.2+). Output redirected to `.warnings` files in `.pct` directory|False|
 |outputType | `json` will display the errors and warnings of source files in `<destDir>/.pct/project-result.json`. |None|
 
 † Only one of those attributes is mandatory
