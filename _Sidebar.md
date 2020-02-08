@@ -33,6 +33,7 @@
    * [[OEUnit]]
    * [[ABLUnit]]
    * [[RestGen]]
+   * [[AssemblyCatalog]]
  * **Types**
    * [[PCTConnection]]
    * [[DBConnectionSet]]
