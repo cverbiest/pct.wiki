@@ -27,11 +27,11 @@ None
 
 ## Examples
 ```xml
-<ProgressVersion dlcHome="/path/to/dlc" majorVersion="major" minorVersion="minor" fullVersion="full" bitness="bitness" />
-<echo message="${major}.${minor} ${bitness} bits" />
+<ProgressVersion dlcHome="/path/to/dlc" majorVersion="major" minorVersion="minor" fullVersion="full" />
+<echo message="${major}.${minor}" />
 ```
 could display the following string :
 ```
-[echo] 12.0 32 bits
+[echo] 12.0
 ```
-Note that rcode bitness is always 32 bits starting from version 11, bitness attribute only makes sense in version 10
+
