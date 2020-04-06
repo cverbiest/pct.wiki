@@ -6,7 +6,7 @@ Generate JSON file with the description of all classes, properties and methods i
 
 | **Attribute**| **Description**|**Default value**|
 |:-------------|:---------------|:---------------:|
-|destFile|Output file|Yes               |
+| destFile | Output file | No default value |
 
 AssemblyCatalog inherits attributes from [[PCT]] and [[PCTRun]].
 
