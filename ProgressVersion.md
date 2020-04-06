@@ -15,7 +15,6 @@ Stores the Progress version in properties.
 |minorVersion  |Minor version (extracts "0" from 10.0B02)| |
 |revision      |Revision (extracts "B" from 10.0B02)| |
 |patchLevel    |Patch level (extracts "02" from 10.0B02)| |
-|bitness       |R-Code bitness (32 or 64)| |
 |fullVersion   |Extracts the full string from $DLC/version| |
 |reducedVersion|Extracts only the version from $DLC/version| |
 |rcodeVersion  |R-Code version  | |
