@@ -14,4 +14,6 @@ AssemblyCatalog inherits attributes from [[PCT]] and [[PCTRun]].
 
 ## Examples
 
-None
+```xml
+<AssemblyCatalog dlcHome="${DLC}" assemblies="path/to/dir/with/assemblies.xml" destFile="catalog.json" />
+```
