@@ -43,7 +43,7 @@
 
 ## Version #209 (April 18th, 2018)
   * New [[ABLDuck]] task (Robert Edwards, MIP)
-  * New [[PCTDynamicRun]] task
+  * New [[PCTDynRun]] task
   * Various improvements in ClassDocumentation task
   * Compilation bug fix when using `xcode` option
   * Removed GenericCoverage task, in favor of the code coverage functionality in [SonarQube](https://github.com/Riverside-Software/sonar-openedge/wiki)
