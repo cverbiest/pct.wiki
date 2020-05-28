@@ -26,7 +26,7 @@ It's recommended to generate documentation from preprocessed source. Use preproc
 
 Comments have to be written using a specific syntax to be parsed correctly, if you are already familiar with the JavaDoc style you will recognize it immediately. 
 
-You can test how your comment will render using [this](https://spazzymoto.github.io/ablduck/). __note:__ this is not an exact representation although it is quite close.
+You can test how your comment will render using [this](https://spazzymoto.github.io/ablduck/). __Note:__ this is not an exact representation although it is quite close.
 
     /**
      * Comment line 1
@@ -38,7 +38,7 @@ You can test how your comment will render using [this](https://spazzymoto.github
      etc
      */
 
-It is important to start your comment with /** and end it with */, please note that anything else on this line will be trimmed off.
+It is important to start your comment with `/**` and end it with `*/` ; please note that anything else on this line will be trimmed off.
 
 ## Tag Usage
 
