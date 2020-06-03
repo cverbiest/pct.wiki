@@ -5,7 +5,7 @@ Generates documentation from OpenEdge classes (currently, plans to support proce
 ### Features
 * JavaDoc style comments
 * Markdown support
-* Globally seachable on class name, method name, property name and event name
+* Globally searchable on class name, method name, property name and event name
 * Syntax highlighted code examples in the comment
 * Tag support: {@link}, @author, @internal, @deprecated, @param and @return
 * View class menu by package or inheritance
@@ -60,7 +60,7 @@ Any text following the @author tag will be substituted into the Author placehold
 ```
 
 ### @internal
-This tag takes no arguments. If you put this tag in a comment it will add a line the the top of the items comment saying that this item is for internal use only and that you should not rely on its existence.  
+This tag takes no arguments. If you put this tag in a comment it will add a line to the top of the items comment saying that this item is for internal use only and that you should not rely on its existence.  
 ```
 @internal
 ```
