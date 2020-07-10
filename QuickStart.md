@@ -26,7 +26,7 @@ And now, in MyProject/build.xml :
 </project>
 ```
 
-Open ProEnv (in order to have the DLC variable correctly set). Ant also assumes that ANT\_HOME, JAVA\_HOME are defined, but that's part of Ant installation. Then cd to the MyProject directory, and then type `ant build`. You should get the following :
+Open ProEnv (in order to have the DLC variable correctly set). Ant also assumes that `ANT_HOME`, `JAVA_HOME` are defined, but that's part of Ant installation. Then cd to the MyProject directory, and then type `ant build`. You should get the following :
 ```
 Buildfile: build.xml
 
@@ -73,42 +73,20 @@ ASSIGN MyTable.Fld1 = "ABC"
 ```
 Now, add the following line after line 8 of the previous build.xml :
 ```xml
-<PCTCreateBase dbName="db" destDir="db" schemaFile="db/db.df" dlcHome="${env.DLC}" />
+<mkdir dir="target/db" />
+<PCTCreateDatabase dbName="db" destDir="target/db" schemaFile="db/db.df" dlcHome="${env.DLC}" />
 ```
 and this one after line 10 :
 ```xml
-<PCTConnection dbName="db" dbDir="db" singleUser="true"/>
+<DBConnection dbName="db" dbDir="target/db" singleUser="true"/>
 ```
 Now run Ant build from the shell prompt. You should get the following :
 ```
 Buildfile: build.xml
 
 build:
-[PCTCreateBase] procopy source session begin for justus on batch. (451)
-
-[PCTCreateBase] Formatting extents:
-[PCTCreateBase]    size                area name   path name
-[PCTCreateBase]       4    Primary Recovery Area /home/justus/MyProject/db/db.b1 00:00:00
-[PCTCreateBase]       4              Schema Area /home/justus/MyProject/db/db.d1 00:00:00
-
-[PCTCreateBase] Copying /opt/dlc10/empty8 to db... (6715)
-
-[PCTCreateBase] Start writing data blocks. (6718)
-[PCTCreateBase] 14:23:21 10 Percent complete.
-[PCTCreateBase] 14:23:21 20 Percent complete.
-[PCTCreateBase] 14:23:21 30 Percent complete.
-[PCTCreateBase] 14:23:21 40 Percent complete.
-[PCTCreateBase] 14:23:21 50 Percent complete.
-[PCTCreateBase] 14:23:21 60 Percent complete.
-[PCTCreateBase] 14:23:21 70 Percent complete.
-[PCTCreateBase] 14:23:21 80 Percent complete.
-[PCTCreateBase] 14:23:21 90 Percent complete.
-[PCTCreateBase] 14:23:21 100 Percent complete.
-[PCTCreateBase] 239 blocks copied. (6720)
-
-[PCTCreateBase] ...Copy complete. (6722)
-[PCTCreateBase] procopy source session end. (334)
-[PCTCreateBase] Database copied from /opt/dlc10/empty8. (1365)
+[PCTCreateDatabase] Copying DB /opt/dlc10/empty4 to target/db/db
+[PCTCreateDatabase] Loading db/db.df in database
 [PCTCompile] PCTCompile - Progress Code Compiler
 [PCTCompile] 2 file(s) compiled
 
