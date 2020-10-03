@@ -2,9 +2,9 @@
 
 ## System requirements
 
-The PCT plug-in requires Ant 1.9 or higher, and has only been tested with 1.9.6 version of Ant. To obtain more information about this wonderful build tool, visit the [official Ant home page](http://ant.apache.org).
+The PCT plug-in requires Ant 1.9 or higher, and has only been tested with 1.10 version of Ant. To obtain more information about this wonderful build tool, visit the [official Ant home page](http://ant.apache.org).
 
-PCT binaries can be used with either version 9, version 10 or version 11 of OpenEdge ; using version 8 requires manual compilation.
+PCT binaries can be used with version 10, 11 and 12 of OpenEdge. Compatibility with version 8 and 9 has been dropped in 2016 (in commit 109e453 ).
 
 ## Installation (binary package)
 
