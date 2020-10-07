@@ -11,7 +11,7 @@ Creates a schema diff file between two databases. This is a wrapper around `prod
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:--------:|
 |destFile ‡     |File containing the schema dump|None|
-|renameFile    |The renameFile parameter is used to identify tables, database fields and sequences that have changed names|None  |
+|renameFile    |The renameFile parameter is used to identify tables, database fields and sequences that have changed names, [See progress knowledge base article P103489 for the format. ](https://knowledgebase.progress.com/articles/Knowledge/P103489)|None  |
 |debugLevel    |Debug level (0, 1 or 2 (verbose))|0                 |
 |activeIndexes |0 if all indexes should be created active (0), 1 if only unique indexes should be created inactive, or 2 to create all indexes inactive|0                 |
 |removeEmptyDFFile|True to remove the generated DF file if there are no schema differences |False             |
