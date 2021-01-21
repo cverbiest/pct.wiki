@@ -16,6 +16,7 @@ Load tables data from plain .d files
 |table         |Table name. Only used with srcFile attribute|No default value  |
 |callbackClass |Callback class for the data load procedure. Only under OE 11.3+|No default value  |
 |errorTolerance|Acceptable error percentage (must be between 0 and 100)|0                 |
+|silent        |Quiet log output|False|
 
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
