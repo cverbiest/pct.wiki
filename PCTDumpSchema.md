@@ -1,6 +1,6 @@
 ## Description
 
-Dumps database schema to file.
+Dump database schema to file.
 
 ## XML namespace
 
@@ -30,3 +30,13 @@ Dumps a specific table. Merged with the `tables` attribute.
 </PCTDumpSchema>
 ```
 Connects in single-user mode to test.db and dumps schema to schema.df
+
+Can be followed by:
+```xml
+<copy file="schema.df" tofile="schema.df">
+  <filterchain>
+    <tailfilter lines="-1" skip="6" />
+  </filterchain>
+</copy>
+```
+To remove the useless and cumbersome trailer from the dump file. 
