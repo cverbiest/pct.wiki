@@ -1,6 +1,6 @@
 ## Description
 
-Compiles OpenEdge procedures and classes.
+Compile OpenEdge procedures and classes.
 
 ## XML namespace
 
@@ -11,7 +11,7 @@ Compiles OpenEdge procedures and classes.
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:---------------:|
 |destDir  |Directory where to put compiled code|None|
-|stopOnError   |If set to true, stop compilation as soon as an error occurs.|True.|
+|stopOnError   |If set to true, stop compilation as soon as an error occurs.|False|
 |numThreads    |Starts n parallel compilation threads. Don't use multiple threads when compiling classes.|1|
 |multiCompile  |Change `COMPILER:MULTI-COMPILE` attribute. |False|
 |minSize       |Boolean value of `MIN-SIZE` option.|False|
