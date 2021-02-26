@@ -32,7 +32,7 @@ Add a database connection. Both PCTConnection and DBConnection can be used.
 
 ### [[Alias|PCTAlias]] (or [[PCTAlias]])
 
-Adds an alias to a connection
+Add an alias to a connection
 
 ## References
 
