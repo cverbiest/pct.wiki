@@ -105,7 +105,7 @@ BUILD SUCCESSFUL
 Total time: 1 seconds
 ```
 
-## Step 3 : dealing with propath
+## Step 3 : propath
 
 Imagine you'd like to work with PDFInclude : it would be a good idea to separate your own source code from PDFInclude source code, so that upgrading to a newer version would just be a drop of the new source files. So in project tree, you add a pdfinc-src directory, and include {pdfinc.i} in your programs. How to add this dir to your propath ? Quite simple, just add a propath directive in you PCTCompile task (line 9) :
 ```xml
@@ -119,7 +119,7 @@ Message from pdfinc.i
 Message from test3.p
 ```
 
-## Step 4 : dealing with ADM2 and customs
+## Step 4 : ADM2 and customizations
 
 When working with ADM2, it's really a good idea to have your own copy in your project, so that you can upgrade your Progress version without upgrading your ADM2 version. Here is how I proceed : in my project tree, I create two subdirectories, called ade and ade-custom. The first one contains everything I import directly from Progress directory, and is only modified when I upgrade ADM2 version, the second one contains my own customizations.
 
