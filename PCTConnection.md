@@ -1,6 +1,6 @@
 ## Description
 
-Adds a database connection. Both PCTConnection and DBConnection can be used.
+Add a database connection. Both PCTConnection and DBConnection can be used.
 
 ## XML namespace
 
