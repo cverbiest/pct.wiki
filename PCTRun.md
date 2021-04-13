@@ -86,7 +86,7 @@ _WARNING : an option containing a space will be surrounded by quotes. If a value
 
 ### [[Parameter]]
 
-Creates a parameter which can be read in the called procedure using `DYNAMIC-FUNCTION('getParameter' IN SOURCE-PROCEDURE, INPUT 'ParameterName')`. Returned value type is CHARACTER. If parameter is not defined, the function returns ?. Duplicate keys are not allowed (first one in the list is used).
+Creates a parameter which can be read in the called procedure using `DYNAMIC-FUNCTION('getParameter' IN SOURCE-PROCEDURE, INPUT 'ParameterName')`. Returned value type is CHARACTER. If parameter is not defined, the function returns `?`. Duplicate keys are not allowed (first one in the list is used).
 
 ### [[OutputParameter]]
 
