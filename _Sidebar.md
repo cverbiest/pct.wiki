@@ -1,5 +1,4 @@
  * [[QuickStart]]
- * [[Screenshots]]
  * [[Changelog]]
  * [[InstallDocumentation]]
  * [[FAQ]]
