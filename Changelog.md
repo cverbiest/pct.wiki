@@ -1,6 +1,21 @@
 # Changelog
 
-## Version #215 (February 7th, 2019)
+## Version #218 (March 15th, 2020)
+  * Fix issue #443 when using multi-thread compiler and warning 214
+  * Add support for `requireReturnValue` in multi-thread compiler (fix by @clement-brodu)
+
+## Version #217 (February 12th, 2021)
+  * Add `property` attribute to `PCTVersion` task
+  * Procedure `pct/dynrun.p` added as session super procedure in PCTDynamicRun
+
+## Version #216 (December 22nd, 2020)
+  * Dependency check when compiling classes (issue #62)
+  * Upgraded the entire build chain to Java 11 while keeping runtime compatibility with Java 8 (so Java 7 is not supported anymore)
+  * Compiler warnings can be forced in PCTCompile (issue #432)
+  * ClientMode attribute in PCTRun
+  * And other minor issues fixed since Feb. 2020
+
+## Version #215 (February 7th, 2020)
   * New AssemblyCatalog task
   * New `encoding` attribute in ABLDuck (by @clement-brodu)
   * Multiple improvements in ABLDuck (by @clement-brodu)
