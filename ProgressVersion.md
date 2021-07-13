@@ -11,10 +11,9 @@ Stores the Progress version in properties.
 | **Attribute**| **Description**| **Default value**|
 |:-------------|:---------------|:--------:|
 |dlcHome ‡     |Progress installation directory|None|
-|majorVersion  |Major version (extracts "10" from 10.0B02)| |
-|minorVersion  |Minor version (extracts "0" from 10.0B02)| |
-|revision      |Revision (extracts "B" from 10.0B02)| |
-|patchLevel    |Patch level (extracts "02" from 10.0B02)| |
+|majorVersion  |Major version (extracts "12" from 12.2.4)| |
+|minorVersion  |Minor version (extracts "2" from 12.2.4)| |
+|patchLevel    |Patch level (extracts "4" from 12.2.4)| |
 |fullVersion   |Extracts the full string from $DLC/version| |
 |shortVersion  |Extracts only the version from $DLC/version| |
 |rcodeVersion  |R-Code version  | |
@@ -32,6 +31,6 @@ None
 ```
 could display the following string :
 ```
-[echo] 12.0
+[echo] 12.2
 ```
 
