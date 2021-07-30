@@ -28,6 +28,7 @@
    * [[ClassDocumentation]]
    * [[HtmlDocumentation]]
    * [[XmlDocumentation]]
+   * [[JsonDocumentation]]
    * [[ABLDuck]]
    * [[OEUnit]]
    * [[ABLUnit]]
