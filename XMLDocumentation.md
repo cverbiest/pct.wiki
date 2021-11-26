@@ -10,7 +10,7 @@ Read requirements [here (slides 41 to 45)](https://github.com/Riverside-Software
 
 ## Requirements
 
-This task is only available in OpenEdge 11.x. As with ClassDocumentation, task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
+This task only works under Windows environment, and is not compatible with OpenEdge 10. The task isn't declared in the same .properties file as the other tasks. You'll need to add this line to your build.xml :
 ```xml
 <taskdef resource="extras.properties" />
 ```
