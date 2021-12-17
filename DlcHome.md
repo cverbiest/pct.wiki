@@ -28,7 +28,7 @@ Will use `/path/to/dlc` in any subsequent PCT task.
 ```xml
 <DlcHome value="${DLC}" />
 ```
-Will use the content of the DLC variable in any subsequent PCT task. This DLC variable is usually passed from the command line :
+Will use the content of the DLC variable in any subsequent PCT task. This DLC variable is usually passed from the command line:
 ```
 ant -DDLC=/path/to/dlc targetName
 ```
