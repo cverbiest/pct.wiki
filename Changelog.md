@@ -1,5 +1,16 @@
 # Changelog
 
+## Version #221 (September 8th, 2021)
+  * Support for OpenEdge 12.4.
+  * 12.4 has a critical issue with FILE-INFO (OCTA-39423), so use 12.4.1.
+
+## Version #219 (July 30th, 2021)
+  * DynamicRun now supports mainCallback attribute
+  * Handle empty parameter attribute in PCTRun (issue #449)
+  * Remove warning message when using PCTCompile in OE 11.6 and below (issue #451)
+  * New JsonDocumentation task (will replace the other documentation task in next release)
+  * Drop v10 code from the repository
+
 ## Version #218 (March 15th, 2020)
   * Fix issue #443 when using multi-thread compiler and warning 214
   * Add support for `requireReturnValue` in multi-thread compiler (fix by @clement-brodu)
