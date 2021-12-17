@@ -1,0 +1,16 @@
+style: is-light
+height: is-small
+items:
+  - title: ZIP file
+    icon: fa-file-archive
+    call_to_action_name: Download
+    call_to_action_link: https://github.com/Riverside-Software/pct/zipball/gh-pages
+  - title: .TAR.GZ file
+    icon: fa-toolbox
+    call_to_action_name: Download
+    call_to_action_link: https://github.com/Riverside-Software/pct/tarball/gh-pages
+  - title: GitHub
+    icon: fa-github
+    icon_brand: true
+    call_to_action_name: View project
+    call_to_action_link: https://github.com/Riverside-Software/pct/
