@@ -48,15 +48,15 @@ Load additional DF files after having created the database.
 
 Creates a nested propath, and adds it to the implicit propath. The propath is only used during schema update.
 
-### [[OracleHolder]]
+### [[OracleHolder|Holder]]
 
 Creates a new Oracle schema holder inside a database. If a schema holder is defined, no schema can be loaded in the main database.
 
-### [[MSSHolder]]
+### [[MSSHolder|Holder]]
 
 Creates a new SQL Server schema holder inside a database. If a schema holder is defined, no schema can be loaded in the main database.
 
-### [[ODBCHolder]]
+### [[ODBCHolder|Holder]]
 
 Creates a new ODBC schema holder inside a database. If a schema holder is defined, no schema can be loaded in the main database.
 
