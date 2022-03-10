@@ -27,8 +27,8 @@ PCT tasks can be used with XML namespaces. Check Antlib namespaces before using 
 ```xml
 <project xmlns:pct="antlib:eu/rssw/pct" xmlns:extras="antlib:eu/rssw/pct/oedoc">
   <!-- Next two lines only if PCT.jar doesn't live in $ANT_HOME/lib -->
-  <taskdef uri="antlib:eu/rssw/pct" resource="eu/rssw/pct/antlib.xml" classpath="/path/to/PCT.jar" />
-  <taskdef uri="antlib:eu/rssw/pct/oedoc" resource="eu/rssw/pct/oedoc/antlib.xml" classpath="/path/to/PCT.jar" />
+  <taskdef uri="antlib:eu/rssw/pct" resource="eu/rssw/pct/antlib.xml" />
+  <taskdef uri="antlib:eu/rssw/pct/oedoc" resource="eu/rssw/pct/oedoc/antlib.xml" />
 ...
 </project>
 ```
