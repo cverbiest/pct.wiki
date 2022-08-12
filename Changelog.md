@@ -1,5 +1,9 @@
 # Changelog
 
+## Version #222 (July 27th, 2022)
+  * Support for tracing and trace-filter attributes in Profiler
+  * Fix PLReader corner case issue when reading TOC
+
 ## Version #221 (September 8th, 2021)
   * Support for OpenEdge 12.4.
   * 12.4 has a critical issue with FILE-INFO (OCTA-39423), so use 12.4.1.
