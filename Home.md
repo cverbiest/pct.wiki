@@ -2,7 +2,7 @@
 hide_hero: true
 callouts: home_callouts
 ---
-PCT is a set of [Ant](https://ant.apache.org) tasks, designed to automate work in [OpenEdge](https://www.progress.com/openedge) environment.
+PCT is a set of [Ant](https://ant.apache.org) tasks for [Progress OpenEdge](https://www.progress.com/openedge).
 
 PCT is distributed under the [Apache License version 2](https://www.apache.org/licenses/LICENSE-2.0).
 
