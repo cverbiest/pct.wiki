@@ -2,10 +2,8 @@
 hide_hero: true
 callouts: home_callouts
 ---
-PCT is a set of [Ant](https://ant.apache.org) tasks for [Progress OpenEdge](https://www.progress.com/openedge).
+PCT is a set of [Ant](https://ant.apache.org) tasks for [Progress OpenEdge](https://www.progress.com/openedge), available under the [Apache License version 2](https://www.apache.org/licenses/LICENSE-2.0).
 
-PCT is distributed under the [Apache License version 2](https://www.apache.org/licenses/LICENSE-2.0).
+This project was born due to the lack of automated OpenEdge code compiler, and is now the standard build tool for OpenEdge environments. PCT is a command-line based tool, which can be used in a development environment or in continuous integration servers.
 
-This project was born due to the lack of automated OpenEdge code compiler. PCT is a command-line based tool, so it can be run in batch mode, to generate nightly builds or for continuous integration. However, as PCT is a set of ANT tasks, your compilation tasks can be run using a graphical frontend to ANT.
-
-PCT was designed and written by Gilles QUERRET (g.querret at riverside-software.fr), freelance developer for [Riverside Software](https://riverside-software.fr) in France. 
+PCT was designed and written by Gilles Querret (g.querret at riverside-software.fr), software developer at [Riverside Software](https://riverside-software.fr) (France).
