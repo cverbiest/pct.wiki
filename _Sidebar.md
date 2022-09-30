@@ -14,7 +14,7 @@
    * [[PCTDumpSchema]]
    * [[PCTDumpSequences]]
    * [[PCTLoadSchema]]
-   * [[PCTDumpIncremental]]
+   * [[PCTIncrementalDump]]
    * [[PCTBinaryDump]]
    * [[PCTBinaryLoad]]
    * [[PCTDumpData]]

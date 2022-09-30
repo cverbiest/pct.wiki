@@ -18,11 +18,11 @@ Creates a schema diff file between two databases. This is a wrapper around `prod
 
 † Only one of those attributes is mandatory ‡ Mandatory attribute
 
-PCTDumpIncremental inherits attributes from [[PCT]] and [[PCTRun]].
+PCTIncrementalDump inherits attributes from [[PCT]] and [[PCTRun]].
 
 ## Parameters as nested elements
 
-PCTDumpIncremental previously accepted PCTConnection nodes with specific aliases, but they are  now deprecated. Use sourceDb and targetDb nodes instead.
+PCTIncrementalDump previously accepted PCTConnection nodes with specific aliases, but they are  now deprecated. Use sourceDb and targetDb nodes instead.
 
 ### [SourceDb](PCTConnection)
 
@@ -35,9 +35,9 @@ Database to migrate to
 ## Examples
 
 ```xml
-<PCTDumpIncremental destFile="incr.df">
+<PCTIncrementalDump destFile="incr.df">
   <SourceDb dbName="db1" singleUser="true" />
   <TargetDb dbName="db2" singleUser="true" />
-</PCTDumpIncremental>
+</PCTIncrementalDump>
 ```
 Compares db1 to db2, and generates a diff named incr.df, which could be loaded into db2 to bring it to same schema as db1.

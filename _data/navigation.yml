@@ -30,8 +30,8 @@
     link: /PCTDumpSequences/
   - name: PCTLoadSchema
     link: /PCTLoadSchema/
-  - name: PCTDumpIncremental
-    link: /PCTDumpIncremental/
+  - name: PCTIncrementalDump
+    link: /PCTIncrementalDump/
   - name: PCTBinaryDump
     link: /PCTBinaryDump/
   - name: PCTBinaryLoad
