@@ -4,7 +4,7 @@ Run an ABLUnit tests sequence. For further information, refer to the progress do
 
 ## XML namespace
 
-`<pct:ablunit/>```
+`<pct:ablunit />`
 
 ## Parameters
 
