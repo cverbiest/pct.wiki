@@ -1,15 +1,16 @@
 ## Description
 
 Define the OpenEdge installation directory. When the value is set, you don't have to define dlcHome attribute anymore in the rest of the build.
-This task also adds ```/.pct/``` to the default excluded files.
+This task also adds `/.pct/` to the default excluded files.
 
 ## XML namespace
 
-```<pct:dlc_home />```
+`<pct:dlc_home />`
 
 ## Parameters
-| **Attribute**| **Description**| **Default value** |
-|:-------------:|:---------------|:---------------:|
+
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:--------:|
 | value ‡ |OpenEdge installation directory|None|
 
 ‡ Mandatory attribute
