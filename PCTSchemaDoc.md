@@ -4,7 +4,7 @@ Creates XML documentation from database. This XML file is meant to be transforme
 
 ## XML namespace
 
-```<pct:schema_doc />```
+`<pct:schema_doc />`
 
 ## Parameters
 

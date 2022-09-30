@@ -13,7 +13,7 @@ You need to add `RETURN "IntegerValue"` at the end of your procedure. This retur
 
 ## XML namespace
 
-```<pct:run />```
+`<pct:run />`
 
 ## Parameters
 

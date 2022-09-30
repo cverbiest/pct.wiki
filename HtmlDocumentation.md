@@ -8,7 +8,7 @@ Documentation templates are included in PCT. If you want to use your own templat
 
 ## XML namespace
 
-```<pct:htmldocumentation />```
+`<pct:htmldocumentation />`
 
 ## Requirements
 

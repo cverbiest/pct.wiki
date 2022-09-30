@@ -4,7 +4,7 @@ Dump database schema to file.
 
 ## XML namespace
 
-```<pct:schema_dump />```
+`<pct:schema_dump />`
 
 ## Parameters
 

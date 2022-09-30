@@ -6,7 +6,7 @@ There is no dedicated task to load sequences, but you can use PCTRun for that An
 
 ## XML namespace
 
-```<pct:sequences_dump />```
+`<pct:sequences_dump />`
 
 ## Parameters
 

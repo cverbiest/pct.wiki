@@ -4,7 +4,7 @@ Load binary data into database.
 
 ## XML namespace
 
-```<pct:binary_load />```
+`<pct:binary_load />`
 
 ## Parameters
 

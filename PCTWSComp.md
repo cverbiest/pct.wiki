@@ -4,7 +4,7 @@ Converts Webspeed HTML files to .w
 
 ## XML namespace
 
-```<pct:webspeed />```
+`<pct:webspeed />`
 
 ## Parameters
 

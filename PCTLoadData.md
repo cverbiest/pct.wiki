@@ -4,7 +4,7 @@ Load tables data from plain .d files
 
 ## XML namespace
 
-```<pct:data_load />```
+`<pct:data_load />`
 
 ## Parameters
 

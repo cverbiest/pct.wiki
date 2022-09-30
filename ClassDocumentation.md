@@ -6,7 +6,7 @@ Comments have to be written using a specific syntax to be parsed correctly; docu
 
 ## XML namespace
 
-```<pct:classdocumentation />```
+`<pct:classdocumentation />`
 
 ## Requirements
 

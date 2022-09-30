@@ -8,7 +8,7 @@ This task is a rewrite of [[PCTCompile]] ; the only difference is this task is u
 
 ## XML namespace
 
-```<pct:compile_ext />```
+`<pct:compile_ext />`
 
 ## Parameters
 

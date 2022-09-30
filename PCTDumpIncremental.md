@@ -4,7 +4,7 @@ Creates a schema diff file between two databases. This is a wrapper around `prod
 
 ## XML namespace
 
-```<pct:incr_dump />```
+`<pct:incr_dump />`
 
 ## Parameters
 

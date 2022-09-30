@@ -4,7 +4,7 @@ Loads database schema.
 
 ## XML namespace
 
-```<pct:schema_load />```
+`<pct:schema_load />`
 
 ## Parameters
 

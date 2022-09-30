@@ -4,7 +4,7 @@ Compile OpenEdge procedures and classes.
 
 ## XML namespace
 
-```<pct:compile />```
+`<pct:compile />`
 
 ### Parameters
 

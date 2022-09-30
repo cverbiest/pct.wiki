@@ -4,7 +4,7 @@ Generates JSON documentation from OpenEdge classes. Comments have to be written 
 
 ## XML namespace
 
-```<pct:json_doc />```
+`<pct:json_doc />`
 
 ### Parameters
 
