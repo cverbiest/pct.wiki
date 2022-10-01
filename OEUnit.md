@@ -9,8 +9,9 @@ Will run every tests from classes sent by a fileset and put results in a report 
 `<pct:OEUnit />`
 
 ## Parameters
-| **Attribute**| **Description**| **Default value**|
-|:-------------|:---------------|:--------|
+
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:---------------:|
 |destDir ‡     |Directory where to put result file|Base directory    |
 |format        |Format of report file : JUnit, SureFire, CSV, Text|JUnit             |
 

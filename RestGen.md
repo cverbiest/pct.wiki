@@ -36,8 +36,9 @@ The other option is to move your code to Web Handlers.
 `<pct:restgen />`
 
 ## Parameters
-| **Attribute**| **Description**| **Default value** |
-|:-------------:|:---------------|:---------------:|
+
+| **Attribute**| **Description**|**Default value**|
+|:-------------|:---------------|:---------------:|
 | projectDir ‡ |Project directory name (with .services directory)|None|
 | services ‡ |Colon separated list of Service names|None|
 | type ‡ |One of ```paar```, ```mobpaar```, ```restwar```, ```mobwar```, ```mobappwar```, ```onlymobapp```| |
