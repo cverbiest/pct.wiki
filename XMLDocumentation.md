@@ -19,9 +19,10 @@ This task only works under Windows environment, and is not compatible with OpenE
 ### Parameters
 
 | **Attribute**| **Description**|**Default value**|
-|:-------------|:---------------|:---------------:|
+|:-------------|:---------------|:--------:|
 |sourceDir ‡   |Directory where XML files are located|No default value  |
 |destFile ‡    |Directory where XML output file is written|No default value  |
+
 † Only one of those attributes is mandatory
 ‡ Mandatory attribute
 
