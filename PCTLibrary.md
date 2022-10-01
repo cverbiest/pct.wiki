@@ -1,6 +1,6 @@
 ## Description
 
-Create OpenEdge library (.pl)
+Create OpenEdge procedure library (.pl)
 
 ## XML Namespace
 
