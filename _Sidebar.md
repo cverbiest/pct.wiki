@@ -27,7 +27,7 @@
    * [[PCTVersion]]
    * [[ClassDocumentation]]
    * [[HtmlDocumentation]]
-   * [[XmlDocumentation]]
+   * [[XMLDocumentation]]
    * [[JsonDocumentation]]
    * [[ABLDuck]]
    * [[OEUnit]]
