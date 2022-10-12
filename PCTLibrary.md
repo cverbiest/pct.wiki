@@ -40,12 +40,12 @@ Adds a file set to the library
 ```xml
 <PCTLibrary destfile="${dist}/mylib.pl" basedir="${build}" />
 ```
-stores all files in the ${build} directory into a file called mylib.pl in the ${dist} directory.
+stores all files in the `${build}` directory into a file called mylib.pl in the ${dist} directory.
 
 ```xml
 <PCTLibrary destfile="${dist}/mylib.pl" basedir="${build}" includes="**/*.r" excludes="test/*" />
 ```
-stores all .r files in the ${build} directory (and subdirectories) except from the files in the test subdirectory, into a file called mylib.pl in the ${dist} directory.
+stores all .r files in the `${build}` directory (and subdirectories) except from the files in the test subdirectory, into a file called mylib.pl in the ${dist} directory.
 
 ```xml
 <PCTLibrary destfile="${dist}/mylib.pl">
