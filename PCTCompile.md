@@ -46,7 +46,7 @@ Compile OpenEdge procedures and classes.
 |requireFullNames | Strict-mode compiler option (11.7+). Output redirected to `.warnings` files in `.pct` directory|False|
 |requireFieldQualifiers | Strict-mode compiler option (11.7+). Output redirected to `.warnings` files in `.pct` directory|False|
 |requireReturnValues | Strict-mode compiler option (12.2+). Output redirected to `.warnings` files in `.pct` directory|False|
-|outputType | `json` will display the errors and warnings of source files in `<destDir>/.pct/project-result.json`. |None|
+|outputType | comma separated list of outputs. Available values: `console` output to console; `json` write the errors and warnings of source files to `<destDir>/.pct/project-result.json`, not supported on multi-threaded environment. |console|
 |callbackClass | Callback class (implementation of rssw.pct.AbstractCompileCallback) | None |
 
 † Only one of those attributes is mandatory
